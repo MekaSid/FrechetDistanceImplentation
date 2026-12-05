@@ -1,0 +1,25 @@
+corruption,strength,comparison,metric,mean_difference,lo,hi
+outlier,mild,Combined - EDR,auc,-2.7755575615628915e-18,-0.0007812500000000056,0.0007812499999999972
+outlier,mild,Combined - EDR,top1,0.003125,0.0,0.009375
+outlier,mild,Combined - LCSS,auc,-2.7755575615628915e-18,-0.0007812500000000056,0.0007812499999999972
+outlier,mild,Combined - LCSS,top1,0.003125,0.0,0.009375
+outlier,strong,Combined - EDR,auc,-2.7755575615628915e-18,-0.0007812500000000056,0.0007812499999999972
+outlier,strong,Combined - EDR,top1,0.003125,0.0,0.009375
+outlier,strong,Combined - LCSS,auc,-2.7755575615628915e-18,-0.0007812500000000056,0.0007812499999999972
+outlier,strong,Combined - LCSS,top1,0.003125,0.0,0.009375
+missing,mild,Combined - EDR,auc,-0.0005208333333333315,-0.0013020833333333287,0.0
+missing,mild,Combined - EDR,top1,0.0,0.0,0.0
+missing,mild,Combined - LCSS,auc,-0.00026041666666666574,-0.0007812499999999972,0.0
+missing,mild,Combined - LCSS,top1,0.0,0.0,0.0
+missing,strong,Combined - EDR,auc,0.0002604166666666685,-0.0010416666666666686,0.0015625000000000055
+missing,strong,Combined - EDR,top1,0.003125,0.0,0.009375
+missing,strong,Combined - LCSS,auc,0.0002604166666666685,-0.0010416666666666686,0.0015625000000000055
+missing,strong,Combined - LCSS,top1,0.003125,0.0,0.009375
+mixed,mild,Combined - EDR,auc,-0.0005208333333333315,-0.0013020833333333287,0.0
+mixed,mild,Combined - EDR,top1,0.0,0.0,0.0
+mixed,mild,Combined - LCSS,auc,-0.00026041666666666574,-0.0007812499999999972,0.0
+mixed,mild,Combined - LCSS,top1,0.0,0.0,0.0
+mixed,strong,Combined - EDR,auc,0.0018229166666666658,-0.000260416666666663,0.0044270833333333315
+mixed,strong,Combined - EDR,top1,0.0125,0.0,0.028125
+mixed,strong,Combined - LCSS,auc,0.0002604166666666685,-0.0010416666666666686,0.0015625000000000055
+mixed,strong,Combined - LCSS,top1,0.003125,0.0,0.009375

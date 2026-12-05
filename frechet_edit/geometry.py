@@ -35,27 +35,45 @@ def _diameter_ball(a: NDArray[np.float64], b: NDArray[np.float64]) -> Ball:
 
 def _three_point_ball(
     a: NDArray[np.float64], b: NDArray[np.float64], c: NDArray[np.float64]
-) -> Ball:
-    """Return the minimum circle containing three points, including collinear triples."""
+) -> Ball | None:
+    """Circumcircle with all three vertices constrained to its boundary."""
 
-    candidates = [_diameter_ball(a, b), _diameter_ball(a, c), _diameter_ball(b, c)]
-    covering = [ball for ball in candidates if all(contains(ball, p) for p in (a, b, c))]
-    if covering:
-        return min(covering, key=lambda ball: ball.radius)
+    bx, by = b - a
+    cx, cy = c - a
+    determinant = 2 * (bx * cy - by * cx)
+    if determinant == 0:
+        return None
+    b2, c2 = bx * bx + by * by, cx * cx + cy * cy
+    center = a + np.array([(cy * b2 - by * c2) / determinant,
+                           (bx * c2 - cx * b2) / determinant])
+    return Ball(center, max(euclidean_distance(center, point) for point in (a, b, c)))
 
-    ax, ay = a
-    bx, by = b
-    cx, cy = c
-    determinant = 2.0 * (ax * (by - cy) + bx * (cy - ay) + cx * (ay - by))
-    if abs(determinant) <= 1e-15:
-        return max(candidates, key=lambda ball: ball.radius)
-    a2 = ax * ax + ay * ay
-    b2 = bx * bx + by * by
-    c2 = cx * cx + cy * cy
-    ux = (a2 * (by - cy) + b2 * (cy - ay) + c2 * (ay - by)) / determinant
-    uy = (a2 * (cx - bx) + b2 * (ax - cx) + c2 * (bx - ax)) / determinant
-    center = np.array([ux, uy], dtype=float)
-    return Ball(center, euclidean_distance(center, a))
+
+def _two_boundary_ball(points, a, b):
+    diameter = _diameter_ball(a, b)
+    dx, dy = b - a
+
+    def side(point):
+        x, y = point - a
+        return dx * y - dy * x
+
+    # Circle centers lie on the perpendicular bisector of a–b. Points
+    # outside the diameter circle constrain the center from either side.
+    left, right = None, None
+    lower, upper = -float("inf"), float("inf")
+    for point in points:
+        if contains(diameter, point):
+            continue
+        circle = _three_point_ball(a, b, point)
+        if circle is None:
+            continue
+        bound = side(circle.center)
+        if side(point) > 0 and bound > lower:
+            left, lower = circle, bound
+        elif side(point) < 0 and bound < upper:
+            right, upper = circle, bound
+    candidates = [ball for ball in (left, right) if ball is not None]
+    return min(candidates, key=lambda ball: ball.radius) if candidates else diameter
 
 
 def minimum_enclosing_ball(
@@ -82,11 +100,7 @@ def minimum_enclosing_ball(
             q = shuffled[j]
             if contains(ball, q):
                 continue
-            ball = _diameter_ball(p, q)
-            for k in range(j):
-                r = shuffled[k]
-                if not contains(ball, r):
-                    ball = _three_point_ball(p, q, r)
+            ball = _two_boundary_ball(shuffled[:j], p, q) if ball.radius else _diameter_ball(p, q)
     assert ball is not None
     return ball
 

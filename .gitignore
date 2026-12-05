@@ -6,9 +6,10 @@ __pycache__/
 tmp/
 experiments/results/*
 !experiments/results/.gitkeep
-!experiments/results/report/
-experiments/results/report/raw.csv
-experiments/results/report/raw.metadata.json
+~$*.docx
+/Frechet_Edit_Distance_Experimental_Report.docx
+/experiments/evaluation/Frechet_Edit_Distance_Expanded_Evaluation.docx
+/experiments/focused/
 experiments/figures/*
 !experiments/figures/.gitkeep
 site-bundle.tar.gz

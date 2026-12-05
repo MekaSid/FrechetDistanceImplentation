@@ -1,0 +1,6 @@
+{
+  "python": "3.13.5",
+  "platform": "macOS-14.3-arm64-arm-64bit-Mach-O",
+  "numpy": "2.5.5",
+  "traj_dist_rs": "1.0.0rc6"
+}

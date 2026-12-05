@@ -87,15 +87,51 @@ def test_global_invariants_and_monotonicity():
             previous = results
 
 
-def test_random_deletion_witnesses_validate():
+@pytest.mark.parametrize("algorithm", [deletions_only, insertions_only, insertions_and_deletions])
+def test_random_witnesses_validate(algorithm):
     rng = np.random.default_rng(17)
     for _ in range(80):
         m, n = rng.integers(1, 7, size=2)
         pi = rng.normal(size=(m, 2))
         sigma = rng.normal(size=(n, 2))
         delta = float(rng.uniform(0, 1.5))
-        result = deletions_only(pi, sigma, delta, return_witness=True)
+        result = algorithm(pi, sigma, delta, return_witness=True)
         if result.feasible:
             assert len(result.operations) == result.min_edits
             assert ordinary_discrete_frechet(pi, result.edited_sigma) <= delta + 1e-9
+
+
+def test_against_exhaustive_edit_search_at_zero_threshold():
+    from itertools import product
+
+    alphabet = ((0, 0), (1, 0))
+    curves = [points for length in range(1, 4) for points in product(alphabet, repeat=length)]
+    methods = (
+        (deletions_only, False, True),
+        (insertions_only, True, False),
+        (insertions_and_deletions, True, True),
+    )
+    for pi, sigma in product(curves, repeat=2):
+        for algorithm, insert, delete in methods:
+            frontier, seen = {sigma}, {sigma}
+            expected = math.inf
+            for depth in range(len(pi) + len(sigma) + 1):
+                if any(curve and ordinary_discrete_frechet(pi, curve) == 0 for curve in frontier):
+                    expected = depth
+                    break
+                neighbors = set()
+                for curve in frontier:
+                    if delete:
+                        neighbors.update(curve[:i] + curve[i + 1:] for i in range(len(curve)))
+                    if insert:
+                        neighbors.update(
+                            curve[:i] + (p,) + curve[i:]
+                            for i in range(len(curve) + 1) for p in alphabet
+                        )
+                frontier = neighbors - seen
+                seen.update(frontier)
+                if not frontier:
+                    break
+            result = algorithm(pi, sigma, 0, return_witness=True)
+            assert result.min_edits == expected
 

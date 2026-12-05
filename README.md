@@ -61,7 +61,7 @@ Every edit method returns an `EditResult` with:
 - `mu`: insertion preprocessing values for insertion-based methods;
 - `dp_table`: included only with `return_table=True`.
 
-Deletion-only supports `return_witness=True` and independently verifies the edited curve with the ordinary discrete Fréchet implementation. Verified insertion/combined witness reconstruction is deliberately left for a later milestone; requesting it raises `NotImplementedError` instead of returning an unverified curve.
+All three algorithms support `return_witness=True` and independently verify the edited curve with ordinary discrete Fréchet distance. Infeasible results have no edited curve.
 
 ## Command line
 
@@ -80,7 +80,7 @@ python -m frechet_edit \
   --delta 0
 ```
 
-Add `--witness` to include the verified deletion-only edit sequence when that method is feasible.
+Add `--witness` to include verified edited curves and operations for feasible methods.
 
 ## Interactive presentation website
 
@@ -101,43 +101,15 @@ Then open [http://localhost:4173](http://localhost:4173). The site includes:
 - a minimum-enclosing-ball explanation;
 - a five-minute presentation talk track.
 
-The browser demo mirrors the paper recurrences. Its minimum enclosing ball routine is a small-input exhaustive implementation for clarity; the Python library uses randomized incremental MEB and the optimized monotonic queue.
+The browser demo illustrates the earlier recurrence. Use the final report figures for verified repairs and the current Python implementation for quantitative results.
 
 ## Experimental evaluation
 
-The repository includes a reproducible experiment pipeline for the course project's experimental component. It generates seeded synthetic curve pairs, runs the optimized and eligible reference implementations, verifies that their answers agree, and writes tidy CSV data, summary tables, scaling estimates, and report-ready PNG/PDF figures.
+Start with the [final report (PDF)](experiments/related-work/Frechet_Edit_Distance_Final_Report.pdf), [editable Word report](experiments/related-work/Frechet_Edit_Distance_Final_Report.docx), or [experiment context](EXPERIMENT_CONTEXT.md).
 
-Install the plotting dependency:
+The [core evaluation](experiments/evaluation/REPORT.md) covers correctness, scalability through 800 vertices at three length ratios, the monotonic queue versus a matched direct scan, and repairs across five synthetic shape families. The [final related-work study](experiments/related-work/REPORT.md) compares six methods across three corruption types at two strengths, with 40 held-out route groups per condition. Both directories include measured CSVs and figures.
 
-```bash
-python -m pip install -e '.[all]'
-```
-
-First run the small end-to-end validation configuration:
-
-```bash
-python -m frechet_edit.experiments all \
-  --config experiments/configs/quick.json \
-  --output-dir experiments/results/quick
-```
-
-Then collect the primary report dataset. This configuration is intentionally larger and can take several minutes depending on the machine:
-
-```bash
-python -m frechet_edit.experiments all \
-  --config experiments/configs/report.json \
-  --output-dir experiments/results/report
-```
-
-Each output directory contains:
-
-- `raw.csv` and `raw.metadata.json`: individual timed trials plus exact configuration and environment;
-- `summary.csv`: medians, quartiles, memory, feasibility, and edit-count summaries;
-- `scaling.csv`: empirical log-log slopes against the theoretical work expressions;
-- `RESULTS.md`: a generated methodology and interpretation brief;
-- `figures/*.png` and `figures/*.pdf`: runtime, speedup, memory, and edit-outcome plots.
-
-The curve families are smooth, random-walk, outlier-corrupted, undersampled, and repeated-point inputs. Explicit `(m, n)` pairs cover balanced, `m`-dominant, and `n`-dominant regimes. Runtime uses `time.perf_counter_ns`; peak traced allocation is measured separately with `tracemalloc`, so memory instrumentation does not contaminate the timed trials.
+Reproduction commands and an explanation of which measurements support the final conclusions are in the [experiment context](EXPERIMENT_CONTEXT.md).
 
 The `quick.json` configuration is a pipeline check, not evidence for the final report. Preserve the generated metadata alongside any numbers or figures used in the report.
 
@@ -164,8 +136,7 @@ They use an O(m) range minimum inside DP cells and exist only as correctness ora
 - `delta` must be finite and nonnegative. The paper assumes positive `delta`; zero is supported for tests.
 - Only `sigma` is editable. Insertions and deletions cost one each; substitutions are not allowed.
 - The Python insertion preprocessing is O(m²) expected time in 2D. DP storage is O(mn).
-- Verified edit witnesses for insertion-only and combined edits are not yet exposed. Optimal counts and DP tables are complete and tested.
-- The experiment pipeline is implemented, but benchmark claims should be made only after running `report.json` on the machine whose environment is recorded in the generated metadata.
+- Use the expanded evaluation's measured range and recorded environment when interpreting benchmark results.
 
 ## References
 

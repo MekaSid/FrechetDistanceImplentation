@@ -30,7 +30,7 @@ def main() -> None:
     parser.add_argument(
         "--witness",
         action="store_true",
-        help="include a verified deletion-only witness (insertion witnesses are a future milestone)",
+        help="include verified edited curves and operations for feasible methods",
     )
     args = parser.parse_args()
 
@@ -40,8 +40,8 @@ def main() -> None:
     delta = args.delta if args.delta is not None else example["delta"]
     results = [
         deletions_only(pi, sigma, delta, return_witness=args.witness),
-        insertions_only(pi, sigma, delta),
-        insertions_and_deletions(pi, sigma, delta),
+        insertions_only(pi, sigma, delta, return_witness=args.witness),
+        insertions_and_deletions(pi, sigma, delta, return_witness=args.witness),
     ]
     payload = {
         "pi": pi,

@@ -13,51 +13,57 @@ from .validation import validate_problem
 def insertions_and_deletions(
     pi, sigma, delta: float, *, return_witness: bool = False, return_table: bool = False
 ) -> EditResult:
-    if return_witness:
-        raise NotImplementedError(
-            "verified combined-edit witness reconstruction is not implemented; "
-            "the exact optimal count and DP table are available"
-        )
     reference, editable, threshold = validate_problem(pi, sigma, delta)
-    m, n = len(reference), len(editable)
     mu = compute_mu(reference, threshold).mu
+    return _solve(reference, editable, threshold, mu,
+                  return_witness=return_witness, return_table=return_table)
+
+
+def _solve(reference, editable, threshold, mu, *,
+           return_witness=False, return_table=False, scan=False):
+    m, n = len(reference), len(editable)
     table = np.full((m + 1, n + 1), math.inf, dtype=float)
-    choices = np.full((m + 1, n + 1), None, dtype=object)
-    insert_from = np.full((m + 1, n + 1), -1, dtype=np.int64)
+    choices = np.full(table.shape, None, dtype=object)
+    keep_choices = np.full(table.shape, None, dtype=object)
+    insert_from = np.full(table.shape, -1, dtype=np.int64)
     table[0, 0] = 0.0
-    for j in range(1, n + 1):
-        table[0, j] = table[0, j - 1] + 1.0
-        choices[0, j] = "delete"
+    table[0, :] = np.arange(n + 1)
+    choices[0, 1:] = "delete"
 
     for j in range(n + 1):
-        window = SlidingMinimum()
+        # Vertical reuse is legal only if the preceding alignment actually
+        # ended on the original vertex sigma[j - 1].
+        keep = math.inf
+        window = None if scan else SlidingMinimum()
         for i in range(1, m + 1):
-            window.add(i - 1, float(table[i - 1, j]))
-            window.discard_before(mu[i] - 1)
-            predecessor, minimum = window.minimum
-            insertion = 1.0 + minimum
-            if j == 0:
-                table[i, j] = insertion
-                choices[i, j] = "insert"
-                insert_from[i, j] = predecessor
-                continue
-            near = np.linalg.norm(reference[i - 1] - editable[j - 1]) <= threshold
-            if not near:
-                candidates = [
-                    (table[i, j - 1] + 1.0, "delete", -1),
-                    (insertion, "insert", predecessor),
-                ]
+            first = mu[i] - 1
+            if window is None:
+                # Reverse iteration breaks ties the same way as the queue.
+                predecessor = min(range(i - 1, first - 1, -1), key=lambda row: table[row, j])
+                minimum = table[predecessor, j]
             else:
-                candidates = [
-                    (table[i - 1, j - 1], "keep-diagonal", -1),
-                    (table[i - 1, j], "keep-vertical", -1),
-                    (table[i, j - 1], "keep-horizontal", -1),
-                    (insertion, "insert", predecessor),
-                ]
-            value, action, source = min(candidates, key=lambda item: item[0])
+                window.add(i - 1, float(table[i - 1, j]))
+                window.discard_before(first)
+                predecessor, minimum = window.minimum
+            candidates = [(1.0 + minimum, "insert")]
+            if j:
+                candidates.append((1.0 + table[i, j - 1], "delete"))
+            if j and np.linalg.norm(reference[i - 1] - editable[j - 1]) <= threshold:
+                keep, action = min(
+                    (table[i - 1, j - 1], "keep-diagonal"),
+                    (table[i, j - 1], "keep-horizontal"),
+                    (keep, "keep-vertical"),
+                    key=lambda item: item[0],
+                )
+                keep_choices[i, j] = action
+                candidates.append((keep, "keep"))
+            else:
+                keep = math.inf
+            value, action = min(candidates, key=lambda item: item[0])
             table[i, j] = value
             choices[i, j] = action
-            insert_from[i, j] = source
+            if action == "insert":
+                insert_from[i, j] = predecessor
     return build_result(
         method="insertions-and-deletions",
         pi=reference,
@@ -65,6 +71,7 @@ def insertions_and_deletions(
         delta=threshold,
         table=table,
         choices=choices,
+        keep_choices=keep_choices,
         insert_from=insert_from,
         mu=mu,
         return_witness=return_witness,
@@ -81,16 +88,14 @@ def insertions_and_deletions_reference(pi, sigma, delta: float) -> EditResult:
     table = np.full((m + 1, n + 1), math.inf, dtype=float)
     table[0, :] = np.arange(n + 1, dtype=float)
     for j in range(n + 1):
+        keep = math.inf
         for i in range(1, m + 1):
             insertion = 1 + min(table[mu[i] - 1 : i, j])
-            if j == 0:
-                table[i, j] = insertion
-            elif np.linalg.norm(reference[i - 1] - editable[j - 1]) > threshold:
-                table[i, j] = min(table[i, j - 1] + 1, insertion)
+            if j and np.linalg.norm(reference[i - 1] - editable[j - 1]) <= threshold:
+                keep = min(table[i, j - 1], table[i - 1, j - 1], keep)
             else:
-                table[i, j] = min(
-                    table[i, j - 1], table[i - 1, j], table[i - 1, j - 1], insertion
-                )
+                keep = math.inf
+            table[i, j] = min(insertion, keep, 1 + table[i, j - 1] if j else math.inf)
     value = int(table[m, n])
     return EditResult(value, True, "insertions-and-deletions-reference")
 

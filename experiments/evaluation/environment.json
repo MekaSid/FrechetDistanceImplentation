@@ -1,0 +1,8 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.5.5",
+  "platform": "macOS-14.3-arm64-arm-64bit-Mach-O",
+  "base_commit": "2c3377d217cac16089ded2f633f6accf1100b1d0",
+  "working_tree_dirty": true,
+  "clock": "perf_counter_ns"
+}

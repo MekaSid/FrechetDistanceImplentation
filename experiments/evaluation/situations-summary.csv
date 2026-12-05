@@ -1,0 +1,100 @@
+shape,corruption,delta,method,cases,feasible,feasibility_rate,median_finite_edits,median_insertions,median_deletions,median_runtime_ms,peak_traced_kib_seed_3000,strict_count,combined_only_count
+smooth,outliers,0.02,Deletion only,20,20,1.0,5.0,0.0,5.0,11.0546045,164.40625,0,0
+smooth,outliers,0.02,Insertion only,20,0,0.0,,,,17.50875,221.1328125,0,0
+smooth,outliers,0.02,Combined,20,20,1.0,5.0,0.0,5.0,18.578854,221.2109375,0,0
+smooth,outliers,0.08,Deletion only,20,20,1.0,5.0,0.0,5.0,11.142104,164.40625,0,0
+smooth,outliers,0.08,Insertion only,20,0,0.0,,,,26.810958,221.1796875,0,0
+smooth,outliers,0.08,Combined,20,20,1.0,5.0,0.0,5.0,28.1633545,221.2578125,0,0
+smooth,missing,0.02,Deletion only,20,0,0.0,,,,9.0033335,135.8125,0,0
+smooth,missing,0.02,Insertion only,20,20,1.0,6.0,6.0,0.0,14.900937500000001,183.25,0,0
+smooth,missing,0.02,Combined,20,20,1.0,6.0,6.0,0.0,15.835167,183.328125,0,0
+smooth,missing,0.08,Deletion only,20,20,1.0,0.0,0.0,0.0,9.185770999999999,135.8125,0,0
+smooth,missing,0.08,Insertion only,20,20,1.0,0.0,0.0,0.0,24.649020999999998,183.2109375,0,0
+smooth,missing,0.08,Combined,20,20,1.0,0.0,0.0,0.0,25.4260835,183.2890625,0,0
+smooth,mixed,0.02,Deletion only,20,0,0.0,,,,9.7117085,145.34375,20,20
+smooth,mixed,0.02,Insertion only,20,0,0.0,,,,15.755312499999999,195.8203125,20,20
+smooth,mixed,0.02,Combined,20,20,1.0,11.0,6.0,5.0,16.955354,195.8984375,20,20
+smooth,mixed,0.08,Deletion only,20,20,1.0,5.0,0.0,5.0,9.7029375,145.34375,0,0
+smooth,mixed,0.08,Insertion only,20,0,0.0,,,,24.6782705,195.8671875,0,0
+smooth,mixed,0.08,Combined,20,20,1.0,5.0,0.0,5.0,25.741146,195.9453125,0,0
+turn,outliers,0.02,Deletion only,20,20,1.0,5.0,0.0,5.0,10.7730415,164.40625,0,0
+turn,outliers,0.02,Insertion only,20,0,0.0,,,,16.848375,221.6484375,0,0
+turn,outliers,0.02,Combined,20,20,1.0,5.0,0.0,5.0,17.981187499999997,221.7265625,0,0
+turn,outliers,0.08,Deletion only,20,20,1.0,5.0,0.0,5.0,10.930042,164.40625,0,0
+turn,outliers,0.08,Insertion only,20,0,0.0,,,,25.849625,221.2578125,0,0
+turn,outliers,0.08,Combined,20,20,1.0,5.0,0.0,5.0,26.938916499999998,221.28125,0,0
+turn,missing,0.02,Deletion only,20,0,0.0,,,,8.9109795,135.8125,0,0
+turn,missing,0.02,Insertion only,20,20,1.0,6.0,6.0,0.0,14.925792000000001,183.6796875,0,0
+turn,missing,0.02,Combined,20,20,1.0,6.0,6.0,0.0,15.6530205,183.7578125,0,0
+turn,missing,0.08,Deletion only,20,20,1.0,0.0,0.0,0.0,9.099917,135.8125,0,0
+turn,missing,0.08,Insertion only,20,20,1.0,0.0,0.0,0.0,23.7572915,183.2890625,0,0
+turn,missing,0.08,Combined,20,20,1.0,0.0,0.0,0.0,24.531541500000003,183.3125,0,0
+turn,mixed,0.02,Deletion only,20,0,0.0,,,,9.541375500000001,145.34375,20,20
+turn,mixed,0.02,Insertion only,20,0,0.0,,,,15.602479,196.3359375,20,20
+turn,mixed,0.02,Combined,20,20,1.0,11.0,6.0,5.0,16.692687499999998,196.4140625,20,20
+turn,mixed,0.08,Deletion only,20,20,1.0,5.0,0.0,5.0,9.7488125,145.34375,0,0
+turn,mixed,0.08,Insertion only,20,0,0.0,,,,24.43825,195.9453125,0,0
+turn,mixed,0.08,Combined,20,20,1.0,5.0,0.0,5.0,25.3196665,195.96875,0,0
+zigzag,outliers,0.02,Deletion only,20,20,1.0,5.0,0.0,5.0,10.706896,164.40625,0,0
+zigzag,outliers,0.02,Insertion only,20,0,0.0,,,,15.7366875,221.1171875,0,0
+zigzag,outliers,0.02,Combined,20,20,1.0,5.0,0.0,5.0,16.8646045,221.1953125,0,0
+zigzag,outliers,0.08,Deletion only,20,20,1.0,5.0,0.0,5.0,10.9785215,164.40625,0,0
+zigzag,outliers,0.08,Insertion only,20,0,0.0,,,,23.1771665,221.2578125,0,0
+zigzag,outliers,0.08,Combined,20,20,1.0,5.0,0.0,5.0,24.4887085,221.28125,0,0
+zigzag,missing,0.02,Deletion only,20,0,0.0,,,,8.855771,135.8125,0,0
+zigzag,missing,0.02,Insertion only,20,20,1.0,9.0,9.0,0.0,13.56075,183.1484375,0,0
+zigzag,missing,0.02,Combined,20,20,1.0,9.0,9.0,0.0,14.4794375,183.2265625,0,0
+zigzag,missing,0.08,Deletion only,20,20,1.0,0.0,0.0,0.0,9.001021,135.8125,0,0
+zigzag,missing,0.08,Insertion only,20,20,1.0,0.0,0.0,0.0,20.804083,183.2890625,0,0
+zigzag,missing,0.08,Combined,20,20,1.0,0.0,0.0,0.0,21.764333,183.3125,0,0
+zigzag,mixed,0.02,Deletion only,20,0,0.0,,,,9.511083,145.34375,20,20
+zigzag,mixed,0.02,Insertion only,20,0,0.0,,,,14.2950205,195.8046875,20,20
+zigzag,mixed,0.02,Combined,20,20,1.0,14.0,9.0,5.0,15.277458,195.8828125,20,20
+zigzag,mixed,0.08,Deletion only,20,20,1.0,5.0,0.0,5.0,9.663271,145.34375,0,0
+zigzag,mixed,0.08,Insertion only,20,0,0.0,,,,21.489583,195.9453125,0,0
+zigzag,mixed,0.08,Combined,20,20,1.0,5.0,0.0,5.0,22.7279375,195.96875,0,0
+loop,outliers,0.02,Deletion only,20,20,1.0,5.0,0.0,5.0,10.7500625,164.40625,0,0
+loop,outliers,0.02,Insertion only,20,0,0.0,,,,15.967853999999999,221.1640625,0,0
+loop,outliers,0.02,Combined,20,20,1.0,5.0,0.0,5.0,17.046604,221.1875,0,0
+loop,outliers,0.08,Deletion only,20,20,1.0,5.0,0.0,5.0,11.0165625,164.40625,0,0
+loop,outliers,0.08,Insertion only,20,0,0.0,,,,21.370728999999997,221.1640625,0,0
+loop,outliers,0.08,Combined,20,20,1.0,5.0,0.0,5.0,22.4791465,221.1875,0,0
+loop,missing,0.02,Deletion only,20,0,0.0,,,,9.0356045,135.8125,0,0
+loop,missing,0.02,Insertion only,20,20,1.0,9.5,9.5,0.0,14.352374999999999,183.1953125,0,0
+loop,missing,0.02,Combined,20,20,1.0,9.5,9.5,0.0,14.855104,183.21875,0,0
+loop,missing,0.08,Deletion only,20,20,1.0,0.0,0.0,0.0,8.9951255,135.8125,0,0
+loop,missing,0.08,Insertion only,20,20,1.0,0.0,0.0,0.0,19.0248755,183.1953125,0,0
+loop,missing,0.08,Combined,20,20,1.0,0.0,0.0,0.0,19.926979,183.21875,0,0
+loop,mixed,0.02,Deletion only,20,0,0.0,,,,9.5076875,145.34375,20,20
+loop,mixed,0.02,Insertion only,20,0,0.0,,,,14.4360625,195.8515625,20,20
+loop,mixed,0.02,Combined,20,20,1.0,14.5,9.5,5.0,15.523521,195.875,20,20
+loop,mixed,0.08,Deletion only,20,20,1.0,5.0,0.0,5.0,9.608812499999999,145.34375,0,0
+loop,mixed,0.08,Insertion only,20,0,0.0,,,,19.693625,195.8515625,0,0
+loop,mixed,0.08,Combined,20,20,1.0,5.0,0.0,5.0,20.6937705,195.875,0,0
+random_walk,outliers,0.02,Deletion only,20,20,1.0,5.0,0.0,5.0,10.846167,164.40625,0,0
+random_walk,outliers,0.02,Insertion only,20,0,0.0,,,,15.961812499999999,221.0859375,0,0
+random_walk,outliers,0.02,Combined,20,20,1.0,5.0,0.0,5.0,16.843958,221.1640625,0,0
+random_walk,outliers,0.08,Deletion only,20,20,1.0,5.0,0.0,5.0,11.0858335,164.40625,0,0
+random_walk,outliers,0.08,Insertion only,20,0,0.0,,,,22.054083,221.1796875,0,0
+random_walk,outliers,0.08,Combined,20,20,1.0,5.0,0.0,5.0,23.2459795,221.2578125,0,0
+random_walk,missing,0.02,Deletion only,20,0,0.0,,,,8.8775835,135.8125,0,0
+random_walk,missing,0.02,Insertion only,20,20,1.0,9.0,9.0,0.0,13.3262495,183.1171875,0,0
+random_walk,missing,0.02,Combined,20,20,1.0,9.0,9.0,0.0,14.131042,183.1953125,0,0
+random_walk,missing,0.08,Deletion only,20,5,0.25,2.0,0.0,2.0,9.10175,135.8125,0,0
+random_walk,missing,0.08,Insertion only,20,20,1.0,2.5,2.5,0.0,19.794771,183.2109375,0,0
+random_walk,missing,0.08,Combined,20,20,1.0,2.5,2.5,0.0,20.682896,183.2890625,0,0
+random_walk,mixed,0.02,Deletion only,20,0,0.0,,,,9.512771,145.34375,20,20
+random_walk,mixed,0.02,Insertion only,20,0,0.0,,,,13.929625,195.7734375,20,20
+random_walk,mixed,0.02,Combined,20,20,1.0,14.0,9.0,5.0,14.909812500000001,195.8515625,20,20
+random_walk,mixed,0.08,Deletion only,20,5,0.25,7.0,0.0,7.0,9.72325,145.34375,17,15
+random_walk,mixed,0.08,Insertion only,20,0,0.0,,,,20.4409165,195.8671875,17,15
+random_walk,mixed,0.08,Combined,20,20,1.0,7.5,2.5,5.0,21.534333,195.9453125,17,15
+zigzag,mixed,0.04,Deletion only,20,1,0.05,7.0,0.0,7.0,9.540917,145.34375,19,19
+zigzag,mixed,0.04,Insertion only,20,0,0.0,,,,16.0937495,196.3671875,19,19
+zigzag,mixed,0.04,Combined,20,20,1.0,9.0,4.0,5.0,17.1098955,196.4453125,19,19
+zigzag,mixed,0.16,Deletion only,20,20,1.0,5.0,0.0,5.0,9.9195205,145.34375,0,0
+zigzag,mixed,0.16,Insertion only,20,0,0.0,,,,38.1601045,195.9453125,0,0
+zigzag,mixed,0.16,Combined,20,20,1.0,5.0,0.0,5.0,39.1272085,195.96875,0,0
+zigzag,mixed,1.4,Deletion only,20,20,1.0,1.0,0.0,1.0,12.0796875,145.34375,0,0
+zigzag,mixed,1.4,Insertion only,20,6,0.3,0.0,0.0,0.0,80.3668745,195.9453125,0,0
+zigzag,mixed,1.4,Combined,20,20,1.0,1.0,0.0,1.0,80.68258349999999,195.96875,0,0

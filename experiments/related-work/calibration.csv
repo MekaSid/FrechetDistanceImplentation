@@ -1,0 +1,2017 @@
+corruption,strength,method,tolerance,group,auc,top1,selected
+outlier,mild,Deletion only,0.02,0,0.625,0.4375,False
+outlier,mild,Deletion only,0.02,1,0.625,0.4375,False
+outlier,mild,Deletion only,0.02,2,0.625,0.4375,False
+outlier,mild,Deletion only,0.02,3,0.5,0.25,False
+outlier,mild,Deletion only,0.02,4,0.5,0.25,False
+outlier,mild,Deletion only,0.02,5,0.5,0.25,False
+outlier,mild,Deletion only,0.02,6,0.5,0.25,False
+outlier,mild,Deletion only,0.02,7,0.5,0.25,False
+outlier,mild,Deletion only,0.02,8,0.625,0.4375,False
+outlier,mild,Deletion only,0.02,9,0.5,0.25,False
+outlier,mild,Deletion only,0.02,10,0.5,0.25,False
+outlier,mild,Deletion only,0.02,11,0.5,0.25,False
+outlier,mild,Deletion only,0.02,12,0.5,0.25,False
+outlier,mild,Deletion only,0.02,13,0.5,0.25,False
+outlier,mild,Deletion only,0.02,14,0.5,0.25,False
+outlier,mild,Deletion only,0.02,15,0.5,0.25,False
+outlier,mild,Deletion only,0.045,0,1.0,1.0,True
+outlier,mild,Deletion only,0.045,1,1.0,1.0,True
+outlier,mild,Deletion only,0.045,2,1.0,1.0,True
+outlier,mild,Deletion only,0.045,3,0.9166666666666666,0.75,True
+outlier,mild,Deletion only,0.045,4,0.9583333333333334,0.875,True
+outlier,mild,Deletion only,0.045,5,1.0,1.0,True
+outlier,mild,Deletion only,0.045,6,1.0,1.0,True
+outlier,mild,Deletion only,0.045,7,1.0,1.0,True
+outlier,mild,Deletion only,0.045,8,1.0,1.0,True
+outlier,mild,Deletion only,0.045,9,1.0,1.0,True
+outlier,mild,Deletion only,0.045,10,1.0,1.0,True
+outlier,mild,Deletion only,0.045,11,1.0,1.0,True
+outlier,mild,Deletion only,0.045,12,1.0,1.0,True
+outlier,mild,Deletion only,0.045,13,0.9166666666666666,0.75,True
+outlier,mild,Deletion only,0.045,14,1.0,1.0,True
+outlier,mild,Deletion only,0.045,15,1.0,1.0,True
+outlier,mild,Deletion only,0.085,0,1.0,1.0,False
+outlier,mild,Deletion only,0.085,1,1.0,1.0,False
+outlier,mild,Deletion only,0.085,2,0.96875,0.875,False
+outlier,mild,Deletion only,0.085,3,0.9375,0.75,False
+outlier,mild,Deletion only,0.085,4,0.8333333333333334,0.75,False
+outlier,mild,Deletion only,0.085,5,1.0,1.0,False
+outlier,mild,Deletion only,0.085,6,0.9166666666666666,0.75,False
+outlier,mild,Deletion only,0.085,7,1.0,1.0,False
+outlier,mild,Deletion only,0.085,8,0.9166666666666666,0.875,False
+outlier,mild,Deletion only,0.085,9,0.8854166666666666,0.75,False
+outlier,mild,Deletion only,0.085,10,0.9895833333333334,1.0,False
+outlier,mild,Deletion only,0.085,11,0.8541666666666666,0.625,False
+outlier,mild,Deletion only,0.085,12,0.8333333333333334,0.5,False
+outlier,mild,Deletion only,0.085,13,0.8958333333333334,0.75,False
+outlier,mild,Deletion only,0.085,14,0.875,0.75,False
+outlier,mild,Deletion only,0.085,15,0.9375,0.75,False
+outlier,mild,Deletion only,0.15,0,0.875,0.7083333333333333,False
+outlier,mild,Deletion only,0.15,1,0.8333333333333334,0.5833333333333333,False
+outlier,mild,Deletion only,0.15,2,0.875,0.625,False
+outlier,mild,Deletion only,0.15,3,0.875,0.625,False
+outlier,mild,Deletion only,0.15,4,0.75,0.49999999999999994,False
+outlier,mild,Deletion only,0.15,5,0.9583333333333334,0.875,False
+outlier,mild,Deletion only,0.15,6,0.875,0.625,False
+outlier,mild,Deletion only,0.15,7,0.8333333333333334,0.5833333333333333,False
+outlier,mild,Deletion only,0.15,8,0.75,0.41666666666666663,False
+outlier,mild,Deletion only,0.15,9,0.7916666666666666,0.5416666666666666,False
+outlier,mild,Deletion only,0.15,10,0.875,0.625,False
+outlier,mild,Deletion only,0.15,11,0.8333333333333334,0.5833333333333333,False
+outlier,mild,Deletion only,0.15,12,0.75,0.49999999999999994,False
+outlier,mild,Deletion only,0.15,13,0.625,0.31249999999999994,False
+outlier,mild,Deletion only,0.15,14,0.875,0.625,False
+outlier,mild,Deletion only,0.15,15,0.7083333333333334,0.3958333333333333,False
+outlier,mild,Insertion only,0.02,0,0.5,0.25,False
+outlier,mild,Insertion only,0.02,1,0.5,0.25,False
+outlier,mild,Insertion only,0.02,2,0.5,0.25,False
+outlier,mild,Insertion only,0.02,3,0.5,0.25,False
+outlier,mild,Insertion only,0.02,4,0.5,0.25,False
+outlier,mild,Insertion only,0.02,5,0.5,0.25,False
+outlier,mild,Insertion only,0.02,6,0.5,0.25,False
+outlier,mild,Insertion only,0.02,7,0.5,0.25,False
+outlier,mild,Insertion only,0.02,8,0.5,0.25,False
+outlier,mild,Insertion only,0.02,9,0.5,0.25,False
+outlier,mild,Insertion only,0.02,10,0.5,0.25,False
+outlier,mild,Insertion only,0.02,11,0.5,0.25,False
+outlier,mild,Insertion only,0.02,12,0.5,0.25,False
+outlier,mild,Insertion only,0.02,13,0.5,0.25,False
+outlier,mild,Insertion only,0.02,14,0.5,0.25,False
+outlier,mild,Insertion only,0.02,15,0.5,0.25,False
+outlier,mild,Insertion only,0.045,0,0.5,0.25,False
+outlier,mild,Insertion only,0.045,1,0.5,0.25,False
+outlier,mild,Insertion only,0.045,2,0.5,0.25,False
+outlier,mild,Insertion only,0.045,3,0.5,0.25,False
+outlier,mild,Insertion only,0.045,4,0.5,0.25,False
+outlier,mild,Insertion only,0.045,5,0.5,0.25,False
+outlier,mild,Insertion only,0.045,6,0.5,0.25,False
+outlier,mild,Insertion only,0.045,7,0.5,0.25,False
+outlier,mild,Insertion only,0.045,8,0.5,0.25,False
+outlier,mild,Insertion only,0.045,9,0.5,0.25,False
+outlier,mild,Insertion only,0.045,10,0.5,0.25,False
+outlier,mild,Insertion only,0.045,11,0.5,0.25,False
+outlier,mild,Insertion only,0.045,12,0.5,0.25,False
+outlier,mild,Insertion only,0.045,13,0.5,0.25,False
+outlier,mild,Insertion only,0.045,14,0.5,0.25,False
+outlier,mild,Insertion only,0.045,15,0.5,0.25,False
+outlier,mild,Insertion only,0.085,0,0.5,0.25,False
+outlier,mild,Insertion only,0.085,1,0.75,0.625,False
+outlier,mild,Insertion only,0.085,2,0.625,0.4375,False
+outlier,mild,Insertion only,0.085,3,0.625,0.4375,False
+outlier,mild,Insertion only,0.085,4,0.625,0.4375,False
+outlier,mild,Insertion only,0.085,5,0.75,0.625,False
+outlier,mild,Insertion only,0.085,6,0.5,0.25,False
+outlier,mild,Insertion only,0.085,7,0.5,0.25,False
+outlier,mild,Insertion only,0.085,8,0.7083333333333334,0.5,False
+outlier,mild,Insertion only,0.085,9,0.5833333333333334,0.375,False
+outlier,mild,Insertion only,0.085,10,0.5,0.25,False
+outlier,mild,Insertion only,0.085,11,0.5,0.25,False
+outlier,mild,Insertion only,0.085,12,0.6666666666666666,0.5,False
+outlier,mild,Insertion only,0.085,13,0.625,0.4375,False
+outlier,mild,Insertion only,0.085,14,0.5,0.25,False
+outlier,mild,Insertion only,0.085,15,0.5,0.25,False
+outlier,mild,Insertion only,0.15,0,0.875,0.7083333333333333,True
+outlier,mild,Insertion only,0.15,1,0.8333333333333334,0.5833333333333333,True
+outlier,mild,Insertion only,0.15,2,0.875,0.625,True
+outlier,mild,Insertion only,0.15,3,0.875,0.625,True
+outlier,mild,Insertion only,0.15,4,0.75,0.49999999999999994,True
+outlier,mild,Insertion only,0.15,5,0.9583333333333334,0.875,True
+outlier,mild,Insertion only,0.15,6,0.875,0.625,True
+outlier,mild,Insertion only,0.15,7,0.8333333333333334,0.5833333333333333,True
+outlier,mild,Insertion only,0.15,8,0.75,0.41666666666666663,True
+outlier,mild,Insertion only,0.15,9,0.7916666666666666,0.5416666666666666,True
+outlier,mild,Insertion only,0.15,10,0.875,0.625,True
+outlier,mild,Insertion only,0.15,11,0.8333333333333334,0.5833333333333333,True
+outlier,mild,Insertion only,0.15,12,0.75,0.49999999999999994,True
+outlier,mild,Insertion only,0.15,13,0.625,0.31249999999999994,True
+outlier,mild,Insertion only,0.15,14,0.875,0.625,True
+outlier,mild,Insertion only,0.15,15,0.7083333333333334,0.3958333333333333,True
+outlier,mild,Combined,0.02,0,1.0,1.0,True
+outlier,mild,Combined,0.02,1,1.0,1.0,True
+outlier,mild,Combined,0.02,2,1.0,1.0,True
+outlier,mild,Combined,0.02,3,0.9583333333333334,1.0,True
+outlier,mild,Combined,0.02,4,1.0,1.0,True
+outlier,mild,Combined,0.02,5,1.0,1.0,True
+outlier,mild,Combined,0.02,6,1.0,1.0,True
+outlier,mild,Combined,0.02,7,1.0,1.0,True
+outlier,mild,Combined,0.02,8,1.0,1.0,True
+outlier,mild,Combined,0.02,9,1.0,1.0,True
+outlier,mild,Combined,0.02,10,1.0,1.0,True
+outlier,mild,Combined,0.02,11,1.0,1.0,True
+outlier,mild,Combined,0.02,12,1.0,1.0,True
+outlier,mild,Combined,0.02,13,0.96875,1.0,True
+outlier,mild,Combined,0.02,14,1.0,1.0,True
+outlier,mild,Combined,0.02,15,1.0,1.0,True
+outlier,mild,Combined,0.045,0,1.0,1.0,False
+outlier,mild,Combined,0.045,1,1.0,1.0,False
+outlier,mild,Combined,0.045,2,1.0,1.0,False
+outlier,mild,Combined,0.045,3,0.9166666666666666,0.75,False
+outlier,mild,Combined,0.045,4,0.9583333333333334,0.875,False
+outlier,mild,Combined,0.045,5,1.0,1.0,False
+outlier,mild,Combined,0.045,6,1.0,1.0,False
+outlier,mild,Combined,0.045,7,1.0,1.0,False
+outlier,mild,Combined,0.045,8,1.0,1.0,False
+outlier,mild,Combined,0.045,9,1.0,1.0,False
+outlier,mild,Combined,0.045,10,1.0,1.0,False
+outlier,mild,Combined,0.045,11,1.0,1.0,False
+outlier,mild,Combined,0.045,12,1.0,1.0,False
+outlier,mild,Combined,0.045,13,0.9166666666666666,0.75,False
+outlier,mild,Combined,0.045,14,1.0,1.0,False
+outlier,mild,Combined,0.045,15,1.0,1.0,False
+outlier,mild,Combined,0.085,0,1.0,1.0,False
+outlier,mild,Combined,0.085,1,1.0,1.0,False
+outlier,mild,Combined,0.085,2,0.96875,0.875,False
+outlier,mild,Combined,0.085,3,0.9375,0.75,False
+outlier,mild,Combined,0.085,4,0.8333333333333334,0.75,False
+outlier,mild,Combined,0.085,5,1.0,1.0,False
+outlier,mild,Combined,0.085,6,0.9166666666666666,0.75,False
+outlier,mild,Combined,0.085,7,1.0,1.0,False
+outlier,mild,Combined,0.085,8,0.9166666666666666,0.875,False
+outlier,mild,Combined,0.085,9,0.8854166666666666,0.75,False
+outlier,mild,Combined,0.085,10,0.9895833333333334,1.0,False
+outlier,mild,Combined,0.085,11,0.8541666666666666,0.625,False
+outlier,mild,Combined,0.085,12,0.8333333333333334,0.5,False
+outlier,mild,Combined,0.085,13,0.8958333333333334,0.75,False
+outlier,mild,Combined,0.085,14,0.8541666666666666,0.5833333333333333,False
+outlier,mild,Combined,0.085,15,0.9270833333333334,0.75,False
+outlier,mild,Combined,0.15,0,0.875,0.7083333333333333,False
+outlier,mild,Combined,0.15,1,0.8333333333333334,0.5833333333333333,False
+outlier,mild,Combined,0.15,2,0.875,0.625,False
+outlier,mild,Combined,0.15,3,0.875,0.625,False
+outlier,mild,Combined,0.15,4,0.75,0.49999999999999994,False
+outlier,mild,Combined,0.15,5,0.9583333333333334,0.875,False
+outlier,mild,Combined,0.15,6,0.875,0.625,False
+outlier,mild,Combined,0.15,7,0.8333333333333334,0.5833333333333333,False
+outlier,mild,Combined,0.15,8,0.75,0.41666666666666663,False
+outlier,mild,Combined,0.15,9,0.7916666666666666,0.5416666666666666,False
+outlier,mild,Combined,0.15,10,0.875,0.625,False
+outlier,mild,Combined,0.15,11,0.8333333333333334,0.5833333333333333,False
+outlier,mild,Combined,0.15,12,0.75,0.49999999999999994,False
+outlier,mild,Combined,0.15,13,0.625,0.31249999999999994,False
+outlier,mild,Combined,0.15,14,0.875,0.625,False
+outlier,mild,Combined,0.15,15,0.7083333333333334,0.3958333333333333,False
+outlier,mild,Discrete Fréchet,,0,0.9791666666666666,1.0,True
+outlier,mild,Discrete Fréchet,,1,0.9166666666666666,0.75,True
+outlier,mild,Discrete Fréchet,,2,0.9375,0.75,True
+outlier,mild,Discrete Fréchet,,3,0.9375,1.0,True
+outlier,mild,Discrete Fréchet,,4,0.875,0.75,True
+outlier,mild,Discrete Fréchet,,5,1.0,1.0,True
+outlier,mild,Discrete Fréchet,,6,0.9791666666666666,0.75,True
+outlier,mild,Discrete Fréchet,,7,0.9375,0.75,True
+outlier,mild,Discrete Fréchet,,8,0.8541666666666666,0.75,True
+outlier,mild,Discrete Fréchet,,9,0.8541666666666666,0.5,True
+outlier,mild,Discrete Fréchet,,10,0.8958333333333334,0.5,True
+outlier,mild,Discrete Fréchet,,11,0.8125,0.5,True
+outlier,mild,Discrete Fréchet,,12,0.7708333333333334,0.5,True
+outlier,mild,Discrete Fréchet,,13,0.7708333333333334,0.5,True
+outlier,mild,Discrete Fréchet,,14,0.9375,0.75,True
+outlier,mild,Discrete Fréchet,,15,0.9583333333333334,0.75,True
+outlier,mild,EDR,0.02,0,1.0,1.0,True
+outlier,mild,EDR,0.02,1,1.0,1.0,True
+outlier,mild,EDR,0.02,2,1.0,1.0,True
+outlier,mild,EDR,0.02,3,0.9583333333333334,1.0,True
+outlier,mild,EDR,0.02,4,1.0,1.0,True
+outlier,mild,EDR,0.02,5,1.0,1.0,True
+outlier,mild,EDR,0.02,6,1.0,1.0,True
+outlier,mild,EDR,0.02,7,1.0,1.0,True
+outlier,mild,EDR,0.02,8,1.0,1.0,True
+outlier,mild,EDR,0.02,9,1.0,1.0,True
+outlier,mild,EDR,0.02,10,1.0,1.0,True
+outlier,mild,EDR,0.02,11,1.0,1.0,True
+outlier,mild,EDR,0.02,12,1.0,1.0,True
+outlier,mild,EDR,0.02,13,0.9791666666666666,1.0,True
+outlier,mild,EDR,0.02,14,1.0,1.0,True
+outlier,mild,EDR,0.02,15,1.0,1.0,True
+outlier,mild,EDR,0.045,0,1.0,1.0,False
+outlier,mild,EDR,0.045,1,1.0,1.0,False
+outlier,mild,EDR,0.045,2,1.0,1.0,False
+outlier,mild,EDR,0.045,3,0.9166666666666666,0.75,False
+outlier,mild,EDR,0.045,4,1.0,1.0,False
+outlier,mild,EDR,0.045,5,1.0,1.0,False
+outlier,mild,EDR,0.045,6,1.0,1.0,False
+outlier,mild,EDR,0.045,7,1.0,1.0,False
+outlier,mild,EDR,0.045,8,1.0,1.0,False
+outlier,mild,EDR,0.045,9,1.0,1.0,False
+outlier,mild,EDR,0.045,10,1.0,1.0,False
+outlier,mild,EDR,0.045,11,1.0,1.0,False
+outlier,mild,EDR,0.045,12,1.0,1.0,False
+outlier,mild,EDR,0.045,13,0.9166666666666666,0.75,False
+outlier,mild,EDR,0.045,14,1.0,1.0,False
+outlier,mild,EDR,0.045,15,1.0,1.0,False
+outlier,mild,EDR,0.085,0,1.0,1.0,False
+outlier,mild,EDR,0.085,1,1.0,1.0,False
+outlier,mild,EDR,0.085,2,0.9583333333333334,0.875,False
+outlier,mild,EDR,0.085,3,0.9166666666666666,0.75,False
+outlier,mild,EDR,0.085,4,0.8333333333333334,0.5833333333333333,False
+outlier,mild,EDR,0.085,5,1.0,1.0,False
+outlier,mild,EDR,0.085,6,0.9166666666666666,0.75,False
+outlier,mild,EDR,0.085,7,1.0,1.0,False
+outlier,mild,EDR,0.085,8,0.9166666666666666,0.75,False
+outlier,mild,EDR,0.085,9,0.9166666666666666,0.75,False
+outlier,mild,EDR,0.085,10,1.0,1.0,False
+outlier,mild,EDR,0.085,11,0.9583333333333334,0.875,False
+outlier,mild,EDR,0.085,12,0.8333333333333334,0.5833333333333333,False
+outlier,mild,EDR,0.085,13,0.9166666666666666,0.75,False
+outlier,mild,EDR,0.085,14,0.9166666666666666,0.75,False
+outlier,mild,EDR,0.085,15,0.9583333333333334,0.875,False
+outlier,mild,EDR,0.15,0,0.9166666666666666,0.75,False
+outlier,mild,EDR,0.15,1,0.8333333333333334,0.5833333333333333,False
+outlier,mild,EDR,0.15,2,0.8333333333333334,0.5,False
+outlier,mild,EDR,0.15,3,0.9166666666666666,0.75,False
+outlier,mild,EDR,0.15,4,0.75,0.49999999999999994,False
+outlier,mild,EDR,0.15,5,1.0,1.0,False
+outlier,mild,EDR,0.15,6,0.875,0.625,False
+outlier,mild,EDR,0.15,7,0.8333333333333334,0.5833333333333333,False
+outlier,mild,EDR,0.15,8,0.7083333333333334,0.37499999999999994,False
+outlier,mild,EDR,0.15,9,0.8333333333333334,0.5833333333333333,False
+outlier,mild,EDR,0.15,10,0.9166666666666666,0.75,False
+outlier,mild,EDR,0.15,11,0.8333333333333334,0.5833333333333333,False
+outlier,mild,EDR,0.15,12,0.75,0.49999999999999994,False
+outlier,mild,EDR,0.15,13,0.5833333333333334,0.29166666666666663,False
+outlier,mild,EDR,0.15,14,0.75,0.49999999999999994,False
+outlier,mild,EDR,0.15,15,0.8333333333333334,0.5,False
+outlier,mild,LCSS,0.02,0,1.0,1.0,True
+outlier,mild,LCSS,0.02,1,1.0,1.0,True
+outlier,mild,LCSS,0.02,2,1.0,1.0,True
+outlier,mild,LCSS,0.02,3,0.9583333333333334,1.0,True
+outlier,mild,LCSS,0.02,4,1.0,1.0,True
+outlier,mild,LCSS,0.02,5,1.0,1.0,True
+outlier,mild,LCSS,0.02,6,1.0,1.0,True
+outlier,mild,LCSS,0.02,7,1.0,1.0,True
+outlier,mild,LCSS,0.02,8,1.0,1.0,True
+outlier,mild,LCSS,0.02,9,1.0,1.0,True
+outlier,mild,LCSS,0.02,10,1.0,1.0,True
+outlier,mild,LCSS,0.02,11,1.0,1.0,True
+outlier,mild,LCSS,0.02,12,1.0,1.0,True
+outlier,mild,LCSS,0.02,13,0.9791666666666666,1.0,True
+outlier,mild,LCSS,0.02,14,1.0,1.0,True
+outlier,mild,LCSS,0.02,15,1.0,1.0,True
+outlier,mild,LCSS,0.045,0,1.0,1.0,False
+outlier,mild,LCSS,0.045,1,1.0,1.0,False
+outlier,mild,LCSS,0.045,2,1.0,1.0,False
+outlier,mild,LCSS,0.045,3,0.9166666666666666,0.75,False
+outlier,mild,LCSS,0.045,4,1.0,1.0,False
+outlier,mild,LCSS,0.045,5,1.0,1.0,False
+outlier,mild,LCSS,0.045,6,1.0,1.0,False
+outlier,mild,LCSS,0.045,7,1.0,1.0,False
+outlier,mild,LCSS,0.045,8,1.0,1.0,False
+outlier,mild,LCSS,0.045,9,1.0,1.0,False
+outlier,mild,LCSS,0.045,10,1.0,1.0,False
+outlier,mild,LCSS,0.045,11,1.0,1.0,False
+outlier,mild,LCSS,0.045,12,1.0,1.0,False
+outlier,mild,LCSS,0.045,13,0.9166666666666666,0.75,False
+outlier,mild,LCSS,0.045,14,1.0,1.0,False
+outlier,mild,LCSS,0.045,15,1.0,1.0,False
+outlier,mild,LCSS,0.085,0,1.0,1.0,False
+outlier,mild,LCSS,0.085,1,1.0,1.0,False
+outlier,mild,LCSS,0.085,2,0.9583333333333334,0.875,False
+outlier,mild,LCSS,0.085,3,0.9166666666666666,0.75,False
+outlier,mild,LCSS,0.085,4,0.8333333333333334,0.5833333333333333,False
+outlier,mild,LCSS,0.085,5,1.0,1.0,False
+outlier,mild,LCSS,0.085,6,0.9166666666666666,0.75,False
+outlier,mild,LCSS,0.085,7,1.0,1.0,False
+outlier,mild,LCSS,0.085,8,0.9166666666666666,0.75,False
+outlier,mild,LCSS,0.085,9,0.9166666666666666,0.75,False
+outlier,mild,LCSS,0.085,10,1.0,1.0,False
+outlier,mild,LCSS,0.085,11,0.9583333333333334,0.875,False
+outlier,mild,LCSS,0.085,12,0.8333333333333334,0.5833333333333333,False
+outlier,mild,LCSS,0.085,13,0.9166666666666666,0.75,False
+outlier,mild,LCSS,0.085,14,0.9166666666666666,0.75,False
+outlier,mild,LCSS,0.085,15,0.9583333333333334,0.875,False
+outlier,mild,LCSS,0.15,0,0.9166666666666666,0.75,False
+outlier,mild,LCSS,0.15,1,0.8333333333333334,0.5833333333333333,False
+outlier,mild,LCSS,0.15,2,0.8333333333333334,0.5,False
+outlier,mild,LCSS,0.15,3,0.9166666666666666,0.75,False
+outlier,mild,LCSS,0.15,4,0.75,0.49999999999999994,False
+outlier,mild,LCSS,0.15,5,1.0,1.0,False
+outlier,mild,LCSS,0.15,6,0.875,0.625,False
+outlier,mild,LCSS,0.15,7,0.8333333333333334,0.5833333333333333,False
+outlier,mild,LCSS,0.15,8,0.7083333333333334,0.37499999999999994,False
+outlier,mild,LCSS,0.15,9,0.8333333333333334,0.5833333333333333,False
+outlier,mild,LCSS,0.15,10,0.9166666666666666,0.75,False
+outlier,mild,LCSS,0.15,11,0.8333333333333334,0.5833333333333333,False
+outlier,mild,LCSS,0.15,12,0.75,0.49999999999999994,False
+outlier,mild,LCSS,0.15,13,0.5833333333333334,0.29166666666666663,False
+outlier,mild,LCSS,0.15,14,0.75,0.49999999999999994,False
+outlier,mild,LCSS,0.15,15,0.8333333333333334,0.5,False
+outlier,strong,Deletion only,0.02,0,0.625,0.4375,False
+outlier,strong,Deletion only,0.02,1,0.625,0.4375,False
+outlier,strong,Deletion only,0.02,2,0.625,0.4375,False
+outlier,strong,Deletion only,0.02,3,0.5,0.25,False
+outlier,strong,Deletion only,0.02,4,0.5,0.25,False
+outlier,strong,Deletion only,0.02,5,0.5,0.25,False
+outlier,strong,Deletion only,0.02,6,0.5,0.25,False
+outlier,strong,Deletion only,0.02,7,0.5,0.25,False
+outlier,strong,Deletion only,0.02,8,0.625,0.4375,False
+outlier,strong,Deletion only,0.02,9,0.5,0.25,False
+outlier,strong,Deletion only,0.02,10,0.5,0.25,False
+outlier,strong,Deletion only,0.02,11,0.5,0.25,False
+outlier,strong,Deletion only,0.02,12,0.5,0.25,False
+outlier,strong,Deletion only,0.02,13,0.5,0.25,False
+outlier,strong,Deletion only,0.02,14,0.5,0.25,False
+outlier,strong,Deletion only,0.02,15,0.5,0.25,False
+outlier,strong,Deletion only,0.045,0,1.0,1.0,True
+outlier,strong,Deletion only,0.045,1,1.0,1.0,True
+outlier,strong,Deletion only,0.045,2,1.0,1.0,True
+outlier,strong,Deletion only,0.045,3,0.9166666666666666,0.75,True
+outlier,strong,Deletion only,0.045,4,0.9583333333333334,0.875,True
+outlier,strong,Deletion only,0.045,5,1.0,1.0,True
+outlier,strong,Deletion only,0.045,6,1.0,1.0,True
+outlier,strong,Deletion only,0.045,7,1.0,1.0,True
+outlier,strong,Deletion only,0.045,8,1.0,1.0,True
+outlier,strong,Deletion only,0.045,9,1.0,1.0,True
+outlier,strong,Deletion only,0.045,10,1.0,1.0,True
+outlier,strong,Deletion only,0.045,11,1.0,1.0,True
+outlier,strong,Deletion only,0.045,12,1.0,1.0,True
+outlier,strong,Deletion only,0.045,13,0.9166666666666666,0.75,True
+outlier,strong,Deletion only,0.045,14,1.0,1.0,True
+outlier,strong,Deletion only,0.045,15,1.0,1.0,True
+outlier,strong,Deletion only,0.085,0,1.0,1.0,False
+outlier,strong,Deletion only,0.085,1,1.0,1.0,False
+outlier,strong,Deletion only,0.085,2,0.9583333333333334,0.875,False
+outlier,strong,Deletion only,0.085,3,0.9166666666666666,0.75,False
+outlier,strong,Deletion only,0.085,4,0.8333333333333334,0.5833333333333333,False
+outlier,strong,Deletion only,0.085,5,1.0,1.0,False
+outlier,strong,Deletion only,0.085,6,0.9166666666666666,0.75,False
+outlier,strong,Deletion only,0.085,7,1.0,1.0,False
+outlier,strong,Deletion only,0.085,8,0.9166666666666666,0.75,False
+outlier,strong,Deletion only,0.085,9,0.9166666666666666,0.75,False
+outlier,strong,Deletion only,0.085,10,1.0,1.0,False
+outlier,strong,Deletion only,0.085,11,0.875,0.625,False
+outlier,strong,Deletion only,0.085,12,0.8333333333333334,0.5833333333333333,False
+outlier,strong,Deletion only,0.085,13,0.875,0.625,False
+outlier,strong,Deletion only,0.085,14,0.9166666666666666,0.75,False
+outlier,strong,Deletion only,0.085,15,0.9166666666666666,0.75,False
+outlier,strong,Deletion only,0.15,0,0.90625,0.75,False
+outlier,strong,Deletion only,0.15,1,0.8333333333333334,0.5833333333333333,False
+outlier,strong,Deletion only,0.15,2,0.7916666666666666,0.375,False
+outlier,strong,Deletion only,0.15,3,0.7916666666666666,0.375,False
+outlier,strong,Deletion only,0.15,4,0.7083333333333334,0.41666666666666663,False
+outlier,strong,Deletion only,0.15,5,0.9583333333333334,0.875,False
+outlier,strong,Deletion only,0.15,6,0.8333333333333334,0.5,False
+outlier,strong,Deletion only,0.15,7,0.7916666666666666,0.4583333333333333,False
+outlier,strong,Deletion only,0.15,8,0.6666666666666666,0.375,False
+outlier,strong,Deletion only,0.15,9,0.7708333333333334,0.5833333333333333,False
+outlier,strong,Deletion only,0.15,10,0.8958333333333334,0.625,False
+outlier,strong,Deletion only,0.15,11,0.7916666666666666,0.5416666666666666,False
+outlier,strong,Deletion only,0.15,12,0.7916666666666666,0.5,False
+outlier,strong,Deletion only,0.15,13,0.5833333333333334,0.25,False
+outlier,strong,Deletion only,0.15,14,0.8125,0.49999999999999994,False
+outlier,strong,Deletion only,0.15,15,0.5416666666666666,0.2708333333333333,False
+outlier,strong,Insertion only,0.02,0,0.5,0.25,True
+outlier,strong,Insertion only,0.02,1,0.5,0.25,True
+outlier,strong,Insertion only,0.02,2,0.5,0.25,True
+outlier,strong,Insertion only,0.02,3,0.5,0.25,True
+outlier,strong,Insertion only,0.02,4,0.5,0.25,True
+outlier,strong,Insertion only,0.02,5,0.5,0.25,True
+outlier,strong,Insertion only,0.02,6,0.5,0.25,True
+outlier,strong,Insertion only,0.02,7,0.5,0.25,True
+outlier,strong,Insertion only,0.02,8,0.5,0.25,True
+outlier,strong,Insertion only,0.02,9,0.5,0.25,True
+outlier,strong,Insertion only,0.02,10,0.5,0.25,True
+outlier,strong,Insertion only,0.02,11,0.5,0.25,True
+outlier,strong,Insertion only,0.02,12,0.5,0.25,True
+outlier,strong,Insertion only,0.02,13,0.5,0.25,True
+outlier,strong,Insertion only,0.02,14,0.5,0.25,True
+outlier,strong,Insertion only,0.02,15,0.5,0.25,True
+outlier,strong,Insertion only,0.045,0,0.5,0.25,False
+outlier,strong,Insertion only,0.045,1,0.5,0.25,False
+outlier,strong,Insertion only,0.045,2,0.5,0.25,False
+outlier,strong,Insertion only,0.045,3,0.5,0.25,False
+outlier,strong,Insertion only,0.045,4,0.5,0.25,False
+outlier,strong,Insertion only,0.045,5,0.5,0.25,False
+outlier,strong,Insertion only,0.045,6,0.5,0.25,False
+outlier,strong,Insertion only,0.045,7,0.5,0.25,False
+outlier,strong,Insertion only,0.045,8,0.5,0.25,False
+outlier,strong,Insertion only,0.045,9,0.5,0.25,False
+outlier,strong,Insertion only,0.045,10,0.5,0.25,False
+outlier,strong,Insertion only,0.045,11,0.5,0.25,False
+outlier,strong,Insertion only,0.045,12,0.5,0.25,False
+outlier,strong,Insertion only,0.045,13,0.5,0.25,False
+outlier,strong,Insertion only,0.045,14,0.5,0.25,False
+outlier,strong,Insertion only,0.045,15,0.5,0.25,False
+outlier,strong,Insertion only,0.085,0,0.5,0.25,False
+outlier,strong,Insertion only,0.085,1,0.5,0.25,False
+outlier,strong,Insertion only,0.085,2,0.5,0.25,False
+outlier,strong,Insertion only,0.085,3,0.5,0.25,False
+outlier,strong,Insertion only,0.085,4,0.5,0.25,False
+outlier,strong,Insertion only,0.085,5,0.5,0.25,False
+outlier,strong,Insertion only,0.085,6,0.5,0.25,False
+outlier,strong,Insertion only,0.085,7,0.5,0.25,False
+outlier,strong,Insertion only,0.085,8,0.5,0.25,False
+outlier,strong,Insertion only,0.085,9,0.5,0.25,False
+outlier,strong,Insertion only,0.085,10,0.5,0.25,False
+outlier,strong,Insertion only,0.085,11,0.5,0.25,False
+outlier,strong,Insertion only,0.085,12,0.5,0.25,False
+outlier,strong,Insertion only,0.085,13,0.5,0.25,False
+outlier,strong,Insertion only,0.085,14,0.5,0.25,False
+outlier,strong,Insertion only,0.085,15,0.5,0.25,False
+outlier,strong,Insertion only,0.15,0,0.5,0.25,False
+outlier,strong,Insertion only,0.15,1,0.5,0.25,False
+outlier,strong,Insertion only,0.15,2,0.5,0.25,False
+outlier,strong,Insertion only,0.15,3,0.5,0.25,False
+outlier,strong,Insertion only,0.15,4,0.5,0.25,False
+outlier,strong,Insertion only,0.15,5,0.5,0.25,False
+outlier,strong,Insertion only,0.15,6,0.5,0.25,False
+outlier,strong,Insertion only,0.15,7,0.5,0.25,False
+outlier,strong,Insertion only,0.15,8,0.5,0.25,False
+outlier,strong,Insertion only,0.15,9,0.5,0.25,False
+outlier,strong,Insertion only,0.15,10,0.5,0.25,False
+outlier,strong,Insertion only,0.15,11,0.5,0.25,False
+outlier,strong,Insertion only,0.15,12,0.5,0.25,False
+outlier,strong,Insertion only,0.15,13,0.5,0.25,False
+outlier,strong,Insertion only,0.15,14,0.5,0.25,False
+outlier,strong,Insertion only,0.15,15,0.5,0.25,False
+outlier,strong,Combined,0.02,0,1.0,1.0,True
+outlier,strong,Combined,0.02,1,1.0,1.0,True
+outlier,strong,Combined,0.02,2,1.0,1.0,True
+outlier,strong,Combined,0.02,3,0.9583333333333334,1.0,True
+outlier,strong,Combined,0.02,4,1.0,1.0,True
+outlier,strong,Combined,0.02,5,1.0,1.0,True
+outlier,strong,Combined,0.02,6,1.0,1.0,True
+outlier,strong,Combined,0.02,7,1.0,1.0,True
+outlier,strong,Combined,0.02,8,1.0,1.0,True
+outlier,strong,Combined,0.02,9,1.0,1.0,True
+outlier,strong,Combined,0.02,10,1.0,1.0,True
+outlier,strong,Combined,0.02,11,1.0,1.0,True
+outlier,strong,Combined,0.02,12,1.0,1.0,True
+outlier,strong,Combined,0.02,13,0.96875,1.0,True
+outlier,strong,Combined,0.02,14,1.0,1.0,True
+outlier,strong,Combined,0.02,15,1.0,1.0,True
+outlier,strong,Combined,0.045,0,1.0,1.0,False
+outlier,strong,Combined,0.045,1,1.0,1.0,False
+outlier,strong,Combined,0.045,2,1.0,1.0,False
+outlier,strong,Combined,0.045,3,0.9166666666666666,0.75,False
+outlier,strong,Combined,0.045,4,0.9583333333333334,0.875,False
+outlier,strong,Combined,0.045,5,1.0,1.0,False
+outlier,strong,Combined,0.045,6,1.0,1.0,False
+outlier,strong,Combined,0.045,7,1.0,1.0,False
+outlier,strong,Combined,0.045,8,1.0,1.0,False
+outlier,strong,Combined,0.045,9,1.0,1.0,False
+outlier,strong,Combined,0.045,10,1.0,1.0,False
+outlier,strong,Combined,0.045,11,1.0,1.0,False
+outlier,strong,Combined,0.045,12,1.0,1.0,False
+outlier,strong,Combined,0.045,13,0.9166666666666666,0.75,False
+outlier,strong,Combined,0.045,14,1.0,1.0,False
+outlier,strong,Combined,0.045,15,1.0,1.0,False
+outlier,strong,Combined,0.085,0,1.0,1.0,False
+outlier,strong,Combined,0.085,1,1.0,1.0,False
+outlier,strong,Combined,0.085,2,0.9583333333333334,0.875,False
+outlier,strong,Combined,0.085,3,0.9166666666666666,0.75,False
+outlier,strong,Combined,0.085,4,0.8333333333333334,0.5833333333333333,False
+outlier,strong,Combined,0.085,5,1.0,1.0,False
+outlier,strong,Combined,0.085,6,0.9166666666666666,0.75,False
+outlier,strong,Combined,0.085,7,1.0,1.0,False
+outlier,strong,Combined,0.085,8,0.9166666666666666,0.75,False
+outlier,strong,Combined,0.085,9,0.9166666666666666,0.75,False
+outlier,strong,Combined,0.085,10,1.0,1.0,False
+outlier,strong,Combined,0.085,11,0.875,0.625,False
+outlier,strong,Combined,0.085,12,0.8333333333333334,0.5833333333333333,False
+outlier,strong,Combined,0.085,13,0.875,0.625,False
+outlier,strong,Combined,0.085,14,0.9166666666666666,0.75,False
+outlier,strong,Combined,0.085,15,0.9166666666666666,0.75,False
+outlier,strong,Combined,0.15,0,0.8125,0.375,False
+outlier,strong,Combined,0.15,1,0.8333333333333334,0.5833333333333333,False
+outlier,strong,Combined,0.15,2,0.7916666666666666,0.375,False
+outlier,strong,Combined,0.15,3,0.7916666666666666,0.375,False
+outlier,strong,Combined,0.15,4,0.7083333333333334,0.41666666666666663,False
+outlier,strong,Combined,0.15,5,0.9583333333333334,0.875,False
+outlier,strong,Combined,0.15,6,0.8333333333333334,0.5,False
+outlier,strong,Combined,0.15,7,0.7916666666666666,0.4583333333333333,False
+outlier,strong,Combined,0.15,8,0.6666666666666666,0.375,False
+outlier,strong,Combined,0.15,9,0.7708333333333334,0.5833333333333333,False
+outlier,strong,Combined,0.15,10,0.8958333333333334,0.625,False
+outlier,strong,Combined,0.15,11,0.7916666666666666,0.5416666666666666,False
+outlier,strong,Combined,0.15,12,0.75,0.5,False
+outlier,strong,Combined,0.15,13,0.5,0.20833333333333331,False
+outlier,strong,Combined,0.15,14,0.8125,0.49999999999999994,False
+outlier,strong,Combined,0.15,15,0.5416666666666666,0.2708333333333333,False
+outlier,strong,Discrete Fréchet,,0,0.625,0.0,True
+outlier,strong,Discrete Fréchet,,1,0.6666666666666666,0.25,True
+outlier,strong,Discrete Fréchet,,2,0.8541666666666666,0.75,True
+outlier,strong,Discrete Fréchet,,3,0.5833333333333334,0.25,True
+outlier,strong,Discrete Fréchet,,4,0.6041666666666666,0.25,True
+outlier,strong,Discrete Fréchet,,5,0.625,0.0,True
+outlier,strong,Discrete Fréchet,,6,0.8958333333333334,0.5,True
+outlier,strong,Discrete Fréchet,,7,0.7916666666666666,0.5,True
+outlier,strong,Discrete Fréchet,,8,0.5208333333333334,0.25,True
+outlier,strong,Discrete Fréchet,,9,0.5625,0.25,True
+outlier,strong,Discrete Fréchet,,10,0.5416666666666666,0.5,True
+outlier,strong,Discrete Fréchet,,11,0.6875,0.25,True
+outlier,strong,Discrete Fréchet,,12,0.8333333333333334,0.75,True
+outlier,strong,Discrete Fréchet,,13,0.5416666666666666,0.25,True
+outlier,strong,Discrete Fréchet,,14,0.875,0.75,True
+outlier,strong,Discrete Fréchet,,15,0.8333333333333334,0.5,True
+outlier,strong,EDR,0.02,0,1.0,1.0,True
+outlier,strong,EDR,0.02,1,1.0,1.0,True
+outlier,strong,EDR,0.02,2,1.0,1.0,True
+outlier,strong,EDR,0.02,3,0.9583333333333334,1.0,True
+outlier,strong,EDR,0.02,4,1.0,1.0,True
+outlier,strong,EDR,0.02,5,1.0,1.0,True
+outlier,strong,EDR,0.02,6,1.0,1.0,True
+outlier,strong,EDR,0.02,7,1.0,1.0,True
+outlier,strong,EDR,0.02,8,1.0,1.0,True
+outlier,strong,EDR,0.02,9,1.0,1.0,True
+outlier,strong,EDR,0.02,10,1.0,1.0,True
+outlier,strong,EDR,0.02,11,1.0,1.0,True
+outlier,strong,EDR,0.02,12,1.0,1.0,True
+outlier,strong,EDR,0.02,13,0.9791666666666666,1.0,True
+outlier,strong,EDR,0.02,14,1.0,1.0,True
+outlier,strong,EDR,0.02,15,1.0,1.0,True
+outlier,strong,EDR,0.045,0,1.0,1.0,False
+outlier,strong,EDR,0.045,1,1.0,1.0,False
+outlier,strong,EDR,0.045,2,1.0,1.0,False
+outlier,strong,EDR,0.045,3,0.9166666666666666,0.75,False
+outlier,strong,EDR,0.045,4,1.0,1.0,False
+outlier,strong,EDR,0.045,5,1.0,1.0,False
+outlier,strong,EDR,0.045,6,1.0,1.0,False
+outlier,strong,EDR,0.045,7,1.0,1.0,False
+outlier,strong,EDR,0.045,8,1.0,1.0,False
+outlier,strong,EDR,0.045,9,1.0,1.0,False
+outlier,strong,EDR,0.045,10,1.0,1.0,False
+outlier,strong,EDR,0.045,11,1.0,1.0,False
+outlier,strong,EDR,0.045,12,1.0,1.0,False
+outlier,strong,EDR,0.045,13,0.9166666666666666,0.75,False
+outlier,strong,EDR,0.045,14,1.0,1.0,False
+outlier,strong,EDR,0.045,15,1.0,1.0,False
+outlier,strong,EDR,0.085,0,1.0,1.0,False
+outlier,strong,EDR,0.085,1,1.0,1.0,False
+outlier,strong,EDR,0.085,2,0.9583333333333334,0.875,False
+outlier,strong,EDR,0.085,3,0.9166666666666666,0.75,False
+outlier,strong,EDR,0.085,4,0.8333333333333334,0.5833333333333333,False
+outlier,strong,EDR,0.085,5,1.0,1.0,False
+outlier,strong,EDR,0.085,6,0.9166666666666666,0.75,False
+outlier,strong,EDR,0.085,7,1.0,1.0,False
+outlier,strong,EDR,0.085,8,0.9166666666666666,0.75,False
+outlier,strong,EDR,0.085,9,0.9166666666666666,0.75,False
+outlier,strong,EDR,0.085,10,1.0,1.0,False
+outlier,strong,EDR,0.085,11,0.9583333333333334,0.875,False
+outlier,strong,EDR,0.085,12,0.8333333333333334,0.5833333333333333,False
+outlier,strong,EDR,0.085,13,0.9166666666666666,0.75,False
+outlier,strong,EDR,0.085,14,0.9166666666666666,0.75,False
+outlier,strong,EDR,0.085,15,0.9583333333333334,0.875,False
+outlier,strong,EDR,0.15,0,0.9583333333333334,0.875,False
+outlier,strong,EDR,0.15,1,0.8333333333333334,0.5833333333333333,False
+outlier,strong,EDR,0.15,2,0.8333333333333334,0.5,False
+outlier,strong,EDR,0.15,3,0.9166666666666666,0.75,False
+outlier,strong,EDR,0.15,4,0.75,0.49999999999999994,False
+outlier,strong,EDR,0.15,5,1.0,1.0,False
+outlier,strong,EDR,0.15,6,0.9166666666666666,0.75,False
+outlier,strong,EDR,0.15,7,0.8333333333333334,0.5833333333333333,False
+outlier,strong,EDR,0.15,8,0.75,0.49999999999999994,False
+outlier,strong,EDR,0.15,9,0.8333333333333334,0.5833333333333333,False
+outlier,strong,EDR,0.15,10,0.9166666666666666,0.75,False
+outlier,strong,EDR,0.15,11,0.8333333333333334,0.5833333333333333,False
+outlier,strong,EDR,0.15,12,0.75,0.49999999999999994,False
+outlier,strong,EDR,0.15,13,0.6666666666666666,0.35416666666666663,False
+outlier,strong,EDR,0.15,14,0.75,0.49999999999999994,False
+outlier,strong,EDR,0.15,15,0.8333333333333334,0.5,False
+outlier,strong,LCSS,0.02,0,1.0,1.0,True
+outlier,strong,LCSS,0.02,1,1.0,1.0,True
+outlier,strong,LCSS,0.02,2,1.0,1.0,True
+outlier,strong,LCSS,0.02,3,0.9583333333333334,1.0,True
+outlier,strong,LCSS,0.02,4,1.0,1.0,True
+outlier,strong,LCSS,0.02,5,1.0,1.0,True
+outlier,strong,LCSS,0.02,6,1.0,1.0,True
+outlier,strong,LCSS,0.02,7,1.0,1.0,True
+outlier,strong,LCSS,0.02,8,1.0,1.0,True
+outlier,strong,LCSS,0.02,9,1.0,1.0,True
+outlier,strong,LCSS,0.02,10,1.0,1.0,True
+outlier,strong,LCSS,0.02,11,1.0,1.0,True
+outlier,strong,LCSS,0.02,12,1.0,1.0,True
+outlier,strong,LCSS,0.02,13,0.9791666666666666,1.0,True
+outlier,strong,LCSS,0.02,14,1.0,1.0,True
+outlier,strong,LCSS,0.02,15,1.0,1.0,True
+outlier,strong,LCSS,0.045,0,1.0,1.0,False
+outlier,strong,LCSS,0.045,1,1.0,1.0,False
+outlier,strong,LCSS,0.045,2,1.0,1.0,False
+outlier,strong,LCSS,0.045,3,0.9166666666666666,0.75,False
+outlier,strong,LCSS,0.045,4,1.0,1.0,False
+outlier,strong,LCSS,0.045,5,1.0,1.0,False
+outlier,strong,LCSS,0.045,6,1.0,1.0,False
+outlier,strong,LCSS,0.045,7,1.0,1.0,False
+outlier,strong,LCSS,0.045,8,1.0,1.0,False
+outlier,strong,LCSS,0.045,9,1.0,1.0,False
+outlier,strong,LCSS,0.045,10,1.0,1.0,False
+outlier,strong,LCSS,0.045,11,1.0,1.0,False
+outlier,strong,LCSS,0.045,12,1.0,1.0,False
+outlier,strong,LCSS,0.045,13,0.9166666666666666,0.75,False
+outlier,strong,LCSS,0.045,14,1.0,1.0,False
+outlier,strong,LCSS,0.045,15,1.0,1.0,False
+outlier,strong,LCSS,0.085,0,1.0,1.0,False
+outlier,strong,LCSS,0.085,1,1.0,1.0,False
+outlier,strong,LCSS,0.085,2,0.9583333333333334,0.875,False
+outlier,strong,LCSS,0.085,3,0.9166666666666666,0.75,False
+outlier,strong,LCSS,0.085,4,0.8333333333333334,0.5833333333333333,False
+outlier,strong,LCSS,0.085,5,1.0,1.0,False
+outlier,strong,LCSS,0.085,6,0.9166666666666666,0.75,False
+outlier,strong,LCSS,0.085,7,1.0,1.0,False
+outlier,strong,LCSS,0.085,8,0.9166666666666666,0.75,False
+outlier,strong,LCSS,0.085,9,0.9166666666666666,0.75,False
+outlier,strong,LCSS,0.085,10,1.0,1.0,False
+outlier,strong,LCSS,0.085,11,0.9583333333333334,0.875,False
+outlier,strong,LCSS,0.085,12,0.8333333333333334,0.5833333333333333,False
+outlier,strong,LCSS,0.085,13,0.9166666666666666,0.75,False
+outlier,strong,LCSS,0.085,14,0.9166666666666666,0.75,False
+outlier,strong,LCSS,0.085,15,0.9583333333333334,0.875,False
+outlier,strong,LCSS,0.15,0,0.9583333333333334,0.875,False
+outlier,strong,LCSS,0.15,1,0.8333333333333334,0.5833333333333333,False
+outlier,strong,LCSS,0.15,2,0.8333333333333334,0.5,False
+outlier,strong,LCSS,0.15,3,0.9166666666666666,0.75,False
+outlier,strong,LCSS,0.15,4,0.75,0.49999999999999994,False
+outlier,strong,LCSS,0.15,5,1.0,1.0,False
+outlier,strong,LCSS,0.15,6,0.9166666666666666,0.75,False
+outlier,strong,LCSS,0.15,7,0.8333333333333334,0.5833333333333333,False
+outlier,strong,LCSS,0.15,8,0.75,0.49999999999999994,False
+outlier,strong,LCSS,0.15,9,0.8333333333333334,0.5833333333333333,False
+outlier,strong,LCSS,0.15,10,0.9166666666666666,0.75,False
+outlier,strong,LCSS,0.15,11,0.8333333333333334,0.5833333333333333,False
+outlier,strong,LCSS,0.15,12,0.75,0.49999999999999994,False
+outlier,strong,LCSS,0.15,13,0.6666666666666666,0.35416666666666663,False
+outlier,strong,LCSS,0.15,14,0.75,0.49999999999999994,False
+outlier,strong,LCSS,0.15,15,0.8333333333333334,0.5,False
+missing,mild,Deletion only,0.02,0,0.5,0.25,False
+missing,mild,Deletion only,0.02,1,0.5,0.25,False
+missing,mild,Deletion only,0.02,2,0.5,0.25,False
+missing,mild,Deletion only,0.02,3,0.5,0.25,False
+missing,mild,Deletion only,0.02,4,0.5,0.25,False
+missing,mild,Deletion only,0.02,5,0.5,0.25,False
+missing,mild,Deletion only,0.02,6,0.5,0.25,False
+missing,mild,Deletion only,0.02,7,0.5,0.25,False
+missing,mild,Deletion only,0.02,8,0.5,0.25,False
+missing,mild,Deletion only,0.02,9,0.5,0.25,False
+missing,mild,Deletion only,0.02,10,0.5,0.25,False
+missing,mild,Deletion only,0.02,11,0.5,0.25,False
+missing,mild,Deletion only,0.02,12,0.5,0.25,False
+missing,mild,Deletion only,0.02,13,0.5,0.25,False
+missing,mild,Deletion only,0.02,14,0.5,0.25,False
+missing,mild,Deletion only,0.02,15,0.5,0.25,False
+missing,mild,Deletion only,0.045,0,0.5,0.25,False
+missing,mild,Deletion only,0.045,1,0.5,0.25,False
+missing,mild,Deletion only,0.045,2,0.5,0.25,False
+missing,mild,Deletion only,0.045,3,0.625,0.4375,False
+missing,mild,Deletion only,0.045,4,0.5,0.25,False
+missing,mild,Deletion only,0.045,5,0.5,0.25,False
+missing,mild,Deletion only,0.045,6,0.625,0.4375,False
+missing,mild,Deletion only,0.045,7,0.625,0.4375,False
+missing,mild,Deletion only,0.045,8,0.625,0.4375,False
+missing,mild,Deletion only,0.045,9,0.625,0.4375,False
+missing,mild,Deletion only,0.045,10,0.5,0.25,False
+missing,mild,Deletion only,0.045,11,0.875,0.8125,False
+missing,mild,Deletion only,0.045,12,0.625,0.4375,False
+missing,mild,Deletion only,0.045,13,0.625,0.4375,False
+missing,mild,Deletion only,0.045,14,0.625,0.4375,False
+missing,mild,Deletion only,0.045,15,0.5,0.25,False
+missing,mild,Deletion only,0.085,0,1.0,1.0,True
+missing,mild,Deletion only,0.085,1,0.875,0.8125,True
+missing,mild,Deletion only,0.085,2,0.9583333333333334,0.875,True
+missing,mild,Deletion only,0.085,3,0.8333333333333334,0.75,True
+missing,mild,Deletion only,0.085,4,0.8333333333333334,0.5833333333333333,True
+missing,mild,Deletion only,0.085,5,1.0,1.0,True
+missing,mild,Deletion only,0.085,6,0.9166666666666666,0.75,True
+missing,mild,Deletion only,0.085,7,0.875,0.8125,True
+missing,mild,Deletion only,0.085,8,0.9166666666666666,0.75,True
+missing,mild,Deletion only,0.085,9,0.9166666666666666,0.75,True
+missing,mild,Deletion only,0.085,10,1.0,1.0,True
+missing,mild,Deletion only,0.085,11,0.9166666666666666,0.75,True
+missing,mild,Deletion only,0.085,12,0.8333333333333334,0.5833333333333333,True
+missing,mild,Deletion only,0.085,13,0.875,0.625,True
+missing,mild,Deletion only,0.085,14,0.9166666666666666,0.75,True
+missing,mild,Deletion only,0.085,15,0.9166666666666666,0.75,True
+missing,mild,Deletion only,0.15,0,0.9166666666666666,0.75,False
+missing,mild,Deletion only,0.15,1,0.8333333333333334,0.5833333333333333,False
+missing,mild,Deletion only,0.15,2,0.8333333333333334,0.5,False
+missing,mild,Deletion only,0.15,3,0.8333333333333334,0.5,False
+missing,mild,Deletion only,0.15,4,0.75,0.49999999999999994,False
+missing,mild,Deletion only,0.15,5,1.0,1.0,False
+missing,mild,Deletion only,0.15,6,0.8333333333333334,0.5,False
+missing,mild,Deletion only,0.15,7,0.8333333333333334,0.5833333333333333,False
+missing,mild,Deletion only,0.15,8,0.6666666666666666,0.35416666666666663,False
+missing,mild,Deletion only,0.15,9,0.75,0.49999999999999994,False
+missing,mild,Deletion only,0.15,10,0.875,0.625,False
+missing,mild,Deletion only,0.15,11,0.7916666666666666,0.5416666666666666,False
+missing,mild,Deletion only,0.15,12,0.75,0.49999999999999994,False
+missing,mild,Deletion only,0.15,13,0.5416666666666666,0.2708333333333333,False
+missing,mild,Deletion only,0.15,14,0.75,0.49999999999999994,False
+missing,mild,Deletion only,0.15,15,0.625,0.3333333333333333,False
+missing,mild,Insertion only,0.02,0,0.625,0.4375,False
+missing,mild,Insertion only,0.02,1,0.625,0.4375,False
+missing,mild,Insertion only,0.02,2,0.75,0.625,False
+missing,mild,Insertion only,0.02,3,0.5,0.25,False
+missing,mild,Insertion only,0.02,4,0.5,0.25,False
+missing,mild,Insertion only,0.02,5,0.75,0.625,False
+missing,mild,Insertion only,0.02,6,0.625,0.4375,False
+missing,mild,Insertion only,0.02,7,0.5,0.25,False
+missing,mild,Insertion only,0.02,8,0.625,0.4375,False
+missing,mild,Insertion only,0.02,9,0.625,0.4375,False
+missing,mild,Insertion only,0.02,10,0.625,0.4375,False
+missing,mild,Insertion only,0.02,11,0.75,0.625,False
+missing,mild,Insertion only,0.02,12,0.625,0.4375,False
+missing,mild,Insertion only,0.02,13,0.5,0.25,False
+missing,mild,Insertion only,0.02,14,0.5,0.25,False
+missing,mild,Insertion only,0.02,15,0.5,0.25,False
+missing,mild,Insertion only,0.045,0,1.0,1.0,True
+missing,mild,Insertion only,0.045,1,1.0,1.0,True
+missing,mild,Insertion only,0.045,2,1.0,1.0,True
+missing,mild,Insertion only,0.045,3,0.9166666666666666,0.75,True
+missing,mild,Insertion only,0.045,4,0.9583333333333334,0.875,True
+missing,mild,Insertion only,0.045,5,1.0,1.0,True
+missing,mild,Insertion only,0.045,6,1.0,1.0,True
+missing,mild,Insertion only,0.045,7,1.0,1.0,True
+missing,mild,Insertion only,0.045,8,1.0,1.0,True
+missing,mild,Insertion only,0.045,9,1.0,1.0,True
+missing,mild,Insertion only,0.045,10,1.0,1.0,True
+missing,mild,Insertion only,0.045,11,1.0,1.0,True
+missing,mild,Insertion only,0.045,12,1.0,1.0,True
+missing,mild,Insertion only,0.045,13,0.9375,0.75,True
+missing,mild,Insertion only,0.045,14,1.0,1.0,True
+missing,mild,Insertion only,0.045,15,1.0,1.0,True
+missing,mild,Insertion only,0.085,0,1.0,1.0,False
+missing,mild,Insertion only,0.085,1,1.0,1.0,False
+missing,mild,Insertion only,0.085,2,0.9583333333333334,0.875,False
+missing,mild,Insertion only,0.085,3,0.9375,0.75,False
+missing,mild,Insertion only,0.085,4,0.8333333333333334,0.5833333333333333,False
+missing,mild,Insertion only,0.085,5,1.0,1.0,False
+missing,mild,Insertion only,0.085,6,0.9166666666666666,0.75,False
+missing,mild,Insertion only,0.085,7,1.0,1.0,False
+missing,mild,Insertion only,0.085,8,0.9166666666666666,0.75,False
+missing,mild,Insertion only,0.085,9,0.9166666666666666,0.75,False
+missing,mild,Insertion only,0.085,10,1.0,1.0,False
+missing,mild,Insertion only,0.085,11,0.9166666666666666,0.75,False
+missing,mild,Insertion only,0.085,12,0.8333333333333334,0.5833333333333333,False
+missing,mild,Insertion only,0.085,13,0.875,0.625,False
+missing,mild,Insertion only,0.085,14,0.9166666666666666,0.75,False
+missing,mild,Insertion only,0.085,15,0.9166666666666666,0.75,False
+missing,mild,Insertion only,0.15,0,0.9166666666666666,0.75,False
+missing,mild,Insertion only,0.15,1,0.8333333333333334,0.5833333333333333,False
+missing,mild,Insertion only,0.15,2,0.8333333333333334,0.5,False
+missing,mild,Insertion only,0.15,3,0.8333333333333334,0.5,False
+missing,mild,Insertion only,0.15,4,0.75,0.49999999999999994,False
+missing,mild,Insertion only,0.15,5,1.0,1.0,False
+missing,mild,Insertion only,0.15,6,0.8333333333333334,0.5,False
+missing,mild,Insertion only,0.15,7,0.8333333333333334,0.5833333333333333,False
+missing,mild,Insertion only,0.15,8,0.6666666666666666,0.35416666666666663,False
+missing,mild,Insertion only,0.15,9,0.75,0.49999999999999994,False
+missing,mild,Insertion only,0.15,10,0.875,0.625,False
+missing,mild,Insertion only,0.15,11,0.7916666666666666,0.5416666666666666,False
+missing,mild,Insertion only,0.15,12,0.75,0.49999999999999994,False
+missing,mild,Insertion only,0.15,13,0.5416666666666666,0.2708333333333333,False
+missing,mild,Insertion only,0.15,14,0.75,0.49999999999999994,False
+missing,mild,Insertion only,0.15,15,0.625,0.3333333333333333,False
+missing,mild,Combined,0.02,0,1.0,1.0,True
+missing,mild,Combined,0.02,1,1.0,1.0,True
+missing,mild,Combined,0.02,2,1.0,1.0,True
+missing,mild,Combined,0.02,3,0.9583333333333334,1.0,True
+missing,mild,Combined,0.02,4,1.0,1.0,True
+missing,mild,Combined,0.02,5,1.0,1.0,True
+missing,mild,Combined,0.02,6,1.0,1.0,True
+missing,mild,Combined,0.02,7,1.0,1.0,True
+missing,mild,Combined,0.02,8,1.0,1.0,True
+missing,mild,Combined,0.02,9,1.0,1.0,True
+missing,mild,Combined,0.02,10,1.0,1.0,True
+missing,mild,Combined,0.02,11,1.0,1.0,True
+missing,mild,Combined,0.02,12,1.0,1.0,True
+missing,mild,Combined,0.02,13,1.0,1.0,True
+missing,mild,Combined,0.02,14,1.0,1.0,True
+missing,mild,Combined,0.02,15,1.0,1.0,True
+missing,mild,Combined,0.045,0,1.0,1.0,False
+missing,mild,Combined,0.045,1,1.0,1.0,False
+missing,mild,Combined,0.045,2,1.0,1.0,False
+missing,mild,Combined,0.045,3,0.9166666666666666,0.75,False
+missing,mild,Combined,0.045,4,0.9583333333333334,0.875,False
+missing,mild,Combined,0.045,5,1.0,1.0,False
+missing,mild,Combined,0.045,6,0.9895833333333334,1.0,False
+missing,mild,Combined,0.045,7,1.0,1.0,False
+missing,mild,Combined,0.045,8,1.0,1.0,False
+missing,mild,Combined,0.045,9,1.0,1.0,False
+missing,mild,Combined,0.045,10,1.0,1.0,False
+missing,mild,Combined,0.045,11,1.0,1.0,False
+missing,mild,Combined,0.045,12,1.0,1.0,False
+missing,mild,Combined,0.045,13,0.9375,0.75,False
+missing,mild,Combined,0.045,14,1.0,1.0,False
+missing,mild,Combined,0.045,15,1.0,1.0,False
+missing,mild,Combined,0.085,0,1.0,1.0,False
+missing,mild,Combined,0.085,1,1.0,1.0,False
+missing,mild,Combined,0.085,2,0.9583333333333334,0.875,False
+missing,mild,Combined,0.085,3,0.9375,0.75,False
+missing,mild,Combined,0.085,4,0.8333333333333334,0.5833333333333333,False
+missing,mild,Combined,0.085,5,1.0,1.0,False
+missing,mild,Combined,0.085,6,0.9166666666666666,0.75,False
+missing,mild,Combined,0.085,7,1.0,1.0,False
+missing,mild,Combined,0.085,8,0.9166666666666666,0.75,False
+missing,mild,Combined,0.085,9,0.9166666666666666,0.75,False
+missing,mild,Combined,0.085,10,1.0,1.0,False
+missing,mild,Combined,0.085,11,0.9166666666666666,0.75,False
+missing,mild,Combined,0.085,12,0.8333333333333334,0.5833333333333333,False
+missing,mild,Combined,0.085,13,0.875,0.625,False
+missing,mild,Combined,0.085,14,0.9166666666666666,0.75,False
+missing,mild,Combined,0.085,15,0.9166666666666666,0.75,False
+missing,mild,Combined,0.15,0,0.9166666666666666,0.75,False
+missing,mild,Combined,0.15,1,0.8333333333333334,0.5833333333333333,False
+missing,mild,Combined,0.15,2,0.8333333333333334,0.5,False
+missing,mild,Combined,0.15,3,0.8333333333333334,0.5,False
+missing,mild,Combined,0.15,4,0.75,0.49999999999999994,False
+missing,mild,Combined,0.15,5,1.0,1.0,False
+missing,mild,Combined,0.15,6,0.8333333333333334,0.5,False
+missing,mild,Combined,0.15,7,0.8333333333333334,0.5833333333333333,False
+missing,mild,Combined,0.15,8,0.6666666666666666,0.35416666666666663,False
+missing,mild,Combined,0.15,9,0.75,0.49999999999999994,False
+missing,mild,Combined,0.15,10,0.875,0.625,False
+missing,mild,Combined,0.15,11,0.7916666666666666,0.5416666666666666,False
+missing,mild,Combined,0.15,12,0.75,0.49999999999999994,False
+missing,mild,Combined,0.15,13,0.5416666666666666,0.2708333333333333,False
+missing,mild,Combined,0.15,14,0.75,0.49999999999999994,False
+missing,mild,Combined,0.15,15,0.625,0.3333333333333333,False
+missing,mild,Discrete Fréchet,,0,1.0,1.0,True
+missing,mild,Discrete Fréchet,,1,0.9791666666666666,1.0,True
+missing,mild,Discrete Fréchet,,2,1.0,1.0,True
+missing,mild,Discrete Fréchet,,3,0.9375,0.75,True
+missing,mild,Discrete Fréchet,,4,0.9166666666666666,0.75,True
+missing,mild,Discrete Fréchet,,5,1.0,1.0,True
+missing,mild,Discrete Fréchet,,6,0.9583333333333334,1.0,True
+missing,mild,Discrete Fréchet,,7,0.9583333333333334,1.0,True
+missing,mild,Discrete Fréchet,,8,1.0,1.0,True
+missing,mild,Discrete Fréchet,,9,0.9791666666666666,1.0,True
+missing,mild,Discrete Fréchet,,10,1.0,1.0,True
+missing,mild,Discrete Fréchet,,11,1.0,1.0,True
+missing,mild,Discrete Fréchet,,12,0.8958333333333334,0.75,True
+missing,mild,Discrete Fréchet,,13,0.9583333333333334,0.75,True
+missing,mild,Discrete Fréchet,,14,0.9583333333333334,1.0,True
+missing,mild,Discrete Fréchet,,15,0.9166666666666666,0.75,True
+missing,mild,EDR,0.02,0,1.0,1.0,True
+missing,mild,EDR,0.02,1,1.0,1.0,True
+missing,mild,EDR,0.02,2,1.0,1.0,True
+missing,mild,EDR,0.02,3,0.9583333333333334,1.0,True
+missing,mild,EDR,0.02,4,1.0,1.0,True
+missing,mild,EDR,0.02,5,1.0,1.0,True
+missing,mild,EDR,0.02,6,1.0,1.0,True
+missing,mild,EDR,0.02,7,1.0,1.0,True
+missing,mild,EDR,0.02,8,1.0,1.0,True
+missing,mild,EDR,0.02,9,1.0,1.0,True
+missing,mild,EDR,0.02,10,1.0,1.0,True
+missing,mild,EDR,0.02,11,1.0,1.0,True
+missing,mild,EDR,0.02,12,1.0,1.0,True
+missing,mild,EDR,0.02,13,1.0,1.0,True
+missing,mild,EDR,0.02,14,1.0,1.0,True
+missing,mild,EDR,0.02,15,1.0,1.0,True
+missing,mild,EDR,0.045,0,1.0,1.0,False
+missing,mild,EDR,0.045,1,1.0,1.0,False
+missing,mild,EDR,0.045,2,1.0,1.0,False
+missing,mild,EDR,0.045,3,0.9166666666666666,0.75,False
+missing,mild,EDR,0.045,4,0.9583333333333334,0.875,False
+missing,mild,EDR,0.045,5,1.0,1.0,False
+missing,mild,EDR,0.045,6,1.0,1.0,False
+missing,mild,EDR,0.045,7,1.0,1.0,False
+missing,mild,EDR,0.045,8,1.0,1.0,False
+missing,mild,EDR,0.045,9,1.0,1.0,False
+missing,mild,EDR,0.045,10,1.0,1.0,False
+missing,mild,EDR,0.045,11,1.0,1.0,False
+missing,mild,EDR,0.045,12,1.0,1.0,False
+missing,mild,EDR,0.045,13,0.9166666666666666,0.75,False
+missing,mild,EDR,0.045,14,1.0,1.0,False
+missing,mild,EDR,0.045,15,1.0,1.0,False
+missing,mild,EDR,0.085,0,1.0,1.0,False
+missing,mild,EDR,0.085,1,1.0,1.0,False
+missing,mild,EDR,0.085,2,0.9583333333333334,0.875,False
+missing,mild,EDR,0.085,3,0.9166666666666666,0.75,False
+missing,mild,EDR,0.085,4,0.8333333333333334,0.5833333333333333,False
+missing,mild,EDR,0.085,5,1.0,1.0,False
+missing,mild,EDR,0.085,6,0.9166666666666666,0.75,False
+missing,mild,EDR,0.085,7,1.0,1.0,False
+missing,mild,EDR,0.085,8,0.9166666666666666,0.75,False
+missing,mild,EDR,0.085,9,0.9166666666666666,0.75,False
+missing,mild,EDR,0.085,10,1.0,1.0,False
+missing,mild,EDR,0.085,11,0.875,0.625,False
+missing,mild,EDR,0.085,12,0.7916666666666666,0.5416666666666666,False
+missing,mild,EDR,0.085,13,0.875,0.625,False
+missing,mild,EDR,0.085,14,0.875,0.625,False
+missing,mild,EDR,0.085,15,0.9166666666666666,0.75,False
+missing,mild,EDR,0.15,0,0.9166666666666666,0.75,False
+missing,mild,EDR,0.15,1,0.8333333333333334,0.5833333333333333,False
+missing,mild,EDR,0.15,2,0.7916666666666666,0.4583333333333333,False
+missing,mild,EDR,0.15,3,0.8333333333333334,0.5,False
+missing,mild,EDR,0.15,4,0.75,0.49999999999999994,False
+missing,mild,EDR,0.15,5,0.9583333333333334,0.875,False
+missing,mild,EDR,0.15,6,0.8333333333333334,0.5,False
+missing,mild,EDR,0.15,7,0.8333333333333334,0.5833333333333333,False
+missing,mild,EDR,0.15,8,0.75,0.49999999999999994,False
+missing,mild,EDR,0.15,9,0.8333333333333334,0.5833333333333333,False
+missing,mild,EDR,0.15,10,0.8333333333333334,0.5833333333333333,False
+missing,mild,EDR,0.15,11,0.7916666666666666,0.5416666666666666,False
+missing,mild,EDR,0.15,12,0.75,0.49999999999999994,False
+missing,mild,EDR,0.15,13,0.625,0.31249999999999994,False
+missing,mild,EDR,0.15,14,0.75,0.49999999999999994,False
+missing,mild,EDR,0.15,15,0.7916666666666666,0.4583333333333333,False
+missing,mild,LCSS,0.02,0,1.0,1.0,True
+missing,mild,LCSS,0.02,1,1.0,1.0,True
+missing,mild,LCSS,0.02,2,1.0,1.0,True
+missing,mild,LCSS,0.02,3,0.9583333333333334,1.0,True
+missing,mild,LCSS,0.02,4,1.0,1.0,True
+missing,mild,LCSS,0.02,5,1.0,1.0,True
+missing,mild,LCSS,0.02,6,1.0,1.0,True
+missing,mild,LCSS,0.02,7,1.0,1.0,True
+missing,mild,LCSS,0.02,8,1.0,1.0,True
+missing,mild,LCSS,0.02,9,1.0,1.0,True
+missing,mild,LCSS,0.02,10,1.0,1.0,True
+missing,mild,LCSS,0.02,11,1.0,1.0,True
+missing,mild,LCSS,0.02,12,1.0,1.0,True
+missing,mild,LCSS,0.02,13,1.0,1.0,True
+missing,mild,LCSS,0.02,14,1.0,1.0,True
+missing,mild,LCSS,0.02,15,1.0,1.0,True
+missing,mild,LCSS,0.045,0,1.0,1.0,False
+missing,mild,LCSS,0.045,1,1.0,1.0,False
+missing,mild,LCSS,0.045,2,1.0,1.0,False
+missing,mild,LCSS,0.045,3,0.9166666666666666,0.75,False
+missing,mild,LCSS,0.045,4,0.9583333333333334,0.875,False
+missing,mild,LCSS,0.045,5,1.0,1.0,False
+missing,mild,LCSS,0.045,6,1.0,1.0,False
+missing,mild,LCSS,0.045,7,1.0,1.0,False
+missing,mild,LCSS,0.045,8,1.0,1.0,False
+missing,mild,LCSS,0.045,9,1.0,1.0,False
+missing,mild,LCSS,0.045,10,1.0,1.0,False
+missing,mild,LCSS,0.045,11,1.0,1.0,False
+missing,mild,LCSS,0.045,12,1.0,1.0,False
+missing,mild,LCSS,0.045,13,0.9166666666666666,0.75,False
+missing,mild,LCSS,0.045,14,1.0,1.0,False
+missing,mild,LCSS,0.045,15,1.0,1.0,False
+missing,mild,LCSS,0.085,0,1.0,1.0,False
+missing,mild,LCSS,0.085,1,1.0,1.0,False
+missing,mild,LCSS,0.085,2,0.9583333333333334,0.875,False
+missing,mild,LCSS,0.085,3,0.9166666666666666,0.75,False
+missing,mild,LCSS,0.085,4,0.8333333333333334,0.5833333333333333,False
+missing,mild,LCSS,0.085,5,1.0,1.0,False
+missing,mild,LCSS,0.085,6,0.9166666666666666,0.75,False
+missing,mild,LCSS,0.085,7,1.0,1.0,False
+missing,mild,LCSS,0.085,8,0.9166666666666666,0.75,False
+missing,mild,LCSS,0.085,9,0.9166666666666666,0.75,False
+missing,mild,LCSS,0.085,10,1.0,1.0,False
+missing,mild,LCSS,0.085,11,0.875,0.625,False
+missing,mild,LCSS,0.085,12,0.7916666666666666,0.5416666666666666,False
+missing,mild,LCSS,0.085,13,0.875,0.625,False
+missing,mild,LCSS,0.085,14,0.875,0.625,False
+missing,mild,LCSS,0.085,15,0.9166666666666666,0.75,False
+missing,mild,LCSS,0.15,0,0.9166666666666666,0.75,False
+missing,mild,LCSS,0.15,1,0.8333333333333334,0.5833333333333333,False
+missing,mild,LCSS,0.15,2,0.7916666666666666,0.4583333333333333,False
+missing,mild,LCSS,0.15,3,0.8333333333333334,0.5,False
+missing,mild,LCSS,0.15,4,0.75,0.49999999999999994,False
+missing,mild,LCSS,0.15,5,0.9583333333333334,0.875,False
+missing,mild,LCSS,0.15,6,0.8333333333333334,0.5,False
+missing,mild,LCSS,0.15,7,0.8333333333333334,0.5833333333333333,False
+missing,mild,LCSS,0.15,8,0.75,0.49999999999999994,False
+missing,mild,LCSS,0.15,9,0.8333333333333334,0.5833333333333333,False
+missing,mild,LCSS,0.15,10,0.8333333333333334,0.5833333333333333,False
+missing,mild,LCSS,0.15,11,0.7916666666666666,0.5416666666666666,False
+missing,mild,LCSS,0.15,12,0.75,0.49999999999999994,False
+missing,mild,LCSS,0.15,13,0.625,0.31249999999999994,False
+missing,mild,LCSS,0.15,14,0.75,0.49999999999999994,False
+missing,mild,LCSS,0.15,15,0.7916666666666666,0.4583333333333333,False
+missing,strong,Deletion only,0.02,0,0.5,0.25,False
+missing,strong,Deletion only,0.02,1,0.5,0.25,False
+missing,strong,Deletion only,0.02,2,0.5,0.25,False
+missing,strong,Deletion only,0.02,3,0.5,0.25,False
+missing,strong,Deletion only,0.02,4,0.5,0.25,False
+missing,strong,Deletion only,0.02,5,0.5,0.25,False
+missing,strong,Deletion only,0.02,6,0.5,0.25,False
+missing,strong,Deletion only,0.02,7,0.5,0.25,False
+missing,strong,Deletion only,0.02,8,0.5,0.25,False
+missing,strong,Deletion only,0.02,9,0.5,0.25,False
+missing,strong,Deletion only,0.02,10,0.5,0.25,False
+missing,strong,Deletion only,0.02,11,0.5,0.25,False
+missing,strong,Deletion only,0.02,12,0.5,0.25,False
+missing,strong,Deletion only,0.02,13,0.5,0.25,False
+missing,strong,Deletion only,0.02,14,0.5,0.25,False
+missing,strong,Deletion only,0.02,15,0.5,0.25,False
+missing,strong,Deletion only,0.045,0,0.5,0.25,False
+missing,strong,Deletion only,0.045,1,0.5,0.25,False
+missing,strong,Deletion only,0.045,2,0.5,0.25,False
+missing,strong,Deletion only,0.045,3,0.5,0.25,False
+missing,strong,Deletion only,0.045,4,0.5,0.25,False
+missing,strong,Deletion only,0.045,5,0.5,0.25,False
+missing,strong,Deletion only,0.045,6,0.5,0.25,False
+missing,strong,Deletion only,0.045,7,0.5,0.25,False
+missing,strong,Deletion only,0.045,8,0.5,0.25,False
+missing,strong,Deletion only,0.045,9,0.5,0.25,False
+missing,strong,Deletion only,0.045,10,0.5,0.25,False
+missing,strong,Deletion only,0.045,11,0.5,0.25,False
+missing,strong,Deletion only,0.045,12,0.5,0.25,False
+missing,strong,Deletion only,0.045,13,0.5,0.25,False
+missing,strong,Deletion only,0.045,14,0.5,0.25,False
+missing,strong,Deletion only,0.045,15,0.5,0.25,False
+missing,strong,Deletion only,0.085,0,0.75,0.625,False
+missing,strong,Deletion only,0.085,1,0.75,0.625,False
+missing,strong,Deletion only,0.085,2,0.75,0.625,False
+missing,strong,Deletion only,0.085,3,0.7083333333333334,0.5625,False
+missing,strong,Deletion only,0.085,4,0.75,0.625,False
+missing,strong,Deletion only,0.085,5,0.625,0.4375,False
+missing,strong,Deletion only,0.085,6,0.7083333333333334,0.5625,False
+missing,strong,Deletion only,0.085,7,0.875,0.8125,False
+missing,strong,Deletion only,0.085,8,0.9583333333333334,0.875,False
+missing,strong,Deletion only,0.085,9,0.8229166666666666,0.75,False
+missing,strong,Deletion only,0.085,10,0.75,0.625,False
+missing,strong,Deletion only,0.085,11,0.75,0.5208333333333333,False
+missing,strong,Deletion only,0.085,12,0.625,0.4375,False
+missing,strong,Deletion only,0.085,13,0.8229166666666666,0.75,False
+missing,strong,Deletion only,0.085,14,0.7916666666666666,0.5625,False
+missing,strong,Deletion only,0.085,15,0.8333333333333334,0.75,False
+missing,strong,Deletion only,0.15,0,0.9166666666666666,0.75,True
+missing,strong,Deletion only,0.15,1,0.7395833333333334,0.5,True
+missing,strong,Deletion only,0.15,2,0.8333333333333334,0.5,True
+missing,strong,Deletion only,0.15,3,0.8333333333333334,0.5,True
+missing,strong,Deletion only,0.15,4,0.75,0.49999999999999994,True
+missing,strong,Deletion only,0.15,5,1.0,1.0,True
+missing,strong,Deletion only,0.15,6,0.75,0.5,True
+missing,strong,Deletion only,0.15,7,0.8333333333333334,0.5833333333333333,True
+missing,strong,Deletion only,0.15,8,0.6666666666666666,0.35416666666666663,True
+missing,strong,Deletion only,0.15,9,0.75,0.49999999999999994,True
+missing,strong,Deletion only,0.15,10,0.875,0.625,True
+missing,strong,Deletion only,0.15,11,0.75,0.49999999999999994,True
+missing,strong,Deletion only,0.15,12,0.75,0.49999999999999994,True
+missing,strong,Deletion only,0.15,13,0.5833333333333334,0.3125,True
+missing,strong,Deletion only,0.15,14,0.75,0.49999999999999994,True
+missing,strong,Deletion only,0.15,15,0.7083333333333334,0.37499999999999994,True
+missing,strong,Insertion only,0.02,0,0.625,0.4375,False
+missing,strong,Insertion only,0.02,1,0.75,0.625,False
+missing,strong,Insertion only,0.02,2,0.75,0.625,False
+missing,strong,Insertion only,0.02,3,0.5,0.25,False
+missing,strong,Insertion only,0.02,4,0.5,0.25,False
+missing,strong,Insertion only,0.02,5,0.75,0.625,False
+missing,strong,Insertion only,0.02,6,0.625,0.4375,False
+missing,strong,Insertion only,0.02,7,0.5,0.25,False
+missing,strong,Insertion only,0.02,8,0.625,0.4375,False
+missing,strong,Insertion only,0.02,9,0.75,0.625,False
+missing,strong,Insertion only,0.02,10,0.625,0.4375,False
+missing,strong,Insertion only,0.02,11,0.75,0.625,False
+missing,strong,Insertion only,0.02,12,0.75,0.625,False
+missing,strong,Insertion only,0.02,13,0.625,0.4375,False
+missing,strong,Insertion only,0.02,14,0.625,0.4375,False
+missing,strong,Insertion only,0.02,15,0.5,0.25,False
+missing,strong,Insertion only,0.045,0,1.0,1.0,True
+missing,strong,Insertion only,0.045,1,1.0,1.0,True
+missing,strong,Insertion only,0.045,2,1.0,1.0,True
+missing,strong,Insertion only,0.045,3,0.9166666666666666,0.875,True
+missing,strong,Insertion only,0.045,4,0.9375,0.75,True
+missing,strong,Insertion only,0.045,5,1.0,1.0,True
+missing,strong,Insertion only,0.045,6,0.9791666666666666,0.75,True
+missing,strong,Insertion only,0.045,7,1.0,1.0,True
+missing,strong,Insertion only,0.045,8,1.0,1.0,True
+missing,strong,Insertion only,0.045,9,1.0,1.0,True
+missing,strong,Insertion only,0.045,10,1.0,1.0,True
+missing,strong,Insertion only,0.045,11,1.0,1.0,True
+missing,strong,Insertion only,0.045,12,1.0,1.0,True
+missing,strong,Insertion only,0.045,13,0.9583333333333334,0.75,True
+missing,strong,Insertion only,0.045,14,1.0,1.0,True
+missing,strong,Insertion only,0.045,15,1.0,1.0,True
+missing,strong,Insertion only,0.085,0,1.0,1.0,False
+missing,strong,Insertion only,0.085,1,0.9791666666666666,0.875,False
+missing,strong,Insertion only,0.085,2,0.9583333333333334,0.875,False
+missing,strong,Insertion only,0.085,3,0.90625,0.75,False
+missing,strong,Insertion only,0.085,4,0.8333333333333334,0.625,False
+missing,strong,Insertion only,0.085,5,1.0,1.0,False
+missing,strong,Insertion only,0.085,6,0.9166666666666666,0.75,False
+missing,strong,Insertion only,0.085,7,1.0,1.0,False
+missing,strong,Insertion only,0.085,8,0.9583333333333334,0.875,False
+missing,strong,Insertion only,0.085,9,0.9375,0.75,False
+missing,strong,Insertion only,0.085,10,1.0,1.0,False
+missing,strong,Insertion only,0.085,11,0.8333333333333334,0.7083333333333333,False
+missing,strong,Insertion only,0.085,12,0.875,0.5833333333333333,False
+missing,strong,Insertion only,0.085,13,0.9375,0.75,False
+missing,strong,Insertion only,0.085,14,0.875,0.5833333333333333,False
+missing,strong,Insertion only,0.085,15,0.9270833333333334,0.75,False
+missing,strong,Insertion only,0.15,0,0.9166666666666666,0.75,False
+missing,strong,Insertion only,0.15,1,0.8020833333333334,0.5,False
+missing,strong,Insertion only,0.15,2,0.8333333333333334,0.5,False
+missing,strong,Insertion only,0.15,3,0.8333333333333334,0.5,False
+missing,strong,Insertion only,0.15,4,0.75,0.49999999999999994,False
+missing,strong,Insertion only,0.15,5,1.0,1.0,False
+missing,strong,Insertion only,0.15,6,0.8125,0.5,False
+missing,strong,Insertion only,0.15,7,0.8333333333333334,0.5833333333333333,False
+missing,strong,Insertion only,0.15,8,0.6666666666666666,0.35416666666666663,False
+missing,strong,Insertion only,0.15,9,0.75,0.49999999999999994,False
+missing,strong,Insertion only,0.15,10,0.875,0.625,False
+missing,strong,Insertion only,0.15,11,0.75,0.49999999999999994,False
+missing,strong,Insertion only,0.15,12,0.75,0.49999999999999994,False
+missing,strong,Insertion only,0.15,13,0.5833333333333334,0.3125,False
+missing,strong,Insertion only,0.15,14,0.75,0.49999999999999994,False
+missing,strong,Insertion only,0.15,15,0.7083333333333334,0.37499999999999994,False
+missing,strong,Combined,0.02,0,1.0,1.0,True
+missing,strong,Combined,0.02,1,1.0,1.0,True
+missing,strong,Combined,0.02,2,1.0,1.0,True
+missing,strong,Combined,0.02,3,0.9583333333333334,1.0,True
+missing,strong,Combined,0.02,4,1.0,1.0,True
+missing,strong,Combined,0.02,5,1.0,1.0,True
+missing,strong,Combined,0.02,6,1.0,1.0,True
+missing,strong,Combined,0.02,7,1.0,1.0,True
+missing,strong,Combined,0.02,8,1.0,1.0,True
+missing,strong,Combined,0.02,9,1.0,1.0,True
+missing,strong,Combined,0.02,10,1.0,1.0,True
+missing,strong,Combined,0.02,11,1.0,1.0,True
+missing,strong,Combined,0.02,12,1.0,1.0,True
+missing,strong,Combined,0.02,13,0.9895833333333334,0.875,True
+missing,strong,Combined,0.02,14,1.0,1.0,True
+missing,strong,Combined,0.02,15,1.0,1.0,True
+missing,strong,Combined,0.045,0,1.0,1.0,False
+missing,strong,Combined,0.045,1,1.0,1.0,False
+missing,strong,Combined,0.045,2,1.0,1.0,False
+missing,strong,Combined,0.045,3,0.9166666666666666,0.875,False
+missing,strong,Combined,0.045,4,0.9375,0.75,False
+missing,strong,Combined,0.045,5,1.0,1.0,False
+missing,strong,Combined,0.045,6,0.9791666666666666,0.75,False
+missing,strong,Combined,0.045,7,1.0,1.0,False
+missing,strong,Combined,0.045,8,0.9895833333333334,1.0,False
+missing,strong,Combined,0.045,9,0.9895833333333334,1.0,False
+missing,strong,Combined,0.045,10,1.0,1.0,False
+missing,strong,Combined,0.045,11,0.9479166666666666,1.0,False
+missing,strong,Combined,0.045,12,0.9583333333333334,0.75,False
+missing,strong,Combined,0.045,13,0.9583333333333334,0.75,False
+missing,strong,Combined,0.045,14,0.9375,0.75,False
+missing,strong,Combined,0.045,15,0.9791666666666666,0.875,False
+missing,strong,Combined,0.085,0,1.0,1.0,False
+missing,strong,Combined,0.085,1,0.9791666666666666,0.875,False
+missing,strong,Combined,0.085,2,0.9583333333333334,0.875,False
+missing,strong,Combined,0.085,3,0.90625,0.75,False
+missing,strong,Combined,0.085,4,0.8333333333333334,0.625,False
+missing,strong,Combined,0.085,5,1.0,1.0,False
+missing,strong,Combined,0.085,6,0.9166666666666666,0.75,False
+missing,strong,Combined,0.085,7,0.9895833333333334,1.0,False
+missing,strong,Combined,0.085,8,0.9583333333333334,0.875,False
+missing,strong,Combined,0.085,9,0.90625,0.75,False
+missing,strong,Combined,0.085,10,1.0,1.0,False
+missing,strong,Combined,0.085,11,0.8333333333333334,0.7083333333333333,False
+missing,strong,Combined,0.085,12,0.875,0.5833333333333333,False
+missing,strong,Combined,0.085,13,0.9270833333333334,0.75,False
+missing,strong,Combined,0.085,14,0.875,0.5833333333333333,False
+missing,strong,Combined,0.085,15,0.9270833333333334,0.75,False
+missing,strong,Combined,0.15,0,0.9166666666666666,0.75,False
+missing,strong,Combined,0.15,1,0.8020833333333334,0.5,False
+missing,strong,Combined,0.15,2,0.8333333333333334,0.5,False
+missing,strong,Combined,0.15,3,0.8333333333333334,0.5,False
+missing,strong,Combined,0.15,4,0.75,0.49999999999999994,False
+missing,strong,Combined,0.15,5,1.0,1.0,False
+missing,strong,Combined,0.15,6,0.8125,0.5,False
+missing,strong,Combined,0.15,7,0.8333333333333334,0.5833333333333333,False
+missing,strong,Combined,0.15,8,0.6666666666666666,0.35416666666666663,False
+missing,strong,Combined,0.15,9,0.75,0.49999999999999994,False
+missing,strong,Combined,0.15,10,0.875,0.625,False
+missing,strong,Combined,0.15,11,0.75,0.49999999999999994,False
+missing,strong,Combined,0.15,12,0.75,0.49999999999999994,False
+missing,strong,Combined,0.15,13,0.5833333333333334,0.3125,False
+missing,strong,Combined,0.15,14,0.75,0.49999999999999994,False
+missing,strong,Combined,0.15,15,0.7083333333333334,0.37499999999999994,False
+missing,strong,Discrete Fréchet,,0,1.0,1.0,True
+missing,strong,Discrete Fréchet,,1,0.875,0.75,True
+missing,strong,Discrete Fréchet,,2,0.9791666666666666,1.0,True
+missing,strong,Discrete Fréchet,,3,0.9375,0.75,True
+missing,strong,Discrete Fréchet,,4,0.9375,0.75,True
+missing,strong,Discrete Fréchet,,5,1.0,1.0,True
+missing,strong,Discrete Fréchet,,6,0.9166666666666666,0.75,True
+missing,strong,Discrete Fréchet,,7,0.9583333333333334,1.0,True
+missing,strong,Discrete Fréchet,,8,1.0,1.0,True
+missing,strong,Discrete Fréchet,,9,0.9375,0.75,True
+missing,strong,Discrete Fréchet,,10,0.9166666666666666,0.75,True
+missing,strong,Discrete Fréchet,,11,0.8958333333333334,1.0,True
+missing,strong,Discrete Fréchet,,12,0.9166666666666666,0.75,True
+missing,strong,Discrete Fréchet,,13,0.9375,0.75,True
+missing,strong,Discrete Fréchet,,14,0.875,0.5,True
+missing,strong,Discrete Fréchet,,15,0.8958333333333334,0.75,True
+missing,strong,EDR,0.02,0,1.0,1.0,True
+missing,strong,EDR,0.02,1,1.0,1.0,True
+missing,strong,EDR,0.02,2,1.0,1.0,True
+missing,strong,EDR,0.02,3,0.9583333333333334,1.0,True
+missing,strong,EDR,0.02,4,1.0,1.0,True
+missing,strong,EDR,0.02,5,1.0,1.0,True
+missing,strong,EDR,0.02,6,1.0,1.0,True
+missing,strong,EDR,0.02,7,1.0,1.0,True
+missing,strong,EDR,0.02,8,1.0,1.0,True
+missing,strong,EDR,0.02,9,1.0,1.0,True
+missing,strong,EDR,0.02,10,1.0,1.0,True
+missing,strong,EDR,0.02,11,1.0,1.0,True
+missing,strong,EDR,0.02,12,1.0,1.0,True
+missing,strong,EDR,0.02,13,0.9583333333333334,0.875,True
+missing,strong,EDR,0.02,14,1.0,1.0,True
+missing,strong,EDR,0.02,15,1.0,1.0,True
+missing,strong,EDR,0.045,0,1.0,1.0,False
+missing,strong,EDR,0.045,1,1.0,1.0,False
+missing,strong,EDR,0.045,2,1.0,1.0,False
+missing,strong,EDR,0.045,3,0.9166666666666666,0.75,False
+missing,strong,EDR,0.045,4,0.9583333333333334,0.875,False
+missing,strong,EDR,0.045,5,1.0,1.0,False
+missing,strong,EDR,0.045,6,1.0,1.0,False
+missing,strong,EDR,0.045,7,1.0,1.0,False
+missing,strong,EDR,0.045,8,1.0,1.0,False
+missing,strong,EDR,0.045,9,1.0,1.0,False
+missing,strong,EDR,0.045,10,1.0,1.0,False
+missing,strong,EDR,0.045,11,1.0,1.0,False
+missing,strong,EDR,0.045,12,1.0,1.0,False
+missing,strong,EDR,0.045,13,0.9166666666666666,0.75,False
+missing,strong,EDR,0.045,14,1.0,1.0,False
+missing,strong,EDR,0.045,15,1.0,1.0,False
+missing,strong,EDR,0.085,0,1.0,1.0,False
+missing,strong,EDR,0.085,1,0.9583333333333334,0.875,False
+missing,strong,EDR,0.085,2,0.9166666666666666,0.75,False
+missing,strong,EDR,0.085,3,0.9166666666666666,0.75,False
+missing,strong,EDR,0.085,4,0.8333333333333334,0.5833333333333333,False
+missing,strong,EDR,0.085,5,1.0,1.0,False
+missing,strong,EDR,0.085,6,0.9166666666666666,0.75,False
+missing,strong,EDR,0.085,7,1.0,1.0,False
+missing,strong,EDR,0.085,8,0.9166666666666666,0.75,False
+missing,strong,EDR,0.085,9,0.9166666666666666,0.75,False
+missing,strong,EDR,0.085,10,1.0,1.0,False
+missing,strong,EDR,0.085,11,0.8333333333333334,0.5833333333333333,False
+missing,strong,EDR,0.085,12,0.7916666666666666,0.5416666666666666,False
+missing,strong,EDR,0.085,13,0.875,0.625,False
+missing,strong,EDR,0.085,14,0.8333333333333334,0.5833333333333333,False
+missing,strong,EDR,0.085,15,0.875,0.625,False
+missing,strong,EDR,0.15,0,0.7916666666666666,0.4583333333333333,False
+missing,strong,EDR,0.15,1,0.75,0.41666666666666663,False
+missing,strong,EDR,0.15,2,0.7916666666666666,0.4583333333333333,False
+missing,strong,EDR,0.15,3,0.7916666666666666,0.4583333333333333,False
+missing,strong,EDR,0.15,4,0.7083333333333334,0.37499999999999994,False
+missing,strong,EDR,0.15,5,0.9166666666666666,0.75,False
+missing,strong,EDR,0.15,6,0.75,0.41666666666666663,False
+missing,strong,EDR,0.15,7,0.7916666666666666,0.4583333333333333,False
+missing,strong,EDR,0.15,8,0.6666666666666666,0.35416666666666663,False
+missing,strong,EDR,0.15,9,0.75,0.49999999999999994,False
+missing,strong,EDR,0.15,10,0.7916666666666666,0.4583333333333333,False
+missing,strong,EDR,0.15,11,0.6666666666666666,0.3333333333333333,False
+missing,strong,EDR,0.15,12,0.625,0.4375,False
+missing,strong,EDR,0.15,13,0.5416666666666666,0.2708333333333333,False
+missing,strong,EDR,0.15,14,0.75,0.49999999999999994,False
+missing,strong,EDR,0.15,15,0.6666666666666666,0.35416666666666663,False
+missing,strong,LCSS,0.02,0,1.0,1.0,True
+missing,strong,LCSS,0.02,1,1.0,1.0,True
+missing,strong,LCSS,0.02,2,1.0,1.0,True
+missing,strong,LCSS,0.02,3,0.9583333333333334,1.0,True
+missing,strong,LCSS,0.02,4,1.0,1.0,True
+missing,strong,LCSS,0.02,5,1.0,1.0,True
+missing,strong,LCSS,0.02,6,1.0,1.0,True
+missing,strong,LCSS,0.02,7,1.0,1.0,True
+missing,strong,LCSS,0.02,8,1.0,1.0,True
+missing,strong,LCSS,0.02,9,1.0,1.0,True
+missing,strong,LCSS,0.02,10,1.0,1.0,True
+missing,strong,LCSS,0.02,11,1.0,1.0,True
+missing,strong,LCSS,0.02,12,1.0,1.0,True
+missing,strong,LCSS,0.02,13,0.9583333333333334,0.875,True
+missing,strong,LCSS,0.02,14,1.0,1.0,True
+missing,strong,LCSS,0.02,15,1.0,1.0,True
+missing,strong,LCSS,0.045,0,1.0,1.0,False
+missing,strong,LCSS,0.045,1,1.0,1.0,False
+missing,strong,LCSS,0.045,2,1.0,1.0,False
+missing,strong,LCSS,0.045,3,0.9166666666666666,0.75,False
+missing,strong,LCSS,0.045,4,0.9583333333333334,0.875,False
+missing,strong,LCSS,0.045,5,1.0,1.0,False
+missing,strong,LCSS,0.045,6,1.0,1.0,False
+missing,strong,LCSS,0.045,7,1.0,1.0,False
+missing,strong,LCSS,0.045,8,1.0,1.0,False
+missing,strong,LCSS,0.045,9,1.0,1.0,False
+missing,strong,LCSS,0.045,10,1.0,1.0,False
+missing,strong,LCSS,0.045,11,1.0,1.0,False
+missing,strong,LCSS,0.045,12,1.0,1.0,False
+missing,strong,LCSS,0.045,13,0.9166666666666666,0.75,False
+missing,strong,LCSS,0.045,14,1.0,1.0,False
+missing,strong,LCSS,0.045,15,1.0,1.0,False
+missing,strong,LCSS,0.085,0,1.0,1.0,False
+missing,strong,LCSS,0.085,1,0.9583333333333334,0.875,False
+missing,strong,LCSS,0.085,2,0.9166666666666666,0.75,False
+missing,strong,LCSS,0.085,3,0.9166666666666666,0.75,False
+missing,strong,LCSS,0.085,4,0.8333333333333334,0.5833333333333333,False
+missing,strong,LCSS,0.085,5,1.0,1.0,False
+missing,strong,LCSS,0.085,6,0.9166666666666666,0.75,False
+missing,strong,LCSS,0.085,7,1.0,1.0,False
+missing,strong,LCSS,0.085,8,0.9166666666666666,0.75,False
+missing,strong,LCSS,0.085,9,0.9166666666666666,0.75,False
+missing,strong,LCSS,0.085,10,1.0,1.0,False
+missing,strong,LCSS,0.085,11,0.8333333333333334,0.5833333333333333,False
+missing,strong,LCSS,0.085,12,0.7916666666666666,0.5416666666666666,False
+missing,strong,LCSS,0.085,13,0.875,0.625,False
+missing,strong,LCSS,0.085,14,0.8333333333333334,0.5833333333333333,False
+missing,strong,LCSS,0.085,15,0.875,0.625,False
+missing,strong,LCSS,0.15,0,0.7916666666666666,0.4583333333333333,False
+missing,strong,LCSS,0.15,1,0.75,0.41666666666666663,False
+missing,strong,LCSS,0.15,2,0.7916666666666666,0.4583333333333333,False
+missing,strong,LCSS,0.15,3,0.7916666666666666,0.4583333333333333,False
+missing,strong,LCSS,0.15,4,0.7083333333333334,0.37499999999999994,False
+missing,strong,LCSS,0.15,5,0.9166666666666666,0.75,False
+missing,strong,LCSS,0.15,6,0.75,0.41666666666666663,False
+missing,strong,LCSS,0.15,7,0.7916666666666666,0.4583333333333333,False
+missing,strong,LCSS,0.15,8,0.6666666666666666,0.35416666666666663,False
+missing,strong,LCSS,0.15,9,0.75,0.49999999999999994,False
+missing,strong,LCSS,0.15,10,0.7916666666666666,0.4583333333333333,False
+missing,strong,LCSS,0.15,11,0.6666666666666666,0.3333333333333333,False
+missing,strong,LCSS,0.15,12,0.625,0.4375,False
+missing,strong,LCSS,0.15,13,0.5416666666666666,0.2708333333333333,False
+missing,strong,LCSS,0.15,14,0.75,0.49999999999999994,False
+missing,strong,LCSS,0.15,15,0.6666666666666666,0.35416666666666663,False
+mixed,mild,Deletion only,0.02,0,0.5,0.25,False
+mixed,mild,Deletion only,0.02,1,0.5,0.25,False
+mixed,mild,Deletion only,0.02,2,0.5,0.25,False
+mixed,mild,Deletion only,0.02,3,0.5,0.25,False
+mixed,mild,Deletion only,0.02,4,0.5,0.25,False
+mixed,mild,Deletion only,0.02,5,0.5,0.25,False
+mixed,mild,Deletion only,0.02,6,0.5,0.25,False
+mixed,mild,Deletion only,0.02,7,0.5,0.25,False
+mixed,mild,Deletion only,0.02,8,0.5,0.25,False
+mixed,mild,Deletion only,0.02,9,0.5,0.25,False
+mixed,mild,Deletion only,0.02,10,0.5,0.25,False
+mixed,mild,Deletion only,0.02,11,0.5,0.25,False
+mixed,mild,Deletion only,0.02,12,0.5,0.25,False
+mixed,mild,Deletion only,0.02,13,0.5,0.25,False
+mixed,mild,Deletion only,0.02,14,0.5,0.25,False
+mixed,mild,Deletion only,0.02,15,0.5,0.25,False
+mixed,mild,Deletion only,0.045,0,0.5,0.25,False
+mixed,mild,Deletion only,0.045,1,0.5,0.25,False
+mixed,mild,Deletion only,0.045,2,0.5,0.25,False
+mixed,mild,Deletion only,0.045,3,0.625,0.4375,False
+mixed,mild,Deletion only,0.045,4,0.5,0.25,False
+mixed,mild,Deletion only,0.045,5,0.5,0.25,False
+mixed,mild,Deletion only,0.045,6,0.625,0.4375,False
+mixed,mild,Deletion only,0.045,7,0.625,0.4375,False
+mixed,mild,Deletion only,0.045,8,0.625,0.4375,False
+mixed,mild,Deletion only,0.045,9,0.625,0.4375,False
+mixed,mild,Deletion only,0.045,10,0.5,0.25,False
+mixed,mild,Deletion only,0.045,11,0.875,0.8125,False
+mixed,mild,Deletion only,0.045,12,0.625,0.4375,False
+mixed,mild,Deletion only,0.045,13,0.625,0.4375,False
+mixed,mild,Deletion only,0.045,14,0.625,0.4375,False
+mixed,mild,Deletion only,0.045,15,0.5,0.25,False
+mixed,mild,Deletion only,0.085,0,1.0,1.0,True
+mixed,mild,Deletion only,0.085,1,0.875,0.8125,True
+mixed,mild,Deletion only,0.085,2,0.96875,0.875,True
+mixed,mild,Deletion only,0.085,3,0.84375,0.75,True
+mixed,mild,Deletion only,0.085,4,0.8333333333333334,0.75,True
+mixed,mild,Deletion only,0.085,5,1.0,1.0,True
+mixed,mild,Deletion only,0.085,6,0.9166666666666666,0.75,True
+mixed,mild,Deletion only,0.085,7,0.8645833333333334,0.8125,True
+mixed,mild,Deletion only,0.085,8,0.9166666666666666,0.875,True
+mixed,mild,Deletion only,0.085,9,0.8854166666666666,0.75,True
+mixed,mild,Deletion only,0.085,10,0.9895833333333334,1.0,True
+mixed,mild,Deletion only,0.085,11,0.9166666666666666,0.875,True
+mixed,mild,Deletion only,0.085,12,0.8229166666666666,0.5,True
+mixed,mild,Deletion only,0.085,13,0.8645833333333334,0.625,True
+mixed,mild,Deletion only,0.085,14,0.875,0.75,True
+mixed,mild,Deletion only,0.085,15,0.9166666666666666,0.75,True
+mixed,mild,Deletion only,0.15,0,0.875,0.7083333333333333,False
+mixed,mild,Deletion only,0.15,1,0.8333333333333334,0.5833333333333333,False
+mixed,mild,Deletion only,0.15,2,0.875,0.625,False
+mixed,mild,Deletion only,0.15,3,0.875,0.625,False
+mixed,mild,Deletion only,0.15,4,0.75,0.49999999999999994,False
+mixed,mild,Deletion only,0.15,5,1.0,1.0,False
+mixed,mild,Deletion only,0.15,6,0.875,0.625,False
+mixed,mild,Deletion only,0.15,7,0.8333333333333334,0.5833333333333333,False
+mixed,mild,Deletion only,0.15,8,0.75,0.41666666666666663,False
+mixed,mild,Deletion only,0.15,9,0.7916666666666666,0.5416666666666666,False
+mixed,mild,Deletion only,0.15,10,0.875,0.625,False
+mixed,mild,Deletion only,0.15,11,0.8333333333333334,0.5833333333333333,False
+mixed,mild,Deletion only,0.15,12,0.75,0.49999999999999994,False
+mixed,mild,Deletion only,0.15,13,0.625,0.31249999999999994,False
+mixed,mild,Deletion only,0.15,14,0.875,0.625,False
+mixed,mild,Deletion only,0.15,15,0.7083333333333334,0.3958333333333333,False
+mixed,mild,Insertion only,0.02,0,0.5,0.25,False
+mixed,mild,Insertion only,0.02,1,0.5,0.25,False
+mixed,mild,Insertion only,0.02,2,0.5,0.25,False
+mixed,mild,Insertion only,0.02,3,0.5,0.25,False
+mixed,mild,Insertion only,0.02,4,0.5,0.25,False
+mixed,mild,Insertion only,0.02,5,0.5,0.25,False
+mixed,mild,Insertion only,0.02,6,0.5,0.25,False
+mixed,mild,Insertion only,0.02,7,0.5,0.25,False
+mixed,mild,Insertion only,0.02,8,0.5,0.25,False
+mixed,mild,Insertion only,0.02,9,0.5,0.25,False
+mixed,mild,Insertion only,0.02,10,0.5,0.25,False
+mixed,mild,Insertion only,0.02,11,0.5,0.25,False
+mixed,mild,Insertion only,0.02,12,0.5,0.25,False
+mixed,mild,Insertion only,0.02,13,0.5,0.25,False
+mixed,mild,Insertion only,0.02,14,0.5,0.25,False
+mixed,mild,Insertion only,0.02,15,0.5,0.25,False
+mixed,mild,Insertion only,0.045,0,0.5,0.25,False
+mixed,mild,Insertion only,0.045,1,0.5,0.25,False
+mixed,mild,Insertion only,0.045,2,0.5,0.25,False
+mixed,mild,Insertion only,0.045,3,0.5,0.25,False
+mixed,mild,Insertion only,0.045,4,0.5,0.25,False
+mixed,mild,Insertion only,0.045,5,0.5,0.25,False
+mixed,mild,Insertion only,0.045,6,0.5,0.25,False
+mixed,mild,Insertion only,0.045,7,0.5,0.25,False
+mixed,mild,Insertion only,0.045,8,0.5,0.25,False
+mixed,mild,Insertion only,0.045,9,0.5,0.25,False
+mixed,mild,Insertion only,0.045,10,0.5,0.25,False
+mixed,mild,Insertion only,0.045,11,0.5,0.25,False
+mixed,mild,Insertion only,0.045,12,0.5,0.25,False
+mixed,mild,Insertion only,0.045,13,0.5,0.25,False
+mixed,mild,Insertion only,0.045,14,0.5,0.25,False
+mixed,mild,Insertion only,0.045,15,0.5,0.25,False
+mixed,mild,Insertion only,0.085,0,0.5,0.25,False
+mixed,mild,Insertion only,0.085,1,0.75,0.625,False
+mixed,mild,Insertion only,0.085,2,0.625,0.4375,False
+mixed,mild,Insertion only,0.085,3,0.625,0.4375,False
+mixed,mild,Insertion only,0.085,4,0.625,0.4375,False
+mixed,mild,Insertion only,0.085,5,0.75,0.625,False
+mixed,mild,Insertion only,0.085,6,0.5,0.25,False
+mixed,mild,Insertion only,0.085,7,0.5,0.25,False
+mixed,mild,Insertion only,0.085,8,0.7083333333333334,0.5,False
+mixed,mild,Insertion only,0.085,9,0.5833333333333334,0.375,False
+mixed,mild,Insertion only,0.085,10,0.5,0.25,False
+mixed,mild,Insertion only,0.085,11,0.5,0.25,False
+mixed,mild,Insertion only,0.085,12,0.6666666666666666,0.5,False
+mixed,mild,Insertion only,0.085,13,0.625,0.4375,False
+mixed,mild,Insertion only,0.085,14,0.5,0.25,False
+mixed,mild,Insertion only,0.085,15,0.5,0.25,False
+mixed,mild,Insertion only,0.15,0,0.875,0.7083333333333333,True
+mixed,mild,Insertion only,0.15,1,0.8333333333333334,0.5833333333333333,True
+mixed,mild,Insertion only,0.15,2,0.875,0.625,True
+mixed,mild,Insertion only,0.15,3,0.875,0.625,True
+mixed,mild,Insertion only,0.15,4,0.75,0.49999999999999994,True
+mixed,mild,Insertion only,0.15,5,1.0,1.0,True
+mixed,mild,Insertion only,0.15,6,0.875,0.625,True
+mixed,mild,Insertion only,0.15,7,0.8333333333333334,0.5833333333333333,True
+mixed,mild,Insertion only,0.15,8,0.75,0.41666666666666663,True
+mixed,mild,Insertion only,0.15,9,0.7916666666666666,0.5416666666666666,True
+mixed,mild,Insertion only,0.15,10,0.875,0.625,True
+mixed,mild,Insertion only,0.15,11,0.8333333333333334,0.5833333333333333,True
+mixed,mild,Insertion only,0.15,12,0.75,0.49999999999999994,True
+mixed,mild,Insertion only,0.15,13,0.625,0.31249999999999994,True
+mixed,mild,Insertion only,0.15,14,0.875,0.625,True
+mixed,mild,Insertion only,0.15,15,0.7083333333333334,0.3958333333333333,True
+mixed,mild,Combined,0.02,0,1.0,1.0,True
+mixed,mild,Combined,0.02,1,1.0,1.0,True
+mixed,mild,Combined,0.02,2,1.0,1.0,True
+mixed,mild,Combined,0.02,3,0.9583333333333334,1.0,True
+mixed,mild,Combined,0.02,4,1.0,1.0,True
+mixed,mild,Combined,0.02,5,1.0,1.0,True
+mixed,mild,Combined,0.02,6,1.0,1.0,True
+mixed,mild,Combined,0.02,7,1.0,1.0,True
+mixed,mild,Combined,0.02,8,1.0,1.0,True
+mixed,mild,Combined,0.02,9,1.0,1.0,True
+mixed,mild,Combined,0.02,10,1.0,1.0,True
+mixed,mild,Combined,0.02,11,1.0,1.0,True
+mixed,mild,Combined,0.02,12,1.0,1.0,True
+mixed,mild,Combined,0.02,13,1.0,1.0,True
+mixed,mild,Combined,0.02,14,1.0,1.0,True
+mixed,mild,Combined,0.02,15,1.0,1.0,True
+mixed,mild,Combined,0.045,0,1.0,1.0,False
+mixed,mild,Combined,0.045,1,1.0,1.0,False
+mixed,mild,Combined,0.045,2,1.0,1.0,False
+mixed,mild,Combined,0.045,3,0.9166666666666666,0.75,False
+mixed,mild,Combined,0.045,4,0.9270833333333334,0.75,False
+mixed,mild,Combined,0.045,5,1.0,1.0,False
+mixed,mild,Combined,0.045,6,1.0,1.0,False
+mixed,mild,Combined,0.045,7,1.0,1.0,False
+mixed,mild,Combined,0.045,8,1.0,1.0,False
+mixed,mild,Combined,0.045,9,1.0,1.0,False
+mixed,mild,Combined,0.045,10,1.0,1.0,False
+mixed,mild,Combined,0.045,11,1.0,1.0,False
+mixed,mild,Combined,0.045,12,1.0,1.0,False
+mixed,mild,Combined,0.045,13,0.9375,0.75,False
+mixed,mild,Combined,0.045,14,1.0,1.0,False
+mixed,mild,Combined,0.045,15,1.0,1.0,False
+mixed,mild,Combined,0.085,0,1.0,1.0,False
+mixed,mild,Combined,0.085,1,1.0,1.0,False
+mixed,mild,Combined,0.085,2,0.96875,0.875,False
+mixed,mild,Combined,0.085,3,0.9479166666666666,0.75,False
+mixed,mild,Combined,0.085,4,0.8333333333333334,0.75,False
+mixed,mild,Combined,0.085,5,1.0,1.0,False
+mixed,mild,Combined,0.085,6,0.9166666666666666,0.75,False
+mixed,mild,Combined,0.085,7,1.0,1.0,False
+mixed,mild,Combined,0.085,8,0.9166666666666666,0.875,False
+mixed,mild,Combined,0.085,9,0.8854166666666666,0.75,False
+mixed,mild,Combined,0.085,10,0.9791666666666666,0.875,False
+mixed,mild,Combined,0.085,11,0.8958333333333334,0.75,False
+mixed,mild,Combined,0.085,12,0.8229166666666666,0.5,False
+mixed,mild,Combined,0.085,13,0.84375,0.625,False
+mixed,mild,Combined,0.085,14,0.8541666666666666,0.5833333333333333,False
+mixed,mild,Combined,0.085,15,0.8958333333333334,0.75,False
+mixed,mild,Combined,0.15,0,0.875,0.7083333333333333,False
+mixed,mild,Combined,0.15,1,0.8333333333333334,0.5833333333333333,False
+mixed,mild,Combined,0.15,2,0.875,0.625,False
+mixed,mild,Combined,0.15,3,0.875,0.625,False
+mixed,mild,Combined,0.15,4,0.75,0.49999999999999994,False
+mixed,mild,Combined,0.15,5,1.0,1.0,False
+mixed,mild,Combined,0.15,6,0.875,0.625,False
+mixed,mild,Combined,0.15,7,0.8333333333333334,0.5833333333333333,False
+mixed,mild,Combined,0.15,8,0.75,0.41666666666666663,False
+mixed,mild,Combined,0.15,9,0.7916666666666666,0.5416666666666666,False
+mixed,mild,Combined,0.15,10,0.875,0.625,False
+mixed,mild,Combined,0.15,11,0.8333333333333334,0.5833333333333333,False
+mixed,mild,Combined,0.15,12,0.75,0.49999999999999994,False
+mixed,mild,Combined,0.15,13,0.625,0.31249999999999994,False
+mixed,mild,Combined,0.15,14,0.875,0.625,False
+mixed,mild,Combined,0.15,15,0.7083333333333334,0.3958333333333333,False
+mixed,mild,Discrete Fréchet,,0,0.9791666666666666,1.0,True
+mixed,mild,Discrete Fréchet,,1,0.8958333333333334,0.75,True
+mixed,mild,Discrete Fréchet,,2,0.9375,0.75,True
+mixed,mild,Discrete Fréchet,,3,0.9166666666666666,0.75,True
+mixed,mild,Discrete Fréchet,,4,0.875,0.75,True
+mixed,mild,Discrete Fréchet,,5,1.0,1.0,True
+mixed,mild,Discrete Fréchet,,6,0.9791666666666666,0.75,True
+mixed,mild,Discrete Fréchet,,7,0.875,0.75,True
+mixed,mild,Discrete Fréchet,,8,0.875,0.75,True
+mixed,mild,Discrete Fréchet,,9,0.8541666666666666,0.5,True
+mixed,mild,Discrete Fréchet,,10,0.9166666666666666,0.75,True
+mixed,mild,Discrete Fréchet,,11,0.8125,0.5,True
+mixed,mild,Discrete Fréchet,,12,0.7291666666666666,0.5,True
+mixed,mild,Discrete Fréchet,,13,0.7708333333333334,0.5,True
+mixed,mild,Discrete Fréchet,,14,0.9375,0.75,True
+mixed,mild,Discrete Fréchet,,15,0.9583333333333334,0.75,True
+mixed,mild,EDR,0.02,0,1.0,1.0,True
+mixed,mild,EDR,0.02,1,1.0,1.0,True
+mixed,mild,EDR,0.02,2,1.0,1.0,True
+mixed,mild,EDR,0.02,3,0.9479166666666666,1.0,True
+mixed,mild,EDR,0.02,4,1.0,1.0,True
+mixed,mild,EDR,0.02,5,1.0,1.0,True
+mixed,mild,EDR,0.02,6,1.0,1.0,True
+mixed,mild,EDR,0.02,7,1.0,1.0,True
+mixed,mild,EDR,0.02,8,1.0,1.0,True
+mixed,mild,EDR,0.02,9,1.0,1.0,True
+mixed,mild,EDR,0.02,10,1.0,1.0,True
+mixed,mild,EDR,0.02,11,1.0,1.0,True
+mixed,mild,EDR,0.02,12,1.0,1.0,True
+mixed,mild,EDR,0.02,13,1.0,1.0,True
+mixed,mild,EDR,0.02,14,1.0,1.0,True
+mixed,mild,EDR,0.02,15,1.0,1.0,True
+mixed,mild,EDR,0.045,0,1.0,1.0,False
+mixed,mild,EDR,0.045,1,1.0,1.0,False
+mixed,mild,EDR,0.045,2,1.0,1.0,False
+mixed,mild,EDR,0.045,3,0.8854166666666666,0.75,False
+mixed,mild,EDR,0.045,4,0.9166666666666666,0.75,False
+mixed,mild,EDR,0.045,5,1.0,1.0,False
+mixed,mild,EDR,0.045,6,1.0,1.0,False
+mixed,mild,EDR,0.045,7,1.0,1.0,False
+mixed,mild,EDR,0.045,8,1.0,1.0,False
+mixed,mild,EDR,0.045,9,1.0,1.0,False
+mixed,mild,EDR,0.045,10,1.0,1.0,False
+mixed,mild,EDR,0.045,11,1.0,1.0,False
+mixed,mild,EDR,0.045,12,1.0,1.0,False
+mixed,mild,EDR,0.045,13,0.9583333333333334,0.75,False
+mixed,mild,EDR,0.045,14,1.0,1.0,False
+mixed,mild,EDR,0.045,15,1.0,1.0,False
+mixed,mild,EDR,0.085,0,1.0,1.0,False
+mixed,mild,EDR,0.085,1,1.0,1.0,False
+mixed,mild,EDR,0.085,2,0.9791666666666666,1.0,False
+mixed,mild,EDR,0.085,3,0.9270833333333334,0.875,False
+mixed,mild,EDR,0.085,4,0.8541666666666666,0.625,False
+mixed,mild,EDR,0.085,5,1.0,1.0,False
+mixed,mild,EDR,0.085,6,0.9166666666666666,0.75,False
+mixed,mild,EDR,0.085,7,1.0,1.0,False
+mixed,mild,EDR,0.085,8,0.9166666666666666,0.625,False
+mixed,mild,EDR,0.085,9,0.9791666666666666,0.875,False
+mixed,mild,EDR,0.085,10,0.96875,0.875,False
+mixed,mild,EDR,0.085,11,0.875,0.75,False
+mixed,mild,EDR,0.085,12,0.6875,0.375,False
+mixed,mild,EDR,0.085,13,0.8125,0.5,False
+mixed,mild,EDR,0.085,14,0.96875,0.875,False
+mixed,mild,EDR,0.085,15,0.8958333333333334,0.75,False
+mixed,mild,EDR,0.15,0,0.9791666666666666,0.875,False
+mixed,mild,EDR,0.15,1,0.8645833333333334,0.625,False
+mixed,mild,EDR,0.15,2,0.9583333333333334,0.875,False
+mixed,mild,EDR,0.15,3,0.9166666666666666,0.75,False
+mixed,mild,EDR,0.15,4,0.71875,0.5416666666666666,False
+mixed,mild,EDR,0.15,5,1.0,1.0,False
+mixed,mild,EDR,0.15,6,0.8958333333333334,0.75,False
+mixed,mild,EDR,0.15,7,0.8333333333333334,0.7083333333333333,False
+mixed,mild,EDR,0.15,8,0.9583333333333334,0.875,False
+mixed,mild,EDR,0.15,9,0.9166666666666666,0.75,False
+mixed,mild,EDR,0.15,10,0.9166666666666666,0.875,False
+mixed,mild,EDR,0.15,11,0.875,0.5833333333333333,False
+mixed,mild,EDR,0.15,12,0.7708333333333334,0.5,False
+mixed,mild,EDR,0.15,13,0.6041666666666666,0.25,False
+mixed,mild,EDR,0.15,14,0.9479166666666666,0.8333333333333334,False
+mixed,mild,EDR,0.15,15,0.8020833333333334,0.375,False
+mixed,mild,LCSS,0.02,0,1.0,1.0,True
+mixed,mild,LCSS,0.02,1,1.0,1.0,True
+mixed,mild,LCSS,0.02,2,1.0,1.0,True
+mixed,mild,LCSS,0.02,3,0.9583333333333334,1.0,True
+mixed,mild,LCSS,0.02,4,1.0,1.0,True
+mixed,mild,LCSS,0.02,5,1.0,1.0,True
+mixed,mild,LCSS,0.02,6,1.0,1.0,True
+mixed,mild,LCSS,0.02,7,1.0,1.0,True
+mixed,mild,LCSS,0.02,8,1.0,1.0,True
+mixed,mild,LCSS,0.02,9,1.0,1.0,True
+mixed,mild,LCSS,0.02,10,1.0,1.0,True
+mixed,mild,LCSS,0.02,11,1.0,1.0,True
+mixed,mild,LCSS,0.02,12,1.0,1.0,True
+mixed,mild,LCSS,0.02,13,1.0,1.0,True
+mixed,mild,LCSS,0.02,14,1.0,1.0,True
+mixed,mild,LCSS,0.02,15,1.0,1.0,True
+mixed,mild,LCSS,0.045,0,1.0,1.0,False
+mixed,mild,LCSS,0.045,1,1.0,1.0,False
+mixed,mild,LCSS,0.045,2,1.0,1.0,False
+mixed,mild,LCSS,0.045,3,0.9166666666666666,0.75,False
+mixed,mild,LCSS,0.045,4,0.96875,0.875,False
+mixed,mild,LCSS,0.045,5,1.0,1.0,False
+mixed,mild,LCSS,0.045,6,1.0,1.0,False
+mixed,mild,LCSS,0.045,7,1.0,1.0,False
+mixed,mild,LCSS,0.045,8,1.0,1.0,False
+mixed,mild,LCSS,0.045,9,1.0,1.0,False
+mixed,mild,LCSS,0.045,10,1.0,1.0,False
+mixed,mild,LCSS,0.045,11,1.0,1.0,False
+mixed,mild,LCSS,0.045,12,1.0,1.0,False
+mixed,mild,LCSS,0.045,13,0.9166666666666666,0.75,False
+mixed,mild,LCSS,0.045,14,1.0,1.0,False
+mixed,mild,LCSS,0.045,15,1.0,1.0,False
+mixed,mild,LCSS,0.085,0,1.0,1.0,False
+mixed,mild,LCSS,0.085,1,1.0,1.0,False
+mixed,mild,LCSS,0.085,2,0.9166666666666666,0.75,False
+mixed,mild,LCSS,0.085,3,0.9375,0.875,False
+mixed,mild,LCSS,0.085,4,0.8333333333333334,0.625,False
+mixed,mild,LCSS,0.085,5,1.0,1.0,False
+mixed,mild,LCSS,0.085,6,0.9375,0.875,False
+mixed,mild,LCSS,0.085,7,1.0,1.0,False
+mixed,mild,LCSS,0.085,8,0.8958333333333334,0.625,False
+mixed,mild,LCSS,0.085,9,0.9583333333333334,0.875,False
+mixed,mild,LCSS,0.085,10,0.96875,0.875,False
+mixed,mild,LCSS,0.085,11,0.875,0.625,False
+mixed,mild,LCSS,0.085,12,0.7291666666666666,0.375,False
+mixed,mild,LCSS,0.085,13,0.875,0.5833333333333334,False
+mixed,mild,LCSS,0.085,14,0.8958333333333334,0.625,False
+mixed,mild,LCSS,0.085,15,0.9166666666666666,0.75,False
+mixed,mild,LCSS,0.15,0,0.9791666666666666,0.875,False
+mixed,mild,LCSS,0.15,1,0.875,0.625,False
+mixed,mild,LCSS,0.15,2,0.9583333333333334,0.875,False
+mixed,mild,LCSS,0.15,3,0.9166666666666666,0.75,False
+mixed,mild,LCSS,0.15,4,0.71875,0.5416666666666666,False
+mixed,mild,LCSS,0.15,5,1.0,1.0,False
+mixed,mild,LCSS,0.15,6,0.8854166666666666,0.625,False
+mixed,mild,LCSS,0.15,7,0.8333333333333334,0.7083333333333333,False
+mixed,mild,LCSS,0.15,8,0.9583333333333334,0.875,False
+mixed,mild,LCSS,0.15,9,0.9166666666666666,0.75,False
+mixed,mild,LCSS,0.15,10,0.8958333333333334,0.75,False
+mixed,mild,LCSS,0.15,11,0.875,0.5833333333333333,False
+mixed,mild,LCSS,0.15,12,0.7708333333333334,0.5,False
+mixed,mild,LCSS,0.15,13,0.6041666666666666,0.25,False
+mixed,mild,LCSS,0.15,14,0.9375,0.8333333333333334,False
+mixed,mild,LCSS,0.15,15,0.8333333333333334,0.5,False
+mixed,strong,Deletion only,0.02,0,0.5,0.25,False
+mixed,strong,Deletion only,0.02,1,0.5,0.25,False
+mixed,strong,Deletion only,0.02,2,0.5,0.25,False
+mixed,strong,Deletion only,0.02,3,0.5,0.25,False
+mixed,strong,Deletion only,0.02,4,0.5,0.25,False
+mixed,strong,Deletion only,0.02,5,0.5,0.25,False
+mixed,strong,Deletion only,0.02,6,0.5,0.25,False
+mixed,strong,Deletion only,0.02,7,0.5,0.25,False
+mixed,strong,Deletion only,0.02,8,0.5,0.25,False
+mixed,strong,Deletion only,0.02,9,0.5,0.25,False
+mixed,strong,Deletion only,0.02,10,0.5,0.25,False
+mixed,strong,Deletion only,0.02,11,0.5,0.25,False
+mixed,strong,Deletion only,0.02,12,0.5,0.25,False
+mixed,strong,Deletion only,0.02,13,0.5,0.25,False
+mixed,strong,Deletion only,0.02,14,0.5,0.25,False
+mixed,strong,Deletion only,0.02,15,0.5,0.25,False
+mixed,strong,Deletion only,0.045,0,0.5,0.25,False
+mixed,strong,Deletion only,0.045,1,0.5,0.25,False
+mixed,strong,Deletion only,0.045,2,0.5,0.25,False
+mixed,strong,Deletion only,0.045,3,0.5,0.25,False
+mixed,strong,Deletion only,0.045,4,0.5,0.25,False
+mixed,strong,Deletion only,0.045,5,0.5,0.25,False
+mixed,strong,Deletion only,0.045,6,0.5,0.25,False
+mixed,strong,Deletion only,0.045,7,0.5,0.25,False
+mixed,strong,Deletion only,0.045,8,0.5,0.25,False
+mixed,strong,Deletion only,0.045,9,0.5,0.25,False
+mixed,strong,Deletion only,0.045,10,0.5,0.25,False
+mixed,strong,Deletion only,0.045,11,0.5,0.25,False
+mixed,strong,Deletion only,0.045,12,0.5,0.25,False
+mixed,strong,Deletion only,0.045,13,0.5,0.25,False
+mixed,strong,Deletion only,0.045,14,0.5,0.25,False
+mixed,strong,Deletion only,0.045,15,0.5,0.25,False
+mixed,strong,Deletion only,0.085,0,0.75,0.625,True
+mixed,strong,Deletion only,0.085,1,0.75,0.625,True
+mixed,strong,Deletion only,0.085,2,0.75,0.625,True
+mixed,strong,Deletion only,0.085,3,0.7083333333333334,0.5625,True
+mixed,strong,Deletion only,0.085,4,0.75,0.625,True
+mixed,strong,Deletion only,0.085,5,0.625,0.4375,True
+mixed,strong,Deletion only,0.085,6,0.7083333333333334,0.5625,True
+mixed,strong,Deletion only,0.085,7,0.875,0.8125,True
+mixed,strong,Deletion only,0.085,8,0.9583333333333334,0.875,True
+mixed,strong,Deletion only,0.085,9,0.8229166666666666,0.75,True
+mixed,strong,Deletion only,0.085,10,0.75,0.625,True
+mixed,strong,Deletion only,0.085,11,0.75,0.5208333333333333,True
+mixed,strong,Deletion only,0.085,12,0.625,0.4375,True
+mixed,strong,Deletion only,0.085,13,0.8229166666666666,0.75,True
+mixed,strong,Deletion only,0.085,14,0.7916666666666666,0.5625,True
+mixed,strong,Deletion only,0.085,15,0.8333333333333334,0.75,True
+mixed,strong,Deletion only,0.15,0,0.8958333333333334,0.75,False
+mixed,strong,Deletion only,0.15,1,0.6875,0.5,False
+mixed,strong,Deletion only,0.15,2,0.7916666666666666,0.375,False
+mixed,strong,Deletion only,0.15,3,0.8333333333333334,0.5,False
+mixed,strong,Deletion only,0.15,4,0.75,0.49999999999999994,False
+mixed,strong,Deletion only,0.15,5,1.0,1.0,False
+mixed,strong,Deletion only,0.15,6,0.7083333333333334,0.375,False
+mixed,strong,Deletion only,0.15,7,0.7916666666666666,0.5,False
+mixed,strong,Deletion only,0.15,8,0.625,0.22916666666666663,False
+mixed,strong,Deletion only,0.15,9,0.7708333333333334,0.5833333333333333,False
+mixed,strong,Deletion only,0.15,10,0.8958333333333334,0.625,False
+mixed,strong,Deletion only,0.15,11,0.75,0.49999999999999994,False
+mixed,strong,Deletion only,0.15,12,0.7916666666666666,0.5,False
+mixed,strong,Deletion only,0.15,13,0.4583333333333333,0.125,False
+mixed,strong,Deletion only,0.15,14,0.8125,0.49999999999999994,False
+mixed,strong,Deletion only,0.15,15,0.7083333333333334,0.37499999999999994,False
+mixed,strong,Insertion only,0.02,0,0.5,0.25,True
+mixed,strong,Insertion only,0.02,1,0.5,0.25,True
+mixed,strong,Insertion only,0.02,2,0.5,0.25,True
+mixed,strong,Insertion only,0.02,3,0.5,0.25,True
+mixed,strong,Insertion only,0.02,4,0.5,0.25,True
+mixed,strong,Insertion only,0.02,5,0.5,0.25,True
+mixed,strong,Insertion only,0.02,6,0.5,0.25,True
+mixed,strong,Insertion only,0.02,7,0.5,0.25,True
+mixed,strong,Insertion only,0.02,8,0.5,0.25,True
+mixed,strong,Insertion only,0.02,9,0.5,0.25,True
+mixed,strong,Insertion only,0.02,10,0.5,0.25,True
+mixed,strong,Insertion only,0.02,11,0.5,0.25,True
+mixed,strong,Insertion only,0.02,12,0.5,0.25,True
+mixed,strong,Insertion only,0.02,13,0.5,0.25,True
+mixed,strong,Insertion only,0.02,14,0.5,0.25,True
+mixed,strong,Insertion only,0.02,15,0.5,0.25,True
+mixed,strong,Insertion only,0.045,0,0.5,0.25,False
+mixed,strong,Insertion only,0.045,1,0.5,0.25,False
+mixed,strong,Insertion only,0.045,2,0.5,0.25,False
+mixed,strong,Insertion only,0.045,3,0.5,0.25,False
+mixed,strong,Insertion only,0.045,4,0.5,0.25,False
+mixed,strong,Insertion only,0.045,5,0.5,0.25,False
+mixed,strong,Insertion only,0.045,6,0.5,0.25,False
+mixed,strong,Insertion only,0.045,7,0.5,0.25,False
+mixed,strong,Insertion only,0.045,8,0.5,0.25,False
+mixed,strong,Insertion only,0.045,9,0.5,0.25,False
+mixed,strong,Insertion only,0.045,10,0.5,0.25,False
+mixed,strong,Insertion only,0.045,11,0.5,0.25,False
+mixed,strong,Insertion only,0.045,12,0.5,0.25,False
+mixed,strong,Insertion only,0.045,13,0.5,0.25,False
+mixed,strong,Insertion only,0.045,14,0.5,0.25,False
+mixed,strong,Insertion only,0.045,15,0.5,0.25,False
+mixed,strong,Insertion only,0.085,0,0.5,0.25,False
+mixed,strong,Insertion only,0.085,1,0.5,0.25,False
+mixed,strong,Insertion only,0.085,2,0.5,0.25,False
+mixed,strong,Insertion only,0.085,3,0.5,0.25,False
+mixed,strong,Insertion only,0.085,4,0.5,0.25,False
+mixed,strong,Insertion only,0.085,5,0.5,0.25,False
+mixed,strong,Insertion only,0.085,6,0.5,0.25,False
+mixed,strong,Insertion only,0.085,7,0.5,0.25,False
+mixed,strong,Insertion only,0.085,8,0.5,0.25,False
+mixed,strong,Insertion only,0.085,9,0.5,0.25,False
+mixed,strong,Insertion only,0.085,10,0.5,0.25,False
+mixed,strong,Insertion only,0.085,11,0.5,0.25,False
+mixed,strong,Insertion only,0.085,12,0.5,0.25,False
+mixed,strong,Insertion only,0.085,13,0.5,0.25,False
+mixed,strong,Insertion only,0.085,14,0.5,0.25,False
+mixed,strong,Insertion only,0.085,15,0.5,0.25,False
+mixed,strong,Insertion only,0.15,0,0.5,0.25,False
+mixed,strong,Insertion only,0.15,1,0.5,0.25,False
+mixed,strong,Insertion only,0.15,2,0.5,0.25,False
+mixed,strong,Insertion only,0.15,3,0.5,0.25,False
+mixed,strong,Insertion only,0.15,4,0.5,0.25,False
+mixed,strong,Insertion only,0.15,5,0.5,0.25,False
+mixed,strong,Insertion only,0.15,6,0.5,0.25,False
+mixed,strong,Insertion only,0.15,7,0.5,0.25,False
+mixed,strong,Insertion only,0.15,8,0.5,0.25,False
+mixed,strong,Insertion only,0.15,9,0.5,0.25,False
+mixed,strong,Insertion only,0.15,10,0.5,0.25,False
+mixed,strong,Insertion only,0.15,11,0.5,0.25,False
+mixed,strong,Insertion only,0.15,12,0.5,0.25,False
+mixed,strong,Insertion only,0.15,13,0.5,0.25,False
+mixed,strong,Insertion only,0.15,14,0.5,0.25,False
+mixed,strong,Insertion only,0.15,15,0.5,0.25,False
+mixed,strong,Combined,0.02,0,1.0,1.0,True
+mixed,strong,Combined,0.02,1,1.0,1.0,True
+mixed,strong,Combined,0.02,2,1.0,1.0,True
+mixed,strong,Combined,0.02,3,0.9583333333333334,1.0,True
+mixed,strong,Combined,0.02,4,1.0,1.0,True
+mixed,strong,Combined,0.02,5,1.0,1.0,True
+mixed,strong,Combined,0.02,6,1.0,1.0,True
+mixed,strong,Combined,0.02,7,1.0,1.0,True
+mixed,strong,Combined,0.02,8,1.0,1.0,True
+mixed,strong,Combined,0.02,9,1.0,1.0,True
+mixed,strong,Combined,0.02,10,1.0,1.0,True
+mixed,strong,Combined,0.02,11,1.0,1.0,True
+mixed,strong,Combined,0.02,12,1.0,1.0,True
+mixed,strong,Combined,0.02,13,0.9895833333333334,0.875,True
+mixed,strong,Combined,0.02,14,1.0,1.0,True
+mixed,strong,Combined,0.02,15,1.0,1.0,True
+mixed,strong,Combined,0.045,0,1.0,1.0,False
+mixed,strong,Combined,0.045,1,1.0,1.0,False
+mixed,strong,Combined,0.045,2,1.0,1.0,False
+mixed,strong,Combined,0.045,3,0.9166666666666666,0.875,False
+mixed,strong,Combined,0.045,4,0.9375,0.75,False
+mixed,strong,Combined,0.045,5,1.0,1.0,False
+mixed,strong,Combined,0.045,6,0.9791666666666666,0.75,False
+mixed,strong,Combined,0.045,7,1.0,1.0,False
+mixed,strong,Combined,0.045,8,0.9895833333333334,1.0,False
+mixed,strong,Combined,0.045,9,0.9895833333333334,1.0,False
+mixed,strong,Combined,0.045,10,1.0,1.0,False
+mixed,strong,Combined,0.045,11,0.9479166666666666,1.0,False
+mixed,strong,Combined,0.045,12,0.9583333333333334,0.75,False
+mixed,strong,Combined,0.045,13,0.9583333333333334,0.75,False
+mixed,strong,Combined,0.045,14,0.9375,0.75,False
+mixed,strong,Combined,0.045,15,0.9791666666666666,0.875,False
+mixed,strong,Combined,0.085,0,1.0,1.0,False
+mixed,strong,Combined,0.085,1,0.9791666666666666,0.875,False
+mixed,strong,Combined,0.085,2,0.9583333333333334,0.875,False
+mixed,strong,Combined,0.085,3,0.90625,0.75,False
+mixed,strong,Combined,0.085,4,0.8333333333333334,0.625,False
+mixed,strong,Combined,0.085,5,1.0,1.0,False
+mixed,strong,Combined,0.085,6,0.9166666666666666,0.75,False
+mixed,strong,Combined,0.085,7,0.9895833333333334,1.0,False
+mixed,strong,Combined,0.085,8,0.9583333333333334,0.875,False
+mixed,strong,Combined,0.085,9,0.90625,0.75,False
+mixed,strong,Combined,0.085,10,1.0,1.0,False
+mixed,strong,Combined,0.085,11,0.8333333333333334,0.7083333333333333,False
+mixed,strong,Combined,0.085,12,0.8020833333333334,0.4583333333333333,False
+mixed,strong,Combined,0.085,13,0.9270833333333334,0.75,False
+mixed,strong,Combined,0.085,14,0.875,0.5833333333333333,False
+mixed,strong,Combined,0.085,15,0.9270833333333334,0.75,False
+mixed,strong,Combined,0.15,0,0.8333333333333334,0.5,False
+mixed,strong,Combined,0.15,1,0.6875,0.3333333333333333,False
+mixed,strong,Combined,0.15,2,0.7916666666666666,0.375,False
+mixed,strong,Combined,0.15,3,0.7708333333333334,0.5,False
+mixed,strong,Combined,0.15,4,0.75,0.49999999999999994,False
+mixed,strong,Combined,0.15,5,1.0,1.0,False
+mixed,strong,Combined,0.15,6,0.6666666666666666,0.20833333333333331,False
+mixed,strong,Combined,0.15,7,0.75,0.4583333333333333,False
+mixed,strong,Combined,0.15,8,0.625,0.22916666666666663,False
+mixed,strong,Combined,0.15,9,0.7708333333333334,0.5833333333333333,False
+mixed,strong,Combined,0.15,10,0.875,0.625,False
+mixed,strong,Combined,0.15,11,0.75,0.49999999999999994,False
+mixed,strong,Combined,0.15,12,0.6979166666666666,0.5,False
+mixed,strong,Combined,0.15,13,0.4166666666666667,0.08333333333333333,False
+mixed,strong,Combined,0.15,14,0.8125,0.49999999999999994,False
+mixed,strong,Combined,0.15,15,0.7083333333333334,0.37499999999999994,False
+mixed,strong,Discrete Fréchet,,0,0.7708333333333334,0.25,True
+mixed,strong,Discrete Fréchet,,1,0.6666666666666666,0.25,True
+mixed,strong,Discrete Fréchet,,2,0.8541666666666666,0.75,True
+mixed,strong,Discrete Fréchet,,3,0.5833333333333334,0.25,True
+mixed,strong,Discrete Fréchet,,4,0.6875,0.25,True
+mixed,strong,Discrete Fréchet,,5,0.5416666666666666,0.0,True
+mixed,strong,Discrete Fréchet,,6,0.8958333333333334,0.5,True
+mixed,strong,Discrete Fréchet,,7,0.7708333333333334,0.5,True
+mixed,strong,Discrete Fréchet,,8,0.5208333333333334,0.25,True
+mixed,strong,Discrete Fréchet,,9,0.5625,0.25,True
+mixed,strong,Discrete Fréchet,,10,0.3958333333333333,0.25,True
+mixed,strong,Discrete Fréchet,,11,0.6041666666666666,0.25,True
+mixed,strong,Discrete Fréchet,,12,0.8333333333333334,0.75,True
+mixed,strong,Discrete Fréchet,,13,0.5416666666666666,0.25,True
+mixed,strong,Discrete Fréchet,,14,0.875,0.75,True
+mixed,strong,Discrete Fréchet,,15,0.8333333333333334,0.5,True
+mixed,strong,EDR,0.02,0,1.0,1.0,True
+mixed,strong,EDR,0.02,1,1.0,1.0,True
+mixed,strong,EDR,0.02,2,1.0,1.0,True
+mixed,strong,EDR,0.02,3,0.9166666666666666,0.75,True
+mixed,strong,EDR,0.02,4,1.0,1.0,True
+mixed,strong,EDR,0.02,5,1.0,1.0,True
+mixed,strong,EDR,0.02,6,1.0,1.0,True
+mixed,strong,EDR,0.02,7,1.0,1.0,True
+mixed,strong,EDR,0.02,8,1.0,1.0,True
+mixed,strong,EDR,0.02,9,1.0,1.0,True
+mixed,strong,EDR,0.02,10,1.0,1.0,True
+mixed,strong,EDR,0.02,11,1.0,1.0,True
+mixed,strong,EDR,0.02,12,1.0,1.0,True
+mixed,strong,EDR,0.02,13,0.9583333333333334,0.875,True
+mixed,strong,EDR,0.02,14,1.0,1.0,True
+mixed,strong,EDR,0.02,15,1.0,1.0,True
+mixed,strong,EDR,0.045,0,1.0,1.0,False
+mixed,strong,EDR,0.045,1,1.0,1.0,False
+mixed,strong,EDR,0.045,2,1.0,1.0,False
+mixed,strong,EDR,0.045,3,0.875,0.75,False
+mixed,strong,EDR,0.045,4,0.9479166666666666,0.875,False
+mixed,strong,EDR,0.045,5,1.0,1.0,False
+mixed,strong,EDR,0.045,6,0.9895833333333334,0.875,False
+mixed,strong,EDR,0.045,7,1.0,1.0,False
+mixed,strong,EDR,0.045,8,1.0,1.0,False
+mixed,strong,EDR,0.045,9,0.9895833333333334,1.0,False
+mixed,strong,EDR,0.045,10,1.0,1.0,False
+mixed,strong,EDR,0.045,11,0.9895833333333334,1.0,False
+mixed,strong,EDR,0.045,12,1.0,1.0,False
+mixed,strong,EDR,0.045,13,0.8958333333333334,0.75,False
+mixed,strong,EDR,0.045,14,0.9270833333333334,0.875,False
+mixed,strong,EDR,0.045,15,0.9791666666666666,1.0,False
+mixed,strong,EDR,0.085,0,1.0,1.0,False
+mixed,strong,EDR,0.085,1,0.9479166666666666,0.75,False
+mixed,strong,EDR,0.085,2,0.9791666666666666,1.0,False
+mixed,strong,EDR,0.085,3,0.8958333333333334,0.75,False
+mixed,strong,EDR,0.085,4,0.9166666666666666,0.75,False
+mixed,strong,EDR,0.085,5,1.0,1.0,False
+mixed,strong,EDR,0.085,6,0.9166666666666666,0.75,False
+mixed,strong,EDR,0.085,7,1.0,1.0,False
+mixed,strong,EDR,0.085,8,0.8958333333333334,0.75,False
+mixed,strong,EDR,0.085,9,0.9166666666666666,0.875,False
+mixed,strong,EDR,0.085,10,1.0,1.0,False
+mixed,strong,EDR,0.085,11,0.875,0.75,False
+mixed,strong,EDR,0.085,12,0.8333333333333334,0.4583333333333333,False
+mixed,strong,EDR,0.085,13,0.875,0.75,False
+mixed,strong,EDR,0.085,14,0.8333333333333334,0.5833333333333333,False
+mixed,strong,EDR,0.085,15,0.90625,0.625,False
+mixed,strong,EDR,0.15,0,0.7916666666666666,0.4583333333333333,False
+mixed,strong,EDR,0.15,1,0.78125,0.4583333333333333,False
+mixed,strong,EDR,0.15,2,0.875,0.5833333333333333,False
+mixed,strong,EDR,0.15,3,0.875,0.625,False
+mixed,strong,EDR,0.15,4,0.7083333333333334,0.37499999999999994,False
+mixed,strong,EDR,0.15,5,0.9583333333333334,0.875,False
+mixed,strong,EDR,0.15,6,0.9166666666666666,0.75,False
+mixed,strong,EDR,0.15,7,0.8333333333333334,0.5833333333333333,False
+mixed,strong,EDR,0.15,8,0.7083333333333334,0.47916666666666663,False
+mixed,strong,EDR,0.15,9,0.875,0.625,False
+mixed,strong,EDR,0.15,10,0.7916666666666666,0.5,False
+mixed,strong,EDR,0.15,11,0.75,0.49999999999999994,False
+mixed,strong,EDR,0.15,12,0.7395833333333334,0.41666666666666663,False
+mixed,strong,EDR,0.15,13,0.5833333333333334,0.22916666666666663,False
+mixed,strong,EDR,0.15,14,0.7916666666666666,0.5416666666666666,False
+mixed,strong,EDR,0.15,15,0.6458333333333334,0.3333333333333333,False
+mixed,strong,LCSS,0.02,0,1.0,1.0,True
+mixed,strong,LCSS,0.02,1,1.0,1.0,True
+mixed,strong,LCSS,0.02,2,1.0,1.0,True
+mixed,strong,LCSS,0.02,3,0.9583333333333334,1.0,True
+mixed,strong,LCSS,0.02,4,1.0,1.0,True
+mixed,strong,LCSS,0.02,5,1.0,1.0,True
+mixed,strong,LCSS,0.02,6,1.0,1.0,True
+mixed,strong,LCSS,0.02,7,1.0,1.0,True
+mixed,strong,LCSS,0.02,8,1.0,1.0,True
+mixed,strong,LCSS,0.02,9,1.0,1.0,True
+mixed,strong,LCSS,0.02,10,1.0,1.0,True
+mixed,strong,LCSS,0.02,11,1.0,1.0,True
+mixed,strong,LCSS,0.02,12,1.0,1.0,True
+mixed,strong,LCSS,0.02,13,0.9583333333333334,0.875,True
+mixed,strong,LCSS,0.02,14,1.0,1.0,True
+mixed,strong,LCSS,0.02,15,1.0,1.0,True
+mixed,strong,LCSS,0.045,0,1.0,1.0,False
+mixed,strong,LCSS,0.045,1,1.0,1.0,False
+mixed,strong,LCSS,0.045,2,1.0,1.0,False
+mixed,strong,LCSS,0.045,3,0.9166666666666666,0.75,False
+mixed,strong,LCSS,0.045,4,0.9583333333333334,0.875,False
+mixed,strong,LCSS,0.045,5,1.0,1.0,False
+mixed,strong,LCSS,0.045,6,1.0,1.0,False
+mixed,strong,LCSS,0.045,7,1.0,1.0,False
+mixed,strong,LCSS,0.045,8,1.0,1.0,False
+mixed,strong,LCSS,0.045,9,1.0,1.0,False
+mixed,strong,LCSS,0.045,10,1.0,1.0,False
+mixed,strong,LCSS,0.045,11,1.0,1.0,False
+mixed,strong,LCSS,0.045,12,1.0,1.0,False
+mixed,strong,LCSS,0.045,13,0.9166666666666666,0.75,False
+mixed,strong,LCSS,0.045,14,1.0,1.0,False
+mixed,strong,LCSS,0.045,15,1.0,1.0,False
+mixed,strong,LCSS,0.085,0,1.0,1.0,False
+mixed,strong,LCSS,0.085,1,0.9583333333333334,0.875,False
+mixed,strong,LCSS,0.085,2,0.9166666666666666,0.75,False
+mixed,strong,LCSS,0.085,3,0.9166666666666666,0.75,False
+mixed,strong,LCSS,0.085,4,0.8333333333333334,0.5833333333333333,False
+mixed,strong,LCSS,0.085,5,1.0,1.0,False
+mixed,strong,LCSS,0.085,6,0.9166666666666666,0.75,False
+mixed,strong,LCSS,0.085,7,1.0,1.0,False
+mixed,strong,LCSS,0.085,8,0.9166666666666666,0.75,False
+mixed,strong,LCSS,0.085,9,0.9166666666666666,0.75,False
+mixed,strong,LCSS,0.085,10,1.0,1.0,False
+mixed,strong,LCSS,0.085,11,0.8333333333333334,0.5833333333333333,False
+mixed,strong,LCSS,0.085,12,0.7916666666666666,0.5416666666666666,False
+mixed,strong,LCSS,0.085,13,0.875,0.625,False
+mixed,strong,LCSS,0.085,14,0.8333333333333334,0.5833333333333333,False
+mixed,strong,LCSS,0.085,15,0.875,0.625,False
+mixed,strong,LCSS,0.15,0,0.84375,0.5833333333333333,False
+mixed,strong,LCSS,0.15,1,0.6666666666666666,0.2708333333333333,False
+mixed,strong,LCSS,0.15,2,0.8125,0.5833333333333333,False
+mixed,strong,LCSS,0.15,3,0.7291666666666666,0.5,False
+mixed,strong,LCSS,0.15,4,0.7708333333333334,0.5,False
+mixed,strong,LCSS,0.15,5,0.9166666666666666,0.75,False
+mixed,strong,LCSS,0.15,6,0.625,0.25,False
+mixed,strong,LCSS,0.15,7,0.75,0.41666666666666663,False
+mixed,strong,LCSS,0.15,8,0.7708333333333334,0.5833333333333333,False
+mixed,strong,LCSS,0.15,9,0.75,0.49999999999999994,False
+mixed,strong,LCSS,0.15,10,0.71875,0.25,False
+mixed,strong,LCSS,0.15,11,0.625,0.3125,False
+mixed,strong,LCSS,0.15,12,0.6875,0.375,False
+mixed,strong,LCSS,0.15,13,0.5,0.1875,False
+mixed,strong,LCSS,0.15,14,0.75,0.49999999999999994,False
+mixed,strong,LCSS,0.15,15,0.625,0.2708333333333333,False

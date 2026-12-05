@@ -55,9 +55,11 @@ def test_minimum_enclosing_ball_can_use_non_input_point():
 
 
 @pytest.mark.parametrize("algorithm", [insertions_only, insertions_and_deletions])
-def test_unimplemented_insertion_witness_is_explicit(algorithm):
-    with pytest.raises(NotImplementedError, match="witness"):
-        algorithm(curve([0, 1]), curve([0]), 0, return_witness=True)
+def test_insertion_witness_is_verified(algorithm):
+    result = algorithm(curve([0, 1]), curve([0]), 0, return_witness=True)
+    assert result.min_edits == 1
+    assert [op.kind for op in result.operations] == ["insert"]
+    assert ordinary_discrete_frechet(curve([0, 1]), result.edited_sigma) == 0
 
 
 def test_repeated_points_and_threshold_equality():
@@ -66,6 +68,13 @@ def test_repeated_points_and_threshold_equality():
     assert ordinary_discrete_frechet(pi, sigma) == pytest.approx(1)
     for algorithm in (deletions_only, insertions_only, insertions_and_deletions):
         assert algorithm(pi, sigma, 1).min_edits == 0
+
+
+def test_combined_cannot_reuse_a_vertex_consumed_by_an_edit():
+    pi = [(-1, -1), (1, 0), (-2, 2), (-1, 1), (2, 0), (2, 0), (0, 1)]
+    sigma = [(2, 0), (-1, -2), (0, -2)]
+    result = insertions_and_deletions(pi, sigma, 1, return_witness=True)
+    assert ordinary_discrete_frechet(pi, result.edited_sigma) <= 1
 
 
 def test_dp_table_is_available_on_request():

@@ -1,0 +1,7 @@
+method,selected_delta,calibration_auc,held_out_auc,test_positives,test_negatives,library_version
+Ordinary discrete Fréchet,,0.5262345679012346,0.5131172839506173,36,72,1.0.0rc6
+EDR,0.025,1.0,1.0,36,72,1.0.0rc6
+LCSS,0.025,1.0,1.0,36,72,1.0.0rc6
+Deletion only,0.2,0.9155092592592593,0.9861111111111112,36,72,1.0.0rc6
+Insertion only,0.2,0.5277777777777778,0.5277777777777778,36,72,1.0.0rc6
+Combined,0.025,1.0,0.9990354938271605,36,72,1.0.0rc6

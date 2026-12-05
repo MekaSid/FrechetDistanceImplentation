@@ -1,0 +1,4321 @@
+corruption,strength,group,method,repeat,pairs,mean_ms
+outlier,mild,0,Combined,0,4,2.76547925
+outlier,mild,0,Combined,1,4,2.77077075
+outlier,mild,0,Combined,2,4,2.88696875
+outlier,mild,0,Insertion only,0,4,5.4603125
+outlier,mild,0,Insertion only,1,4,5.42177075
+outlier,mild,0,Insertion only,2,4,5.47914575
+outlier,mild,0,Deletion only,0,4,1.347604
+outlier,mild,0,Deletion only,1,4,1.34791675
+outlier,mild,0,Deletion only,2,4,1.3384375
+outlier,mild,0,Discrete Fréchet,0,4,0.012625
+outlier,mild,0,Discrete Fréchet,1,4,0.0118125
+outlier,mild,0,Discrete Fréchet,2,4,0.01310425
+outlier,mild,0,EDR,0,4,0.0165835
+outlier,mild,0,EDR,1,4,0.0165
+outlier,mild,0,EDR,2,4,0.01452075
+outlier,mild,0,LCSS,0,4,0.00504175
+outlier,mild,0,LCSS,1,4,0.00465625
+outlier,mild,0,LCSS,2,4,0.0045105
+outlier,mild,1,Discrete Fréchet,0,4,0.01269775
+outlier,mild,1,Discrete Fréchet,1,4,0.012177
+outlier,mild,1,Discrete Fréchet,2,4,0.01215625
+outlier,mild,1,Insertion only,0,4,6.40829175
+outlier,mild,1,Insertion only,1,4,6.61445825
+outlier,mild,1,Insertion only,2,4,6.4848125
+outlier,mild,1,Deletion only,0,4,1.3358855
+outlier,mild,1,Deletion only,1,4,1.3200625
+outlier,mild,1,Deletion only,2,4,1.3316875
+outlier,mild,1,Combined,0,4,2.6250625
+outlier,mild,1,Combined,1,4,2.60134375
+outlier,mild,1,Combined,2,4,2.6201145
+outlier,mild,1,EDR,0,4,0.0167915
+outlier,mild,1,EDR,1,4,0.01575
+outlier,mild,1,EDR,2,4,0.01566675
+outlier,mild,1,LCSS,0,4,0.00564575
+outlier,mild,1,LCSS,1,4,0.004573
+outlier,mild,1,LCSS,2,4,0.0051355
+outlier,mild,2,EDR,0,4,0.016125
+outlier,mild,2,EDR,1,4,0.0156875
+outlier,mild,2,EDR,2,4,0.015677
+outlier,mild,2,Insertion only,0,4,5.461052
+outlier,mild,2,Insertion only,1,4,5.49105225
+outlier,mild,2,Insertion only,2,4,5.4617605
+outlier,mild,2,Discrete Fréchet,0,4,0.0121145
+outlier,mild,2,Discrete Fréchet,1,4,0.012479
+outlier,mild,2,Discrete Fréchet,2,4,0.01178125
+outlier,mild,2,LCSS,0,4,0.00476025
+outlier,mild,2,LCSS,1,4,0.004396
+outlier,mild,2,LCSS,2,4,0.00441675
+outlier,mild,2,Deletion only,0,4,1.3461875
+outlier,mild,2,Deletion only,1,4,1.332802
+outlier,mild,2,Deletion only,2,4,1.33565625
+outlier,mild,2,Combined,0,4,2.6183855
+outlier,mild,2,Combined,1,4,2.60770825
+outlier,mild,2,Combined,2,4,2.61377075
+outlier,mild,3,Discrete Fréchet,0,4,0.0125835
+outlier,mild,3,Discrete Fréchet,1,4,0.0118125
+outlier,mild,3,Discrete Fréchet,2,4,0.01178125
+outlier,mild,3,Deletion only,0,4,1.343552
+outlier,mild,3,Deletion only,1,4,1.32790625
+outlier,mild,3,Deletion only,2,4,1.34616675
+outlier,mild,3,LCSS,0,4,0.005604
+outlier,mild,3,LCSS,1,4,0.004448
+outlier,mild,3,LCSS,2,4,0.004427
+outlier,mild,3,Insertion only,0,4,5.709125
+outlier,mild,3,Insertion only,1,4,5.69475
+outlier,mild,3,Insertion only,2,4,5.92464575
+outlier,mild,3,EDR,0,4,0.0174585
+outlier,mild,3,EDR,1,4,0.0163125
+outlier,mild,3,EDR,2,4,0.01629175
+outlier,mild,3,Combined,0,4,2.7463125
+outlier,mild,3,Combined,1,4,2.702625
+outlier,mild,3,Combined,2,4,2.665646
+outlier,mild,4,Insertion only,0,4,5.3389375
+outlier,mild,4,Insertion only,1,4,5.387552
+outlier,mild,4,Insertion only,2,4,5.32744775
+outlier,mild,4,EDR,0,4,0.01328125
+outlier,mild,4,EDR,1,4,0.01472925
+outlier,mild,4,EDR,2,4,0.01534375
+outlier,mild,4,Deletion only,0,4,1.3222085
+outlier,mild,4,Deletion only,1,4,1.34136475
+outlier,mild,4,Deletion only,2,4,1.32084375
+outlier,mild,4,Combined,0,4,2.650698
+outlier,mild,4,Combined,1,4,2.64164575
+outlier,mild,4,Combined,2,4,2.7075625
+outlier,mild,4,Discrete Fréchet,0,4,0.01247925
+outlier,mild,4,Discrete Fréchet,1,4,0.01214575
+outlier,mild,4,Discrete Fréchet,2,4,0.012125
+outlier,mild,4,LCSS,0,4,0.004802
+outlier,mild,4,LCSS,1,4,0.00445825
+outlier,mild,4,LCSS,2,4,0.004448
+outlier,mild,5,Combined,0,4,2.730729
+outlier,mild,5,Combined,1,4,2.69758325
+outlier,mild,5,Combined,2,4,2.687854
+outlier,mild,5,Insertion only,0,4,5.64246875
+outlier,mild,5,Insertion only,1,4,5.71190625
+outlier,mild,5,Insertion only,2,4,5.609698
+outlier,mild,5,LCSS,0,4,0.004854
+outlier,mild,5,LCSS,1,4,0.00441675
+outlier,mild,5,LCSS,2,4,0.00441675
+outlier,mild,5,Deletion only,0,4,1.34640625
+outlier,mild,5,Deletion only,1,4,1.33780225
+outlier,mild,5,Deletion only,2,4,1.35234375
+outlier,mild,5,EDR,0,4,0.01658325
+outlier,mild,5,EDR,1,4,0.016677
+outlier,mild,5,EDR,2,4,0.01671875
+outlier,mild,5,Discrete Fréchet,0,4,0.010979
+outlier,mild,5,Discrete Fréchet,1,4,0.012146
+outlier,mild,5,Discrete Fréchet,2,4,0.01214575
+outlier,mild,6,Insertion only,0,4,6.224427
+outlier,mild,6,Insertion only,1,4,6.21710425
+outlier,mild,6,Insertion only,2,4,6.21138525
+outlier,mild,6,Deletion only,0,4,1.32814575
+outlier,mild,6,Deletion only,1,4,1.334125
+outlier,mild,6,Deletion only,2,4,1.33905225
+outlier,mild,6,EDR,0,4,0.0171145
+outlier,mild,6,EDR,1,4,0.0156875
+outlier,mild,6,EDR,2,4,0.01565625
+outlier,mild,6,Combined,0,4,2.614677
+outlier,mild,6,Combined,1,4,2.59759375
+outlier,mild,6,Combined,2,4,2.59270825
+outlier,mild,6,LCSS,0,4,0.0047395
+outlier,mild,6,LCSS,1,4,0.00451025
+outlier,mild,6,LCSS,2,4,0.0045
+outlier,mild,6,Discrete Fréchet,0,4,0.009375
+outlier,mild,6,Discrete Fréchet,1,4,0.012073
+outlier,mild,6,Discrete Fréchet,2,4,0.0118125
+outlier,mild,7,Combined,0,4,2.6979895
+outlier,mild,7,Combined,1,4,2.673177
+outlier,mild,7,Combined,2,4,2.68285425
+outlier,mild,7,LCSS,0,4,0.0048855
+outlier,mild,7,LCSS,1,4,0.0045835
+outlier,mild,7,LCSS,2,4,0.00442725
+outlier,mild,7,Insertion only,0,4,5.41472925
+outlier,mild,7,Insertion only,1,4,5.44521875
+outlier,mild,7,Insertion only,2,4,5.46421875
+outlier,mild,7,Deletion only,0,4,1.359479
+outlier,mild,7,Deletion only,1,4,1.35127075
+outlier,mild,7,Deletion only,2,4,1.3538125
+outlier,mild,7,Discrete Fréchet,0,4,0.01227075
+outlier,mild,7,Discrete Fréchet,1,4,0.01202075
+outlier,mild,7,Discrete Fréchet,2,4,0.0118125
+outlier,mild,7,EDR,0,4,0.017302
+outlier,mild,7,EDR,1,4,0.0156875
+outlier,mild,7,EDR,2,4,0.01565625
+outlier,mild,8,Insertion only,0,4,5.42395825
+outlier,mild,8,Insertion only,1,4,5.4014585
+outlier,mild,8,Insertion only,2,4,5.39541675
+outlier,mild,8,Discrete Fréchet,0,4,0.0119375
+outlier,mild,8,Discrete Fréchet,1,4,0.011854
+outlier,mild,8,Discrete Fréchet,2,4,0.0117605
+outlier,mild,8,EDR,0,4,0.01614575
+outlier,mild,8,EDR,1,4,0.016854
+outlier,mild,8,EDR,2,4,0.01567725
+outlier,mild,8,Deletion only,0,4,1.3380835
+outlier,mild,8,Deletion only,1,4,1.33721875
+outlier,mild,8,Deletion only,2,4,1.336073
+outlier,mild,8,Combined,0,4,2.71636475
+outlier,mild,8,Combined,1,4,2.75565625
+outlier,mild,8,Combined,2,4,2.7801665
+outlier,mild,8,LCSS,0,4,0.00759375
+outlier,mild,8,LCSS,1,4,0.0043645
+outlier,mild,8,LCSS,2,4,0.0043645
+outlier,mild,9,Deletion only,0,4,1.33147925
+outlier,mild,9,Deletion only,1,4,1.33583325
+outlier,mild,9,Deletion only,2,4,1.31641675
+outlier,mild,9,LCSS,0,4,0.00480225
+outlier,mild,9,LCSS,1,4,0.0045105
+outlier,mild,9,LCSS,2,4,0.004396
+outlier,mild,9,Discrete Fréchet,0,4,0.011
+outlier,mild,9,Discrete Fréchet,1,4,0.0117915
+outlier,mild,9,Discrete Fréchet,2,4,0.01178125
+outlier,mild,9,EDR,0,4,0.01376025
+outlier,mild,9,EDR,1,4,0.016177
+outlier,mild,9,EDR,2,4,0.01616675
+outlier,mild,9,Combined,0,4,2.7358645
+outlier,mild,9,Combined,1,4,2.7423855
+outlier,mild,9,Combined,2,4,2.72453125
+outlier,mild,9,Insertion only,0,4,5.5176355
+outlier,mild,9,Insertion only,1,4,5.5070625
+outlier,mild,9,Insertion only,2,4,5.49333325
+outlier,mild,10,Combined,0,4,2.66346875
+outlier,mild,10,Combined,1,4,2.645823
+outlier,mild,10,Combined,2,4,2.64453125
+outlier,mild,10,Discrete Fréchet,0,4,0.00796875
+outlier,mild,10,Discrete Fréchet,1,4,0.00616675
+outlier,mild,10,Discrete Fréchet,2,4,0.00885425
+outlier,mild,10,LCSS,0,4,0.00553125
+outlier,mild,10,LCSS,1,4,0.004625
+outlier,mild,10,LCSS,2,4,0.00454175
+outlier,mild,10,EDR,0,4,0.01603125
+outlier,mild,10,EDR,1,4,0.01565625
+outlier,mild,10,EDR,2,4,0.01564575
+outlier,mild,10,Insertion only,0,4,5.6269585
+outlier,mild,10,Insertion only,1,4,5.6296875
+outlier,mild,10,Insertion only,2,4,5.62845825
+outlier,mild,10,Deletion only,0,4,1.32921875
+outlier,mild,10,Deletion only,1,4,1.32227075
+outlier,mild,10,Deletion only,2,4,1.33811475
+outlier,mild,11,Insertion only,0,4,6.191177
+outlier,mild,11,Insertion only,1,4,6.09091675
+outlier,mild,11,Insertion only,2,4,6.10177075
+outlier,mild,11,Combined,0,4,2.62657275
+outlier,mild,11,Combined,1,4,2.64647925
+outlier,mild,11,Combined,2,4,2.63488525
+outlier,mild,11,Discrete Fréchet,0,4,0.0105625
+outlier,mild,11,Discrete Fréchet,1,4,0.0118645
+outlier,mild,11,Discrete Fréchet,2,4,0.0117605
+outlier,mild,11,Deletion only,0,4,1.34864575
+outlier,mild,11,Deletion only,1,4,1.35442725
+outlier,mild,11,Deletion only,2,4,1.33535425
+outlier,mild,11,EDR,0,4,0.0163335
+outlier,mild,11,EDR,1,4,0.01336475
+outlier,mild,11,EDR,2,4,0.01564575
+outlier,mild,11,LCSS,0,4,0.00558325
+outlier,mild,11,LCSS,1,4,0.0045625
+outlier,mild,11,LCSS,2,4,0.0045
+outlier,mild,12,Deletion only,0,4,1.3545625
+outlier,mild,12,Deletion only,1,4,1.34554175
+outlier,mild,12,Deletion only,2,4,1.33525
+outlier,mild,12,Discrete Fréchet,0,4,0.01258325
+outlier,mild,12,Discrete Fréchet,1,4,0.011823
+outlier,mild,12,Discrete Fréchet,2,4,0.01178125
+outlier,mild,12,EDR,0,4,0.0164375
+outlier,mild,12,EDR,1,4,0.0156355
+outlier,mild,12,EDR,2,4,0.015625
+outlier,mild,12,LCSS,0,4,0.0048125
+outlier,mild,12,LCSS,1,4,0.004479
+outlier,mild,12,LCSS,2,4,0.0045
+outlier,mild,12,Combined,0,4,2.7168855
+outlier,mild,12,Combined,1,4,2.664573
+outlier,mild,12,Combined,2,4,2.619354
+outlier,mild,12,Insertion only,0,4,5.70296875
+outlier,mild,12,Insertion only,1,4,5.6993645
+outlier,mild,12,Insertion only,2,4,5.6934375
+outlier,mild,13,Insertion only,0,4,5.63940625
+outlier,mild,13,Insertion only,1,4,5.935823
+outlier,mild,13,Insertion only,2,4,5.79453125
+outlier,mild,13,EDR,0,4,0.01567725
+outlier,mild,13,EDR,1,4,0.0156875
+outlier,mild,13,EDR,2,4,0.01570825
+outlier,mild,13,LCSS,0,4,0.00590625
+outlier,mild,13,LCSS,1,4,0.004375
+outlier,mild,13,LCSS,2,4,0.00435425
+outlier,mild,13,Combined,0,4,2.843698
+outlier,mild,13,Combined,1,4,2.71009375
+outlier,mild,13,Combined,2,4,2.7060625
+outlier,mild,13,Discrete Fréchet,0,4,0.01104175
+outlier,mild,13,Discrete Fréchet,1,4,0.01180225
+outlier,mild,13,Discrete Fréchet,2,4,0.011823
+outlier,mild,13,Deletion only,0,4,1.32169775
+outlier,mild,13,Deletion only,1,4,1.31791675
+outlier,mild,13,Deletion only,2,4,1.31541675
+outlier,mild,14,Combined,0,4,2.6777395
+outlier,mild,14,Combined,1,4,2.632573
+outlier,mild,14,Combined,2,4,2.6288855
+outlier,mild,14,LCSS,0,4,0.004875
+outlier,mild,14,LCSS,1,4,0.00452075
+outlier,mild,14,LCSS,2,4,0.00440625
+outlier,mild,14,Deletion only,0,4,1.36084375
+outlier,mild,14,Deletion only,1,4,1.35660425
+outlier,mild,14,Deletion only,2,4,1.345573
+outlier,mild,14,Discrete Fréchet,0,4,0.00795825
+outlier,mild,14,Discrete Fréchet,1,4,0.0106145
+outlier,mild,14,Discrete Fréchet,2,4,0.0118335
+outlier,mild,14,Insertion only,0,4,5.361427
+outlier,mild,14,Insertion only,1,4,5.27116675
+outlier,mild,14,Insertion only,2,4,5.261052
+outlier,mild,14,EDR,0,4,0.0159585
+outlier,mild,14,EDR,1,4,0.01679175
+outlier,mild,14,EDR,2,4,0.01715625
+outlier,mild,15,Insertion only,0,4,5.11178125
+outlier,mild,15,Insertion only,1,4,5.09389575
+outlier,mild,15,Insertion only,2,4,5.09634375
+outlier,mild,15,Combined,0,4,2.647448
+outlier,mild,15,Combined,1,4,2.64332275
+outlier,mild,15,Combined,2,4,2.6528645
+outlier,mild,15,LCSS,0,4,0.004979
+outlier,mild,15,LCSS,1,4,0.0045625
+outlier,mild,15,LCSS,2,4,0.0044895
+outlier,mild,15,Deletion only,0,4,1.34764575
+outlier,mild,15,Deletion only,1,4,1.340948
+outlier,mild,15,Deletion only,2,4,1.324448
+outlier,mild,15,Discrete Fréchet,0,4,0.01235425
+outlier,mild,15,Discrete Fréchet,1,4,0.01190625
+outlier,mild,15,Discrete Fréchet,2,4,0.0117605
+outlier,mild,15,EDR,0,4,0.0164375
+outlier,mild,15,EDR,1,4,0.01565625
+outlier,mild,15,EDR,2,4,0.01566675
+outlier,mild,16,LCSS,0,4,0.00598975
+outlier,mild,16,LCSS,1,4,0.0045625
+outlier,mild,16,LCSS,2,4,0.004573
+outlier,mild,16,Insertion only,0,4,5.644427
+outlier,mild,16,Insertion only,1,4,5.62840625
+outlier,mild,16,Insertion only,2,4,5.6326875
+outlier,mild,16,Combined,0,4,2.62351025
+outlier,mild,16,Combined,1,4,2.634802
+outlier,mild,16,Combined,2,4,2.61103125
+outlier,mild,16,EDR,0,4,0.0083855
+outlier,mild,16,EDR,1,4,0.015073
+outlier,mild,16,EDR,2,4,0.01558325
+outlier,mild,16,Discrete Fréchet,0,4,0.01247925
+outlier,mild,16,Discrete Fréchet,1,4,0.01196875
+outlier,mild,16,Discrete Fréchet,2,4,0.011823
+outlier,mild,16,Deletion only,0,4,1.32690625
+outlier,mild,16,Deletion only,1,4,1.3220105
+outlier,mild,16,Deletion only,2,4,1.31904175
+outlier,mild,17,LCSS,0,4,0.0056665
+outlier,mild,17,LCSS,1,4,0.0045
+outlier,mild,17,LCSS,2,4,0.004479
+outlier,mild,17,Deletion only,0,4,1.34129175
+outlier,mild,17,Deletion only,1,4,1.331771
+outlier,mild,17,Deletion only,2,4,1.3412605
+outlier,mild,17,Insertion only,0,4,7.24488525
+outlier,mild,17,Insertion only,1,4,7.22659375
+outlier,mild,17,Insertion only,2,4,7.220271
+outlier,mild,17,EDR,0,4,0.01591675
+outlier,mild,17,EDR,1,4,0.01565625
+outlier,mild,17,EDR,2,4,0.01566675
+outlier,mild,17,Combined,0,4,2.613125
+outlier,mild,17,Combined,1,4,2.60459375
+outlier,mild,17,Combined,2,4,2.599573
+outlier,mild,17,Discrete Fréchet,0,4,0.01258325
+outlier,mild,17,Discrete Fréchet,1,4,0.0120625
+outlier,mild,17,Discrete Fréchet,2,4,0.0118125
+outlier,mild,18,Deletion only,0,4,1.3300625
+outlier,mild,18,Deletion only,1,4,1.32996875
+outlier,mild,18,Deletion only,2,4,1.324948
+outlier,mild,18,Discrete Fréchet,0,4,0.00934375
+outlier,mild,18,Discrete Fréchet,1,4,0.0121145
+outlier,mild,18,Discrete Fréchet,2,4,0.01252075
+outlier,mild,18,Insertion only,0,4,6.1144585
+outlier,mild,18,Insertion only,1,4,6.01629175
+outlier,mild,18,Insertion only,2,4,5.9896145
+outlier,mild,18,Combined,0,4,2.64860425
+outlier,mild,18,Combined,1,4,2.6451355
+outlier,mild,18,Combined,2,4,2.64753125
+outlier,mild,18,LCSS,0,4,0.00502075
+outlier,mild,18,LCSS,1,4,0.0046145
+outlier,mild,18,LCSS,2,4,0.00460425
+outlier,mild,18,EDR,0,4,0.018021
+outlier,mild,18,EDR,1,4,0.016177
+outlier,mild,18,EDR,2,4,0.01610425
+outlier,mild,19,LCSS,0,4,0.0061875
+outlier,mild,19,LCSS,1,4,0.00464575
+outlier,mild,19,LCSS,2,4,0.00464575
+outlier,mild,19,Insertion only,0,4,5.71765625
+outlier,mild,19,Insertion only,1,4,5.687604
+outlier,mild,19,Insertion only,2,4,5.72209375
+outlier,mild,19,EDR,0,4,0.016
+outlier,mild,19,EDR,1,4,0.0163855
+outlier,mild,19,EDR,2,4,0.01565625
+outlier,mild,19,Deletion only,0,4,1.3491665
+outlier,mild,19,Deletion only,1,4,1.33690625
+outlier,mild,19,Deletion only,2,4,1.33047925
+outlier,mild,19,Combined,0,4,2.74411475
+outlier,mild,19,Combined,1,4,2.78246875
+outlier,mild,19,Combined,2,4,2.6966665
+outlier,mild,19,Discrete Fréchet,0,4,0.013104
+outlier,mild,19,Discrete Fréchet,1,4,0.0118125
+outlier,mild,19,Discrete Fréchet,2,4,0.01171875
+outlier,mild,20,EDR,0,4,0.018125
+outlier,mild,20,EDR,1,4,0.0156665
+outlier,mild,20,EDR,2,4,0.01566675
+outlier,mild,20,Deletion only,0,4,1.32327075
+outlier,mild,20,Deletion only,1,4,1.313552
+outlier,mild,20,Deletion only,2,4,1.33322925
+outlier,mild,20,Discrete Fréchet,0,4,0.0135105
+outlier,mild,20,Discrete Fréchet,1,4,0.011802
+outlier,mild,20,Discrete Fréchet,2,4,0.0118125
+outlier,mild,20,LCSS,0,4,0.005927
+outlier,mild,20,LCSS,1,4,0.0045
+outlier,mild,20,LCSS,2,4,0.00446875
+outlier,mild,20,Combined,0,4,2.74028125
+outlier,mild,20,Combined,1,4,2.73801025
+outlier,mild,20,Combined,2,4,2.73290625
+outlier,mild,20,Insertion only,0,4,6.2685
+outlier,mild,20,Insertion only,1,4,6.1084375
+outlier,mild,20,Insertion only,2,4,5.66796875
+outlier,mild,21,Deletion only,0,4,1.34284375
+outlier,mild,21,Deletion only,1,4,1.35639575
+outlier,mild,21,Deletion only,2,4,1.3452395
+outlier,mild,21,Combined,0,4,2.65246875
+outlier,mild,21,Combined,1,4,2.63744775
+outlier,mild,21,Combined,2,4,2.646625
+outlier,mild,21,Insertion only,0,4,5.361229
+outlier,mild,21,Insertion only,1,4,5.323073
+outlier,mild,21,Insertion only,2,4,5.27854175
+outlier,mild,21,EDR,0,4,0.01669775
+outlier,mild,21,EDR,1,4,0.0156665
+outlier,mild,21,EDR,2,4,0.01564575
+outlier,mild,21,LCSS,0,4,0.0049165
+outlier,mild,21,LCSS,1,4,0.0045105
+outlier,mild,21,LCSS,2,4,0.0044585
+outlier,mild,21,Discrete Fréchet,0,4,0.007802
+outlier,mild,21,Discrete Fréchet,1,4,0.00889575
+outlier,mild,21,Discrete Fréchet,2,4,0.01180225
+outlier,mild,22,EDR,0,4,0.01503125
+outlier,mild,22,EDR,1,4,0.01609375
+outlier,mild,22,EDR,2,4,0.016625
+outlier,mild,22,Combined,0,4,2.657021
+outlier,mild,22,Combined,1,4,2.6902085
+outlier,mild,22,Combined,2,4,2.715125
+outlier,mild,22,Discrete Fréchet,0,4,0.006677
+outlier,mild,22,Discrete Fréchet,1,4,0.0091875
+outlier,mild,22,Discrete Fréchet,2,4,0.01177075
+outlier,mild,22,Insertion only,0,4,5.87088525
+outlier,mild,22,Insertion only,1,4,5.97033325
+outlier,mild,22,Insertion only,2,4,5.96286475
+outlier,mild,22,LCSS,0,4,0.005052
+outlier,mild,22,LCSS,1,4,0.00463525
+outlier,mild,22,LCSS,2,4,0.004448
+outlier,mild,22,Deletion only,0,4,1.3440835
+outlier,mild,22,Deletion only,1,4,1.3388645
+outlier,mild,22,Deletion only,2,4,1.33234375
+outlier,mild,23,Insertion only,0,4,6.03066675
+outlier,mild,23,Insertion only,1,4,6.01677075
+outlier,mild,23,Insertion only,2,4,5.9800105
+outlier,mild,23,Deletion only,0,4,1.33075
+outlier,mild,23,Deletion only,1,4,1.33451025
+outlier,mild,23,Deletion only,2,4,1.343177
+outlier,mild,23,LCSS,0,4,0.00471875
+outlier,mild,23,LCSS,1,4,0.00448975
+outlier,mild,23,LCSS,2,4,0.004448
+outlier,mild,23,Discrete Fréchet,0,4,0.0122395
+outlier,mild,23,Discrete Fréchet,1,4,0.01197925
+outlier,mild,23,Discrete Fréchet,2,4,0.011802
+outlier,mild,23,EDR,0,4,0.0175
+outlier,mild,23,EDR,1,4,0.0156665
+outlier,mild,23,EDR,2,4,0.01564575
+outlier,mild,23,Combined,0,4,2.68559375
+outlier,mild,23,Combined,1,4,2.671427
+outlier,mild,23,Combined,2,4,2.6443645
+outlier,mild,24,EDR,0,4,0.01665625
+outlier,mild,24,EDR,1,4,0.0156875
+outlier,mild,24,EDR,2,4,0.01564575
+outlier,mild,24,Insertion only,0,4,5.22809375
+outlier,mild,24,Insertion only,1,4,5.20752075
+outlier,mild,24,Insertion only,2,4,5.208875
+outlier,mild,24,LCSS,0,4,0.004677
+outlier,mild,24,LCSS,1,4,0.004375
+outlier,mild,24,LCSS,2,4,0.00434375
+outlier,mild,24,Combined,0,4,2.69065625
+outlier,mild,24,Combined,1,4,2.69022925
+outlier,mild,24,Combined,2,4,2.68178125
+outlier,mild,24,Discrete Fréchet,0,4,0.01370825
+outlier,mild,24,Discrete Fréchet,1,4,0.008948
+outlier,mild,24,Discrete Fréchet,2,4,0.011823
+outlier,mild,24,Deletion only,0,4,1.3262915
+outlier,mild,24,Deletion only,1,4,1.32853125
+outlier,mild,24,Deletion only,2,4,1.316125
+outlier,mild,25,Combined,0,4,2.702875
+outlier,mild,25,Combined,1,4,2.70475
+outlier,mild,25,Combined,2,4,2.69751025
+outlier,mild,25,EDR,0,4,0.0180105
+outlier,mild,25,EDR,1,4,0.0156875
+outlier,mild,25,EDR,2,4,0.01566675
+outlier,mild,25,Deletion only,0,4,1.3273125
+outlier,mild,25,Deletion only,1,4,1.32385425
+outlier,mild,25,Deletion only,2,4,1.3253855
+outlier,mild,25,Insertion only,0,4,5.37290625
+outlier,mild,25,Insertion only,1,4,5.38958325
+outlier,mild,25,Insertion only,2,4,5.3688125
+outlier,mild,25,Discrete Fréchet,0,4,0.0122395
+outlier,mild,25,Discrete Fréchet,1,4,0.011823
+outlier,mild,25,Discrete Fréchet,2,4,0.01177075
+outlier,mild,25,LCSS,0,4,0.0046875
+outlier,mild,25,LCSS,1,4,0.004302
+outlier,mild,25,LCSS,2,4,0.00427075
+outlier,mild,26,Discrete Fréchet,0,4,0.010146
+outlier,mild,26,Discrete Fréchet,1,4,0.009198
+outlier,mild,26,Discrete Fréchet,2,4,0.01216675
+outlier,mild,26,Deletion only,0,4,1.33428125
+outlier,mild,26,Deletion only,1,4,1.33507275
+outlier,mild,26,Deletion only,2,4,1.331802
+outlier,mild,26,EDR,0,4,0.01604175
+outlier,mild,26,EDR,1,4,0.01569775
+outlier,mild,26,EDR,2,4,0.0156875
+outlier,mild,26,Combined,0,4,2.685302
+outlier,mild,26,Combined,1,4,2.66380225
+outlier,mild,26,Combined,2,4,2.651302
+outlier,mild,26,LCSS,0,4,0.00498975
+outlier,mild,26,LCSS,1,4,0.0045415
+outlier,mild,26,LCSS,2,4,0.0045835
+outlier,mild,26,Insertion only,0,4,6.31603125
+outlier,mild,26,Insertion only,1,4,6.36884375
+outlier,mild,26,Insertion only,2,4,6.323052
+outlier,mild,27,Deletion only,0,4,1.3411875
+outlier,mild,27,Deletion only,1,4,1.34452075
+outlier,mild,27,Deletion only,2,4,1.3428125
+outlier,mild,27,LCSS,0,4,0.00505225
+outlier,mild,27,LCSS,1,4,0.00466675
+outlier,mild,27,LCSS,2,4,0.004625
+outlier,mild,27,Insertion only,0,4,5.6888645
+outlier,mild,27,Insertion only,1,4,5.675625
+outlier,mild,27,Insertion only,2,4,5.6625
+outlier,mild,27,EDR,0,4,0.016021
+outlier,mild,27,EDR,1,4,0.0156665
+outlier,mild,27,EDR,2,4,0.01563525
+outlier,mild,27,Discrete Fréchet,0,4,0.01204175
+outlier,mild,27,Discrete Fréchet,1,4,0.01176025
+outlier,mild,27,Discrete Fréchet,2,4,0.01178125
+outlier,mild,27,Combined,0,4,2.74777075
+outlier,mild,27,Combined,1,4,2.70003125
+outlier,mild,27,Combined,2,4,2.7185835
+outlier,mild,28,LCSS,0,4,0.005
+outlier,mild,28,LCSS,1,4,0.00455225
+outlier,mild,28,LCSS,2,4,0.004521
+outlier,mild,28,Discrete Fréchet,0,4,0.01244775
+outlier,mild,28,Discrete Fréchet,1,4,0.012177
+outlier,mild,28,Discrete Fréchet,2,4,0.012198
+outlier,mild,28,Deletion only,0,4,1.33958325
+outlier,mild,28,Deletion only,1,4,1.335948
+outlier,mild,28,Deletion only,2,4,1.3322395
+outlier,mild,28,EDR,0,4,0.0161875
+outlier,mild,28,EDR,1,4,0.0156875
+outlier,mild,28,EDR,2,4,0.0156665
+outlier,mild,28,Insertion only,0,4,5.604875
+outlier,mild,28,Insertion only,1,4,5.71796875
+outlier,mild,28,Insertion only,2,4,5.6061355
+outlier,mild,28,Combined,0,4,2.6709895
+outlier,mild,28,Combined,1,4,2.647573
+outlier,mild,28,Combined,2,4,2.665625
+outlier,mild,29,Insertion only,0,4,5.476823
+outlier,mild,29,Insertion only,1,4,5.59083325
+outlier,mild,29,Insertion only,2,4,5.46283325
+outlier,mild,29,Discrete Fréchet,0,4,0.01215625
+outlier,mild,29,Discrete Fréchet,1,4,0.0118335
+outlier,mild,29,Discrete Fréchet,2,4,0.01177075
+outlier,mild,29,Deletion only,0,4,1.35320825
+outlier,mild,29,Deletion only,1,4,1.36147925
+outlier,mild,29,Deletion only,2,4,1.362323
+outlier,mild,29,EDR,0,4,0.016375
+outlier,mild,29,EDR,1,4,0.01658325
+outlier,mild,29,EDR,2,4,0.015646
+outlier,mild,29,Combined,0,4,2.7113855
+outlier,mild,29,Combined,1,4,2.66360425
+outlier,mild,29,Combined,2,4,2.66346875
+outlier,mild,29,LCSS,0,4,0.00492725
+outlier,mild,29,LCSS,1,4,0.004573
+outlier,mild,29,LCSS,2,4,0.0045
+outlier,mild,30,LCSS,0,4,0.0055
+outlier,mild,30,LCSS,1,4,0.00453125
+outlier,mild,30,LCSS,2,4,0.0045105
+outlier,mild,30,Insertion only,0,4,5.67242725
+outlier,mild,30,Insertion only,1,4,5.74739575
+outlier,mild,30,Insertion only,2,4,5.803021
+outlier,mild,30,Deletion only,0,4,1.326375
+outlier,mild,30,Deletion only,1,4,1.3198125
+outlier,mild,30,Deletion only,2,4,1.3154895
+outlier,mild,30,EDR,0,4,0.0134375
+outlier,mild,30,EDR,1,4,0.01654175
+outlier,mild,30,EDR,2,4,0.01565625
+outlier,mild,30,Combined,0,4,2.78941675
+outlier,mild,30,Combined,1,4,2.79202075
+outlier,mild,30,Combined,2,4,2.8059165
+outlier,mild,30,Discrete Fréchet,0,4,0.01440625
+outlier,mild,30,Discrete Fréchet,1,4,0.011823
+outlier,mild,30,Discrete Fréchet,2,4,0.011802
+outlier,mild,31,Combined,0,4,2.665927
+outlier,mild,31,Combined,1,4,2.645948
+outlier,mild,31,Combined,2,4,2.6382605
+outlier,mild,31,LCSS,0,4,0.00591675
+outlier,mild,31,LCSS,1,4,0.00453125
+outlier,mild,31,LCSS,2,4,0.00452075
+outlier,mild,31,Discrete Fréchet,0,4,0.01329175
+outlier,mild,31,Discrete Fréchet,1,4,0.01184375
+outlier,mild,31,Discrete Fréchet,2,4,0.0118125
+outlier,mild,31,Deletion only,0,4,1.33635425
+outlier,mild,31,Deletion only,1,4,1.33320825
+outlier,mild,31,Deletion only,2,4,1.33159375
+outlier,mild,31,EDR,0,4,0.00991675
+outlier,mild,31,EDR,1,4,0.0119375
+outlier,mild,31,EDR,2,4,0.01564575
+outlier,mild,31,Insertion only,0,4,5.4840105
+outlier,mild,31,Insertion only,1,4,5.45921875
+outlier,mild,31,Insertion only,2,4,5.4875625
+outlier,mild,32,Discrete Fréchet,0,4,0.0121875
+outlier,mild,32,Discrete Fréchet,1,4,0.01184375
+outlier,mild,32,Discrete Fréchet,2,4,0.012177
+outlier,mild,32,LCSS,0,4,0.00471875
+outlier,mild,32,LCSS,1,4,0.0044165
+outlier,mild,32,LCSS,2,4,0.00440625
+outlier,mild,32,Deletion only,0,4,1.3359895
+outlier,mild,32,Deletion only,1,4,1.32402075
+outlier,mild,32,Deletion only,2,4,1.333073
+outlier,mild,32,Combined,0,4,2.657021
+outlier,mild,32,Combined,1,4,2.664573
+outlier,mild,32,Combined,2,4,2.6586875
+outlier,mild,32,EDR,0,4,0.01629175
+outlier,mild,32,EDR,1,4,0.01566675
+outlier,mild,32,EDR,2,4,0.0109895
+outlier,mild,32,Insertion only,0,4,5.8186145
+outlier,mild,32,Insertion only,1,4,5.78241675
+outlier,mild,32,Insertion only,2,4,5.79171875
+outlier,mild,33,Discrete Fréchet,0,4,0.01344775
+outlier,mild,33,Discrete Fréchet,1,4,0.01177075
+outlier,mild,33,Discrete Fréchet,2,4,0.01179175
+outlier,mild,33,Insertion only,0,4,5.40179175
+outlier,mild,33,Insertion only,1,4,5.370271
+outlier,mild,33,Insertion only,2,4,5.381375
+outlier,mild,33,Combined,0,4,2.706979
+outlier,mild,33,Combined,1,4,2.69102075
+outlier,mild,33,Combined,2,4,2.701875
+outlier,mild,33,EDR,0,4,0.016375
+outlier,mild,33,EDR,1,4,0.01570825
+outlier,mild,33,EDR,2,4,0.01566675
+outlier,mild,33,LCSS,0,4,0.004823
+outlier,mild,33,LCSS,1,4,0.0045625
+outlier,mild,33,LCSS,2,4,0.00459375
+outlier,mild,33,Deletion only,0,4,1.337375
+outlier,mild,33,Deletion only,1,4,1.332552
+outlier,mild,33,Deletion only,2,4,1.32585425
+outlier,mild,34,Combined,0,4,2.68565625
+outlier,mild,34,Combined,1,4,2.64153125
+outlier,mild,34,Combined,2,4,2.688927
+outlier,mild,34,Discrete Fréchet,0,4,0.01221875
+outlier,mild,34,Discrete Fréchet,1,4,0.01195825
+outlier,mild,34,Discrete Fréchet,2,4,0.01197925
+outlier,mild,34,LCSS,0,4,0.00478125
+outlier,mild,34,LCSS,1,4,0.00438525
+outlier,mild,34,LCSS,2,4,0.004375
+outlier,mild,34,Deletion only,0,4,1.44765625
+outlier,mild,34,Deletion only,1,4,1.35415625
+outlier,mild,34,Deletion only,2,4,1.38835425
+outlier,mild,34,EDR,0,4,0.014625
+outlier,mild,34,EDR,1,4,0.0162395
+outlier,mild,34,EDR,2,4,0.0161355
+outlier,mild,34,Insertion only,0,4,5.3057605
+outlier,mild,34,Insertion only,1,4,5.28846875
+outlier,mild,34,Insertion only,2,4,5.2899375
+outlier,mild,35,Discrete Fréchet,0,4,0.01221875
+outlier,mild,35,Discrete Fréchet,1,4,0.0075
+outlier,mild,35,Discrete Fréchet,2,4,0.01179175
+outlier,mild,35,LCSS,0,4,0.0047395
+outlier,mild,35,LCSS,1,4,0.00440625
+outlier,mild,35,LCSS,2,4,0.00438525
+outlier,mild,35,Insertion only,0,4,5.837354
+outlier,mild,35,Insertion only,1,4,5.77680225
+outlier,mild,35,Insertion only,2,4,5.79289575
+outlier,mild,35,Combined,0,4,2.633073
+outlier,mild,35,Combined,1,4,2.69859375
+outlier,mild,35,Combined,2,4,2.681125
+outlier,mild,35,Deletion only,0,4,1.3385
+outlier,mild,35,Deletion only,1,4,1.3251875
+outlier,mild,35,Deletion only,2,4,1.333427
+outlier,mild,35,EDR,0,4,0.01634375
+outlier,mild,35,EDR,1,4,0.0157605
+outlier,mild,35,EDR,2,4,0.0052395
+outlier,mild,36,Insertion only,0,4,5.52989575
+outlier,mild,36,Insertion only,1,4,5.55486475
+outlier,mild,36,Insertion only,2,4,5.51340625
+outlier,mild,36,Deletion only,0,4,1.34455225
+outlier,mild,36,Deletion only,1,4,1.331948
+outlier,mild,36,Deletion only,2,4,1.35071875
+outlier,mild,36,LCSS,0,4,0.00469775
+outlier,mild,36,LCSS,1,4,0.0045105
+outlier,mild,36,LCSS,2,4,0.0044375
+outlier,mild,36,Discrete Fréchet,0,4,0.012427
+outlier,mild,36,Discrete Fréchet,1,4,0.012073
+outlier,mild,36,Discrete Fréchet,2,4,0.012354
+outlier,mild,36,Combined,0,4,2.699375
+outlier,mild,36,Combined,1,4,2.66475
+outlier,mild,36,Combined,2,4,2.671552
+outlier,mild,36,EDR,0,4,0.0151145
+outlier,mild,36,EDR,1,4,0.01234375
+outlier,mild,36,EDR,2,4,0.01566675
+outlier,mild,37,LCSS,0,4,0.004854
+outlier,mild,37,LCSS,1,4,0.00447925
+outlier,mild,37,LCSS,2,4,0.0045105
+outlier,mild,37,Discrete Fréchet,0,4,0.013604
+outlier,mild,37,Discrete Fréchet,1,4,0.0118125
+outlier,mild,37,Discrete Fréchet,2,4,0.011802
+outlier,mild,37,EDR,0,4,0.01634375
+outlier,mild,37,EDR,1,4,0.015646
+outlier,mild,37,EDR,2,4,0.016
+outlier,mild,37,Deletion only,0,4,1.33684375
+outlier,mild,37,Deletion only,1,4,1.3268125
+outlier,mild,37,Deletion only,2,4,1.32703125
+outlier,mild,37,Insertion only,0,4,6.041052
+outlier,mild,37,Insertion only,1,4,6.0189895
+outlier,mild,37,Insertion only,2,4,6.0023855
+outlier,mild,37,Combined,0,4,2.582552
+outlier,mild,37,Combined,1,4,2.6093125
+outlier,mild,37,Combined,2,4,2.59841675
+outlier,mild,38,Discrete Fréchet,0,4,0.012604
+outlier,mild,38,Discrete Fréchet,1,4,0.0103645
+outlier,mild,38,Discrete Fréchet,2,4,0.0059895
+outlier,mild,38,LCSS,0,4,0.00540625
+outlier,mild,38,LCSS,1,4,0.004521
+outlier,mild,38,LCSS,2,4,0.0044895
+outlier,mild,38,Deletion only,0,4,1.34439575
+outlier,mild,38,Deletion only,1,4,1.343073
+outlier,mild,38,Deletion only,2,4,1.330177
+outlier,mild,38,Insertion only,0,4,6.02978125
+outlier,mild,38,Insertion only,1,4,6.00441675
+outlier,mild,38,Insertion only,2,4,6.00519775
+outlier,mild,38,Combined,0,4,2.67947925
+outlier,mild,38,Combined,1,4,2.66760425
+outlier,mild,38,Combined,2,4,2.6692605
+outlier,mild,38,EDR,0,4,0.016396
+outlier,mild,38,EDR,1,4,0.01565625
+outlier,mild,38,EDR,2,4,0.01654175
+outlier,mild,39,Discrete Fréchet,0,4,0.01254175
+outlier,mild,39,Discrete Fréchet,1,4,0.01180225
+outlier,mild,39,Discrete Fréchet,2,4,0.0117915
+outlier,mild,39,Deletion only,0,4,1.3311665
+outlier,mild,39,Deletion only,1,4,1.33698975
+outlier,mild,39,Deletion only,2,4,1.334323
+outlier,mild,39,LCSS,0,4,0.0049375
+outlier,mild,39,LCSS,1,4,0.0045
+outlier,mild,39,LCSS,2,4,0.00452075
+outlier,mild,39,EDR,0,4,0.01679175
+outlier,mild,39,EDR,1,4,0.015677
+outlier,mild,39,EDR,2,4,0.0156665
+outlier,mild,39,Insertion only,0,4,5.487
+outlier,mild,39,Insertion only,1,4,5.47119775
+outlier,mild,39,Insertion only,2,4,5.48005225
+outlier,mild,39,Combined,0,4,2.71683325
+outlier,mild,39,Combined,1,4,2.68979175
+outlier,mild,39,Combined,2,4,2.70603125
+outlier,strong,0,Combined,0,4,2.92580225
+outlier,strong,0,Combined,1,4,2.89969775
+outlier,strong,0,Combined,2,4,2.8774375
+outlier,strong,0,Insertion only,0,4,2.74913525
+outlier,strong,0,Insertion only,1,4,2.69704175
+outlier,strong,0,Insertion only,2,4,2.67502075
+outlier,strong,0,Deletion only,0,4,1.51213525
+outlier,strong,0,Deletion only,1,4,1.506323
+outlier,strong,0,Deletion only,2,4,1.51232275
+outlier,strong,0,Discrete Fréchet,0,4,0.01402075
+outlier,strong,0,Discrete Fréchet,1,4,0.01335425
+outlier,strong,0,Discrete Fréchet,2,4,0.0133335
+outlier,strong,0,EDR,0,4,0.01935425
+outlier,strong,0,EDR,1,4,0.01770825
+outlier,strong,0,EDR,2,4,0.017698
+outlier,strong,0,LCSS,0,4,0.00626025
+outlier,strong,0,LCSS,1,4,0.0051355
+outlier,strong,0,LCSS,2,4,0.00510425
+outlier,strong,1,Discrete Fréchet,0,4,0.01416675
+outlier,strong,1,Discrete Fréchet,1,4,0.013323
+outlier,strong,1,Discrete Fréchet,2,4,0.01329175
+outlier,strong,1,Insertion only,0,4,2.644823
+outlier,strong,1,Insertion only,1,4,2.616
+outlier,strong,1,Insertion only,2,4,2.619875
+outlier,strong,1,Deletion only,0,4,1.50938525
+outlier,strong,1,Deletion only,1,4,1.4908855
+outlier,strong,1,Deletion only,2,4,1.49177075
+outlier,strong,1,Combined,0,4,2.81798975
+outlier,strong,1,Combined,1,4,2.8021145
+outlier,strong,1,Combined,2,4,2.8241875
+outlier,strong,1,EDR,0,4,0.0199585
+outlier,strong,1,EDR,1,4,0.01775
+outlier,strong,1,EDR,2,4,0.01769775
+outlier,strong,1,LCSS,0,4,0.00608325
+outlier,strong,1,LCSS,1,4,0.005
+outlier,strong,1,LCSS,2,4,0.00501025
+outlier,strong,2,EDR,0,4,0.00957275
+outlier,strong,2,EDR,1,4,0.01790625
+outlier,strong,2,EDR,2,4,0.017698
+outlier,strong,2,Insertion only,0,4,2.67228125
+outlier,strong,2,Insertion only,1,4,2.752052
+outlier,strong,2,Insertion only,2,4,2.83884375
+outlier,strong,2,Discrete Fréchet,0,4,0.01452075
+outlier,strong,2,Discrete Fréchet,1,4,0.014146
+outlier,strong,2,Discrete Fréchet,2,4,0.01414575
+outlier,strong,2,LCSS,0,4,0.005479
+outlier,strong,2,LCSS,1,4,0.0052605
+outlier,strong,2,LCSS,2,4,0.00532275
+outlier,strong,2,Deletion only,0,4,1.516177
+outlier,strong,2,Deletion only,1,4,1.50584375
+outlier,strong,2,Deletion only,2,4,1.50107275
+outlier,strong,2,Combined,0,4,2.86290625
+outlier,strong,2,Combined,1,4,2.829021
+outlier,strong,2,Combined,2,4,2.86528125
+outlier,strong,3,Discrete Fréchet,0,4,0.01415625
+outlier,strong,3,Discrete Fréchet,1,4,0.01334375
+outlier,strong,3,Discrete Fréchet,2,4,0.01330225
+outlier,strong,3,Deletion only,0,4,1.5011145
+outlier,strong,3,Deletion only,1,4,1.50008325
+outlier,strong,3,Deletion only,2,4,1.497177
+outlier,strong,3,LCSS,0,4,0.005198
+outlier,strong,3,LCSS,1,4,0.004948
+outlier,strong,3,LCSS,2,4,0.0049165
+outlier,strong,3,Insertion only,0,4,2.7211355
+outlier,strong,3,Insertion only,1,4,2.7151875
+outlier,strong,3,Insertion only,2,4,2.703177
+outlier,strong,3,EDR,0,4,0.020354
+outlier,strong,3,EDR,1,4,0.0180415
+outlier,strong,3,EDR,2,4,0.0180105
+outlier,strong,3,Combined,0,4,2.92404175
+outlier,strong,3,Combined,1,4,2.91428125
+outlier,strong,3,Combined,2,4,2.873875
+outlier,strong,4,Insertion only,0,4,2.70089575
+outlier,strong,4,Insertion only,1,4,2.69354175
+outlier,strong,4,Insertion only,2,4,2.6784895
+outlier,strong,4,EDR,0,4,0.01647925
+outlier,strong,4,EDR,1,4,0.017625
+outlier,strong,4,EDR,2,4,0.0176875
+outlier,strong,4,Deletion only,0,4,1.50933325
+outlier,strong,4,Deletion only,1,4,1.497125
+outlier,strong,4,Deletion only,2,4,1.49
+outlier,strong,4,Combined,0,4,2.91203125
+outlier,strong,4,Combined,1,4,2.9201875
+outlier,strong,4,Combined,2,4,2.89636475
+outlier,strong,4,Discrete Fréchet,0,4,0.01229175
+outlier,strong,4,Discrete Fréchet,1,4,0.01351025
+outlier,strong,4,Discrete Fréchet,2,4,0.01329175
+outlier,strong,4,LCSS,0,4,0.005177
+outlier,strong,4,LCSS,1,4,0.0049375
+outlier,strong,4,LCSS,2,4,0.0049375
+outlier,strong,5,Combined,0,4,2.9720105
+outlier,strong,5,Combined,1,4,2.949854
+outlier,strong,5,Combined,2,4,2.92966675
+outlier,strong,5,Insertion only,0,4,2.74204175
+outlier,strong,5,Insertion only,1,4,2.73271875
+outlier,strong,5,Insertion only,2,4,2.7233645
+outlier,strong,5,LCSS,0,4,0.00655225
+outlier,strong,5,LCSS,1,4,0.00502075
+outlier,strong,5,LCSS,2,4,0.00496875
+outlier,strong,5,Deletion only,0,4,1.550448
+outlier,strong,5,Deletion only,1,4,1.54445825
+outlier,strong,5,Deletion only,2,4,1.533854
+outlier,strong,5,EDR,0,4,0.00929175
+outlier,strong,5,EDR,1,4,0.016729
+outlier,strong,5,EDR,2,4,0.01804175
+outlier,strong,5,Discrete Fréchet,0,4,0.01489575
+outlier,strong,5,Discrete Fréchet,1,4,0.01358325
+outlier,strong,5,Discrete Fréchet,2,4,0.0135625
+outlier,strong,6,Insertion only,0,4,2.691
+outlier,strong,6,Insertion only,1,4,2.681802
+outlier,strong,6,Insertion only,2,4,2.967573
+outlier,strong,6,Deletion only,0,4,1.538927
+outlier,strong,6,Deletion only,1,4,1.517604
+outlier,strong,6,Deletion only,2,4,1.50547925
+outlier,strong,6,EDR,0,4,0.018521
+outlier,strong,6,EDR,1,4,0.0176875
+outlier,strong,6,EDR,2,4,0.01766675
+outlier,strong,6,Combined,0,4,2.86032275
+outlier,strong,6,Combined,1,4,2.841448
+outlier,strong,6,Combined,2,4,2.83433325
+outlier,strong,6,LCSS,0,4,0.00646875
+outlier,strong,6,LCSS,1,4,0.00491675
+outlier,strong,6,LCSS,2,4,0.00491675
+outlier,strong,6,Discrete Fréchet,0,4,0.014
+outlier,strong,6,Discrete Fréchet,1,4,0.0137395
+outlier,strong,6,Discrete Fréchet,2,4,0.0136875
+outlier,strong,7,Combined,0,4,2.9476355
+outlier,strong,7,Combined,1,4,2.91233325
+outlier,strong,7,Combined,2,4,2.9216875
+outlier,strong,7,LCSS,0,4,0.00675
+outlier,strong,7,LCSS,1,4,0.005052
+outlier,strong,7,LCSS,2,4,0.0049895
+outlier,strong,7,Insertion only,0,4,2.72986475
+outlier,strong,7,Insertion only,1,4,2.72657275
+outlier,strong,7,Insertion only,2,4,2.72925
+outlier,strong,7,Deletion only,0,4,1.52563525
+outlier,strong,7,Deletion only,1,4,1.52639575
+outlier,strong,7,Deletion only,2,4,1.51797925
+outlier,strong,7,Discrete Fréchet,0,4,0.0101355
+outlier,strong,7,Discrete Fréchet,1,4,0.01179175
+outlier,strong,7,Discrete Fréchet,2,4,0.0132915
+outlier,strong,7,EDR,0,4,0.0183645
+outlier,strong,7,EDR,1,4,0.01776025
+outlier,strong,7,EDR,2,4,0.0177395
+outlier,strong,8,Insertion only,0,4,2.72976025
+outlier,strong,8,Insertion only,1,4,2.749979
+outlier,strong,8,Insertion only,2,4,2.75171875
+outlier,strong,8,Discrete Fréchet,0,4,0.00890625
+outlier,strong,8,Discrete Fréchet,1,4,0.0119375
+outlier,strong,8,Discrete Fréchet,2,4,0.01332275
+outlier,strong,8,EDR,0,4,0.01822925
+outlier,strong,8,EDR,1,4,0.01771875
+outlier,strong,8,EDR,2,4,0.01771875
+outlier,strong,8,Deletion only,0,4,1.52679175
+outlier,strong,8,Deletion only,1,4,1.50952075
+outlier,strong,8,Deletion only,2,4,1.5061145
+outlier,strong,8,Combined,0,4,2.967573
+outlier,strong,8,Combined,1,4,2.95419775
+outlier,strong,8,Combined,2,4,2.93825
+outlier,strong,8,LCSS,0,4,0.00515625
+outlier,strong,8,LCSS,1,4,0.00504175
+outlier,strong,8,LCSS,2,4,0.005
+outlier,strong,9,Deletion only,0,4,1.54547925
+outlier,strong,9,Deletion only,1,4,1.53803125
+outlier,strong,9,Deletion only,2,4,1.53359375
+outlier,strong,9,LCSS,0,4,0.00522925
+outlier,strong,9,LCSS,1,4,0.00497925
+outlier,strong,9,LCSS,2,4,0.00502075
+outlier,strong,9,Discrete Fréchet,0,4,0.01234375
+outlier,strong,9,Discrete Fréchet,1,4,0.013677
+outlier,strong,9,Discrete Fréchet,2,4,0.01358325
+outlier,strong,9,EDR,0,4,0.0183645
+outlier,strong,9,EDR,1,4,0.01803125
+outlier,strong,9,EDR,2,4,0.018052
+outlier,strong,9,Combined,0,4,3.16796875
+outlier,strong,9,Combined,1,4,2.967646
+outlier,strong,9,Combined,2,4,2.9643855
+outlier,strong,9,Insertion only,0,4,2.776552
+outlier,strong,9,Insertion only,1,4,2.754198
+outlier,strong,9,Insertion only,2,4,2.766948
+outlier,strong,10,Combined,0,4,3.02458325
+outlier,strong,10,Combined,1,4,2.94534375
+outlier,strong,10,Combined,2,4,2.87864575
+outlier,strong,10,Discrete Fréchet,0,4,0.01303125
+outlier,strong,10,Discrete Fréchet,1,4,0.0134375
+outlier,strong,10,Discrete Fréchet,2,4,0.0133125
+outlier,strong,10,LCSS,0,4,0.00534375
+outlier,strong,10,LCSS,1,4,0.00503125
+outlier,strong,10,LCSS,2,4,0.0050625
+outlier,strong,10,EDR,0,4,0.018427
+outlier,strong,10,EDR,1,4,0.01825
+outlier,strong,10,EDR,2,4,0.01825
+outlier,strong,10,Insertion only,0,4,2.710625
+outlier,strong,10,Insertion only,1,4,2.67910425
+outlier,strong,10,Insertion only,2,4,2.68082275
+outlier,strong,10,Deletion only,0,4,1.49475
+outlier,strong,10,Deletion only,1,4,1.56865625
+outlier,strong,10,Deletion only,2,4,1.507323
+outlier,strong,11,Insertion only,0,4,2.716375
+outlier,strong,11,Insertion only,1,4,2.66772925
+outlier,strong,11,Insertion only,2,4,2.685948
+outlier,strong,11,Combined,0,4,2.87753125
+outlier,strong,11,Combined,1,4,2.85358325
+outlier,strong,11,Combined,2,4,2.8599585
+outlier,strong,11,Discrete Fréchet,0,4,0.0123855
+outlier,strong,11,Discrete Fréchet,1,4,0.01332275
+outlier,strong,11,Discrete Fréchet,2,4,0.01330225
+outlier,strong,11,Deletion only,0,4,1.521427
+outlier,strong,11,Deletion only,1,4,1.529021
+outlier,strong,11,Deletion only,2,4,1.50267725
+outlier,strong,11,EDR,0,4,0.009427
+outlier,strong,11,EDR,1,4,0.0176875
+outlier,strong,11,EDR,2,4,0.01769775
+outlier,strong,11,LCSS,0,4,0.00532275
+outlier,strong,11,LCSS,1,4,0.005021
+outlier,strong,11,LCSS,2,4,0.0049895
+outlier,strong,12,Deletion only,0,4,1.55345825
+outlier,strong,12,Deletion only,1,4,1.53796875
+outlier,strong,12,Deletion only,2,4,1.52915625
+outlier,strong,12,Discrete Fréchet,0,4,0.00909375
+outlier,strong,12,Discrete Fréchet,1,4,0.0070625
+outlier,strong,12,Discrete Fréchet,2,4,0.006927
+outlier,strong,12,EDR,0,4,0.01836475
+outlier,strong,12,EDR,1,4,0.018021
+outlier,strong,12,EDR,2,4,0.018052
+outlier,strong,12,LCSS,0,4,0.005323
+outlier,strong,12,LCSS,1,4,0.00565625
+outlier,strong,12,LCSS,2,4,0.00502075
+outlier,strong,12,Combined,0,4,2.88075
+outlier,strong,12,Combined,1,4,2.8804895
+outlier,strong,12,Combined,2,4,2.8878645
+outlier,strong,12,Insertion only,0,4,2.676771
+outlier,strong,12,Insertion only,1,4,2.66415625
+outlier,strong,12,Insertion only,2,4,2.65403125
+outlier,strong,13,Insertion only,0,4,2.88603125
+outlier,strong,13,Insertion only,1,4,2.8547915
+outlier,strong,13,Insertion only,2,4,2.76055225
+outlier,strong,13,EDR,0,4,0.006552
+outlier,strong,13,EDR,1,4,0.0149375
+outlier,strong,13,EDR,2,4,0.018375
+outlier,strong,13,LCSS,0,4,0.00690625
+outlier,strong,13,LCSS,1,4,0.00498975
+outlier,strong,13,LCSS,2,4,0.0049895
+outlier,strong,13,Combined,0,4,2.9847395
+outlier,strong,13,Combined,1,4,2.939948
+outlier,strong,13,Combined,2,4,2.94354175
+outlier,strong,13,Discrete Fréchet,0,4,0.01476025
+outlier,strong,13,Discrete Fréchet,1,4,0.01908325
+outlier,strong,13,Discrete Fréchet,2,4,0.01336475
+outlier,strong,13,Deletion only,0,4,1.51692725
+outlier,strong,13,Deletion only,1,4,1.56427075
+outlier,strong,13,Deletion only,2,4,1.51354175
+outlier,strong,14,Combined,0,4,2.89215625
+outlier,strong,14,Combined,1,4,2.86
+outlier,strong,14,Combined,2,4,2.8569375
+outlier,strong,14,LCSS,0,4,0.0053855
+outlier,strong,14,LCSS,1,4,0.00497925
+outlier,strong,14,LCSS,2,4,0.004875
+outlier,strong,14,Deletion only,0,4,1.58934375
+outlier,strong,14,Deletion only,1,4,1.516479
+outlier,strong,14,Deletion only,2,4,1.56091675
+outlier,strong,14,Discrete Fréchet,0,4,0.01404175
+outlier,strong,14,Discrete Fréchet,1,4,0.0133125
+outlier,strong,14,Discrete Fréchet,2,4,0.0133335
+outlier,strong,14,Insertion only,0,4,2.7152915
+outlier,strong,14,Insertion only,1,4,2.68139575
+outlier,strong,14,Insertion only,2,4,2.6874165
+outlier,strong,14,EDR,0,4,0.01839575
+outlier,strong,14,EDR,1,4,0.01771875
+outlier,strong,14,EDR,2,4,0.01839575
+outlier,strong,15,Insertion only,0,4,2.718625
+outlier,strong,15,Insertion only,1,4,2.71864575
+outlier,strong,15,Insertion only,2,4,2.746698
+outlier,strong,15,Combined,0,4,2.8961875
+outlier,strong,15,Combined,1,4,2.87526025
+outlier,strong,15,Combined,2,4,2.8961355
+outlier,strong,15,LCSS,0,4,0.00770825
+outlier,strong,15,LCSS,1,4,0.00503125
+outlier,strong,15,LCSS,2,4,0.005
+outlier,strong,15,Deletion only,0,4,1.51121875
+outlier,strong,15,Deletion only,1,4,1.5037085
+outlier,strong,15,Deletion only,2,4,1.53098975
+outlier,strong,15,Discrete Fréchet,0,4,0.0140105
+outlier,strong,15,Discrete Fréchet,1,4,0.013677
+outlier,strong,15,Discrete Fréchet,2,4,0.01354175
+outlier,strong,15,EDR,0,4,0.018448
+outlier,strong,15,EDR,1,4,0.0182395
+outlier,strong,15,EDR,2,4,0.0182395
+outlier,strong,16,LCSS,0,4,0.0055835
+outlier,strong,16,LCSS,1,4,0.00520825
+outlier,strong,16,LCSS,2,4,0.0051875
+outlier,strong,16,Insertion only,0,4,2.69125
+outlier,strong,16,Insertion only,1,4,2.65775
+outlier,strong,16,Insertion only,2,4,2.65945825
+outlier,strong,16,Combined,0,4,2.8601145
+outlier,strong,16,Combined,1,4,2.8431875
+outlier,strong,16,Combined,2,4,2.8398125
+outlier,strong,16,EDR,0,4,0.01839575
+outlier,strong,16,EDR,1,4,0.01870825
+outlier,strong,16,EDR,2,4,0.01883325
+outlier,strong,16,Discrete Fréchet,0,4,0.014979
+outlier,strong,16,Discrete Fréchet,1,4,0.0137085
+outlier,strong,16,Discrete Fréchet,2,4,0.013729
+outlier,strong,16,Deletion only,0,4,1.52095825
+outlier,strong,16,Deletion only,1,4,1.522302
+outlier,strong,16,Deletion only,2,4,1.50854175
+outlier,strong,17,LCSS,0,4,0.00546875
+outlier,strong,17,LCSS,1,4,0.00514575
+outlier,strong,17,LCSS,2,4,0.00509375
+outlier,strong,17,Deletion only,0,4,1.54989575
+outlier,strong,17,Deletion only,1,4,1.53071875
+outlier,strong,17,Deletion only,2,4,1.515375
+outlier,strong,17,Insertion only,0,4,2.69121875
+outlier,strong,17,Insertion only,1,4,2.6773645
+outlier,strong,17,Insertion only,2,4,2.68573975
+outlier,strong,17,EDR,0,4,0.01664575
+outlier,strong,17,EDR,1,4,0.01808325
+outlier,strong,17,EDR,2,4,0.0180625
+outlier,strong,17,Combined,0,4,2.86033325
+outlier,strong,17,Combined,1,4,2.83959375
+outlier,strong,17,Combined,2,4,2.85421875
+outlier,strong,17,Discrete Fréchet,0,4,0.01380225
+outlier,strong,17,Discrete Fréchet,1,4,0.0134375
+outlier,strong,17,Discrete Fréchet,2,4,0.0133125
+outlier,strong,18,Deletion only,0,4,1.5138645
+outlier,strong,18,Deletion only,1,4,1.516125
+outlier,strong,18,Deletion only,2,4,1.518875
+outlier,strong,18,Discrete Fréchet,0,4,0.010625
+outlier,strong,18,Discrete Fréchet,1,4,0.0101875
+outlier,strong,18,Discrete Fréchet,2,4,0.01330225
+outlier,strong,18,Insertion only,0,4,2.684
+outlier,strong,18,Insertion only,1,4,2.66515625
+outlier,strong,18,Insertion only,2,4,2.674052
+outlier,strong,18,Combined,0,4,2.88238525
+outlier,strong,18,Combined,1,4,2.8535
+outlier,strong,18,Combined,2,4,2.8716145
+outlier,strong,18,LCSS,0,4,0.006198
+outlier,strong,18,LCSS,1,4,0.004948
+outlier,strong,18,LCSS,2,4,0.00497925
+outlier,strong,18,EDR,0,4,0.00846875
+outlier,strong,18,EDR,1,4,0.01795825
+outlier,strong,18,EDR,2,4,0.017698
+outlier,strong,19,LCSS,0,4,0.0052605
+outlier,strong,19,LCSS,1,4,0.00496875
+outlier,strong,19,LCSS,2,4,0.0050105
+outlier,strong,19,Insertion only,0,4,2.77275
+outlier,strong,19,Insertion only,1,4,2.74430225
+outlier,strong,19,Insertion only,2,4,2.72719775
+outlier,strong,19,EDR,0,4,0.0183855
+outlier,strong,19,EDR,1,4,0.017729
+outlier,strong,19,EDR,2,4,0.01771875
+outlier,strong,19,Deletion only,0,4,1.5095105
+outlier,strong,19,Deletion only,1,4,1.565229
+outlier,strong,19,Deletion only,2,4,1.51133325
+outlier,strong,19,Combined,0,4,2.9810105
+outlier,strong,19,Combined,1,4,2.938927
+outlier,strong,19,Combined,2,4,2.9739585
+outlier,strong,19,Discrete Fréchet,0,4,0.01146875
+outlier,strong,19,Discrete Fréchet,1,4,0.0135105
+outlier,strong,19,Discrete Fréchet,2,4,0.0133335
+outlier,strong,20,EDR,0,4,0.020396
+outlier,strong,20,EDR,1,4,0.01819775
+outlier,strong,20,EDR,2,4,0.01770825
+outlier,strong,20,Deletion only,0,4,1.536948
+outlier,strong,20,Deletion only,1,4,1.51860425
+outlier,strong,20,Deletion only,2,4,1.542896
+outlier,strong,20,Discrete Fréchet,0,4,0.0138125
+outlier,strong,20,Discrete Fréchet,1,4,0.0134165
+outlier,strong,20,Discrete Fréchet,2,4,0.0133125
+outlier,strong,20,LCSS,0,4,0.00533325
+outlier,strong,20,LCSS,1,4,0.00909375
+outlier,strong,20,LCSS,2,4,0.00489575
+outlier,strong,20,Combined,0,4,2.990125
+outlier,strong,20,Combined,1,4,2.9799895
+outlier,strong,20,Combined,2,4,2.97730225
+outlier,strong,20,Insertion only,0,4,2.81977075
+outlier,strong,20,Insertion only,1,4,2.808125
+outlier,strong,20,Insertion only,2,4,2.81109375
+outlier,strong,21,Deletion only,0,4,1.57509375
+outlier,strong,21,Deletion only,1,4,1.56421875
+outlier,strong,21,Deletion only,2,4,1.52764575
+outlier,strong,21,Combined,0,4,2.895625
+outlier,strong,21,Combined,1,4,2.89648975
+outlier,strong,21,Combined,2,4,2.88960425
+outlier,strong,21,Insertion only,0,4,2.69757275
+outlier,strong,21,Insertion only,1,4,2.7054375
+outlier,strong,21,Insertion only,2,4,2.6955
+outlier,strong,21,EDR,0,4,0.012052
+outlier,strong,21,EDR,1,4,0.0179375
+outlier,strong,21,EDR,2,4,0.01772925
+outlier,strong,21,LCSS,0,4,0.00535425
+outlier,strong,21,LCSS,1,4,0.00508325
+outlier,strong,21,LCSS,2,4,0.00509375
+outlier,strong,21,Discrete Fréchet,0,4,0.0121145
+outlier,strong,21,Discrete Fréchet,1,4,0.0144165
+outlier,strong,21,Discrete Fréchet,2,4,0.014177
+outlier,strong,22,EDR,0,4,0.017948
+outlier,strong,22,EDR,1,4,0.017698
+outlier,strong,22,EDR,2,4,0.021125
+outlier,strong,22,Combined,0,4,2.91707275
+outlier,strong,22,Combined,1,4,2.876823
+outlier,strong,22,Combined,2,4,2.8903855
+outlier,strong,22,Discrete Fréchet,0,4,0.00913525
+outlier,strong,22,Discrete Fréchet,1,4,0.01342725
+outlier,strong,22,Discrete Fréchet,2,4,0.0140105
+outlier,strong,22,Insertion only,0,4,2.705021
+outlier,strong,22,Insertion only,1,4,2.67491675
+outlier,strong,22,Insertion only,2,4,2.65865625
+outlier,strong,22,LCSS,0,4,0.0060415
+outlier,strong,22,LCSS,1,4,0.00495825
+outlier,strong,22,LCSS,2,4,0.005021
+outlier,strong,22,Deletion only,0,4,1.57545825
+outlier,strong,22,Deletion only,1,4,1.52210425
+outlier,strong,22,Deletion only,2,4,1.572021
+outlier,strong,23,Insertion only,0,4,3.43659375
+outlier,strong,23,Insertion only,1,4,3.213552
+outlier,strong,23,Insertion only,2,4,2.85527075
+outlier,strong,23,Deletion only,0,4,1.5545
+outlier,strong,23,Deletion only,1,4,1.544448
+outlier,strong,23,Deletion only,2,4,1.5542915
+outlier,strong,23,LCSS,0,4,0.00552075
+outlier,strong,23,LCSS,1,4,0.00496875
+outlier,strong,23,LCSS,2,4,0.00491675
+outlier,strong,23,Discrete Fréchet,0,4,0.0184375
+outlier,strong,23,Discrete Fréchet,1,4,0.01414575
+outlier,strong,23,Discrete Fréchet,2,4,0.01332275
+outlier,strong,23,EDR,0,4,0.017875
+outlier,strong,23,EDR,1,4,0.0176875
+outlier,strong,23,EDR,2,4,0.0176875
+outlier,strong,23,Combined,0,4,2.8985105
+outlier,strong,23,Combined,1,4,2.89508325
+outlier,strong,23,Combined,2,4,2.88508325
+outlier,strong,24,EDR,0,4,0.01834375
+outlier,strong,24,EDR,1,4,0.017698
+outlier,strong,24,EDR,2,4,0.01770825
+outlier,strong,24,Insertion only,0,4,2.7327605
+outlier,strong,24,Insertion only,1,4,2.7296145
+outlier,strong,24,Insertion only,2,4,2.70692725
+outlier,strong,24,LCSS,0,4,0.00525
+outlier,strong,24,LCSS,1,4,0.00497925
+outlier,strong,24,LCSS,2,4,0.00498975
+outlier,strong,24,Combined,0,4,2.94846875
+outlier,strong,24,Combined,1,4,2.906302
+outlier,strong,24,Combined,2,4,2.91023975
+outlier,strong,24,Discrete Fréchet,0,4,0.01395825
+outlier,strong,24,Discrete Fréchet,1,4,0.01346875
+outlier,strong,24,Discrete Fréchet,2,4,0.013323
+outlier,strong,24,Deletion only,0,4,1.50477075
+outlier,strong,24,Deletion only,1,4,1.518625
+outlier,strong,24,Deletion only,2,4,1.49690625
+outlier,strong,25,Combined,0,4,2.97980225
+outlier,strong,25,Combined,1,4,2.9372085
+outlier,strong,25,Combined,2,4,2.9575835
+outlier,strong,25,EDR,0,4,0.01936475
+outlier,strong,25,EDR,1,4,0.01778125
+outlier,strong,25,EDR,2,4,0.01816675
+outlier,strong,25,Deletion only,0,4,1.523229
+outlier,strong,25,Deletion only,1,4,1.5043855
+outlier,strong,25,Deletion only,2,4,1.51176025
+outlier,strong,25,Insertion only,0,4,2.746875
+outlier,strong,25,Insertion only,1,4,2.748802
+outlier,strong,25,Insertion only,2,4,2.7311875
+outlier,strong,25,Discrete Fréchet,0,4,0.01508325
+outlier,strong,25,Discrete Fréchet,1,4,0.01329175
+outlier,strong,25,Discrete Fréchet,2,4,0.013302
+outlier,strong,25,LCSS,0,4,0.00595825
+outlier,strong,25,LCSS,1,4,0.004875
+outlier,strong,25,LCSS,2,4,0.00484375
+outlier,strong,26,Discrete Fréchet,0,4,0.014104
+outlier,strong,26,Discrete Fréchet,1,4,0.013302
+outlier,strong,26,Discrete Fréchet,2,4,0.0133125
+outlier,strong,26,Deletion only,0,4,1.498073
+outlier,strong,26,Deletion only,1,4,1.49242725
+outlier,strong,26,Deletion only,2,4,1.5048855
+outlier,strong,26,EDR,0,4,0.012354
+outlier,strong,26,EDR,1,4,0.01828125
+outlier,strong,26,EDR,2,4,0.01830225
+outlier,strong,26,Combined,0,4,2.8966875
+outlier,strong,26,Combined,1,4,2.904552
+outlier,strong,26,Combined,2,4,2.9555
+outlier,strong,26,LCSS,0,4,0.00539575
+outlier,strong,26,LCSS,1,4,0.005
+outlier,strong,26,LCSS,2,4,0.0050625
+outlier,strong,26,Insertion only,0,4,2.7029375
+outlier,strong,26,Insertion only,1,4,2.69251025
+outlier,strong,26,Insertion only,2,4,2.67517725
+outlier,strong,27,Deletion only,0,4,1.55166675
+outlier,strong,27,Deletion only,1,4,1.51920825
+outlier,strong,27,Deletion only,2,4,1.50585425
+outlier,strong,27,LCSS,0,4,0.00640625
+outlier,strong,27,LCSS,1,4,0.00496875
+outlier,strong,27,LCSS,2,4,0.0049585
+outlier,strong,27,Insertion only,0,4,2.7665
+outlier,strong,27,Insertion only,1,4,2.7687085
+outlier,strong,27,Insertion only,2,4,2.77396875
+outlier,strong,27,EDR,0,4,0.01857275
+outlier,strong,27,EDR,1,4,0.0176875
+outlier,strong,27,EDR,2,4,0.01771875
+outlier,strong,27,Discrete Fréchet,0,4,0.0139585
+outlier,strong,27,Discrete Fréchet,1,4,0.01341675
+outlier,strong,27,Discrete Fréchet,2,4,0.01334375
+outlier,strong,27,Combined,0,4,3.007552
+outlier,strong,27,Combined,1,4,2.997229
+outlier,strong,27,Combined,2,4,3.01292725
+outlier,strong,28,LCSS,0,4,0.00540625
+outlier,strong,28,LCSS,1,4,0.004948
+outlier,strong,28,LCSS,2,4,0.00496875
+outlier,strong,28,Discrete Fréchet,0,4,0.01059375
+outlier,strong,28,Discrete Fréchet,1,4,0.01030225
+outlier,strong,28,Discrete Fréchet,2,4,0.01358325
+outlier,strong,28,Deletion only,0,4,1.52134375
+outlier,strong,28,Deletion only,1,4,1.507625
+outlier,strong,28,Deletion only,2,4,1.49865625
+outlier,strong,28,EDR,0,4,0.01829175
+outlier,strong,28,EDR,1,4,0.017698
+outlier,strong,28,EDR,2,4,0.0176875
+outlier,strong,28,Insertion only,0,4,2.72339575
+outlier,strong,28,Insertion only,1,4,2.723
+outlier,strong,28,Insertion only,2,4,2.71928125
+outlier,strong,28,Combined,0,4,2.88978125
+outlier,strong,28,Combined,1,4,2.8699895
+outlier,strong,28,Combined,2,4,2.89514575
+outlier,strong,29,Insertion only,0,4,2.74548975
+outlier,strong,29,Insertion only,1,4,2.7706875
+outlier,strong,29,Insertion only,2,4,2.70875
+outlier,strong,29,Discrete Fréchet,0,4,0.0140625
+outlier,strong,29,Discrete Fréchet,1,4,0.0136355
+outlier,strong,29,Discrete Fréchet,2,4,0.01344775
+outlier,strong,29,Deletion only,0,4,1.52566675
+outlier,strong,29,Deletion only,1,4,1.525802
+outlier,strong,29,Deletion only,2,4,1.5082395
+outlier,strong,29,EDR,0,4,0.018448
+outlier,strong,29,EDR,1,4,0.01791675
+outlier,strong,29,EDR,2,4,0.01817725
+outlier,strong,29,Combined,0,4,2.93128125
+outlier,strong,29,Combined,1,4,2.90528125
+outlier,strong,29,Combined,2,4,2.902948
+outlier,strong,29,LCSS,0,4,0.00522925
+outlier,strong,29,LCSS,1,4,0.00496875
+outlier,strong,29,LCSS,2,4,0.005021
+outlier,strong,30,LCSS,0,4,0.00528125
+outlier,strong,30,LCSS,1,4,0.00496875
+outlier,strong,30,LCSS,2,4,0.005
+outlier,strong,30,Insertion only,0,4,2.83089575
+outlier,strong,30,Insertion only,1,4,2.805375
+outlier,strong,30,Insertion only,2,4,2.80296875
+outlier,strong,30,Deletion only,0,4,1.577698
+outlier,strong,30,Deletion only,1,4,1.55072925
+outlier,strong,30,Deletion only,2,4,1.5039585
+outlier,strong,30,EDR,0,4,0.01378125
+outlier,strong,30,EDR,1,4,0.017729
+outlier,strong,30,EDR,2,4,0.01767725
+outlier,strong,30,Combined,0,4,3.0164165
+outlier,strong,30,Combined,1,4,3.04428125
+outlier,strong,30,Combined,2,4,3.06622925
+outlier,strong,30,Discrete Fréchet,0,4,0.010323
+outlier,strong,30,Discrete Fréchet,1,4,0.0116665
+outlier,strong,30,Discrete Fréchet,2,4,0.013271
+outlier,strong,31,Combined,0,4,2.91811475
+outlier,strong,31,Combined,1,4,2.92378125
+outlier,strong,31,Combined,2,4,2.89085425
+outlier,strong,31,LCSS,0,4,0.00678125
+outlier,strong,31,LCSS,1,4,0.00496875
+outlier,strong,31,LCSS,2,4,0.00496875
+outlier,strong,31,Discrete Fréchet,0,4,0.01166675
+outlier,strong,31,Discrete Fréchet,1,4,0.0134375
+outlier,strong,31,Discrete Fréchet,2,4,0.0133125
+outlier,strong,31,Deletion only,0,4,1.52322925
+outlier,strong,31,Deletion only,1,4,1.53315625
+outlier,strong,31,Deletion only,2,4,1.51890625
+outlier,strong,31,EDR,0,4,0.0183645
+outlier,strong,31,EDR,1,4,0.0180625
+outlier,strong,31,EDR,2,4,0.01805225
+outlier,strong,31,Insertion only,0,4,2.72240625
+outlier,strong,31,Insertion only,1,4,2.69655225
+outlier,strong,31,Insertion only,2,4,2.6951355
+outlier,strong,32,Discrete Fréchet,0,4,0.01070825
+outlier,strong,32,Discrete Fréchet,1,4,0.010073
+outlier,strong,32,Discrete Fréchet,2,4,0.01328125
+outlier,strong,32,LCSS,0,4,0.005927
+outlier,strong,32,LCSS,1,4,0.00496875
+outlier,strong,32,LCSS,2,4,0.004927
+outlier,strong,32,Deletion only,0,4,1.514896
+outlier,strong,32,Deletion only,1,4,1.509521
+outlier,strong,32,Deletion only,2,4,1.5097605
+outlier,strong,32,Combined,0,4,2.89286475
+outlier,strong,32,Combined,1,4,2.8935625
+outlier,strong,32,Combined,2,4,2.8836355
+outlier,strong,32,EDR,0,4,0.01755225
+outlier,strong,32,EDR,1,4,0.017698
+outlier,strong,32,EDR,2,4,0.017677
+outlier,strong,32,Insertion only,0,4,2.7861355
+outlier,strong,32,Insertion only,1,4,2.787427
+outlier,strong,32,Insertion only,2,4,2.785448
+outlier,strong,33,Discrete Fréchet,0,4,0.00932275
+outlier,strong,33,Discrete Fréchet,1,4,0.014177
+outlier,strong,33,Discrete Fréchet,2,4,0.01413525
+outlier,strong,33,Insertion only,0,4,2.76275
+outlier,strong,33,Insertion only,1,4,2.74554175
+outlier,strong,33,Insertion only,2,4,2.75460425
+outlier,strong,33,Combined,0,4,2.963677
+outlier,strong,33,Combined,1,4,2.9191875
+outlier,strong,33,Combined,2,4,2.9288855
+outlier,strong,33,EDR,0,4,0.01819775
+outlier,strong,33,EDR,1,4,0.018323
+outlier,strong,33,EDR,2,4,0.01828125
+outlier,strong,33,LCSS,0,4,0.00619775
+outlier,strong,33,LCSS,1,4,0.0049895
+outlier,strong,33,LCSS,2,4,0.00496875
+outlier,strong,33,Deletion only,0,4,1.541927
+outlier,strong,33,Deletion only,1,4,1.52664575
+outlier,strong,33,Deletion only,2,4,1.520302
+outlier,strong,34,Combined,0,4,2.89470825
+outlier,strong,34,Combined,1,4,2.8701875
+outlier,strong,34,Combined,2,4,2.860521
+outlier,strong,34,Discrete Fréchet,0,4,0.014073
+outlier,strong,34,Discrete Fréchet,1,4,0.0133335
+outlier,strong,34,Discrete Fréchet,2,4,0.01335425
+outlier,strong,34,LCSS,0,4,0.0081355
+outlier,strong,34,LCSS,1,4,0.00526025
+outlier,strong,34,LCSS,2,4,0.0048125
+outlier,strong,34,Deletion only,0,4,1.51858325
+outlier,strong,34,Deletion only,1,4,1.51205225
+outlier,strong,34,Deletion only,2,4,1.50154175
+outlier,strong,34,EDR,0,4,0.0149375
+outlier,strong,34,EDR,1,4,0.018104
+outlier,strong,34,EDR,2,4,0.0177395
+outlier,strong,34,Insertion only,0,4,2.687677
+outlier,strong,34,Insertion only,1,4,2.69154175
+outlier,strong,34,Insertion only,2,4,2.6823335
+outlier,strong,35,Discrete Fréchet,0,4,0.01410425
+outlier,strong,35,Discrete Fréchet,1,4,0.013375
+outlier,strong,35,Discrete Fréchet,2,4,0.0139895
+outlier,strong,35,LCSS,0,4,0.00694775
+outlier,strong,35,LCSS,1,4,0.00497925
+outlier,strong,35,LCSS,2,4,0.004948
+outlier,strong,35,Insertion only,0,4,2.72209375
+outlier,strong,35,Insertion only,1,4,2.67897925
+outlier,strong,35,Insertion only,2,4,2.69370825
+outlier,strong,35,Combined,0,4,2.937552
+outlier,strong,35,Combined,1,4,2.88790625
+outlier,strong,35,Combined,2,4,2.861552
+outlier,strong,35,Deletion only,0,4,1.543448
+outlier,strong,35,Deletion only,1,4,1.519875
+outlier,strong,35,Deletion only,2,4,1.516229
+outlier,strong,35,EDR,0,4,0.02032275
+outlier,strong,35,EDR,1,4,0.017698
+outlier,strong,35,EDR,2,4,0.017677
+outlier,strong,36,Insertion only,0,4,2.73038525
+outlier,strong,36,Insertion only,1,4,2.71063525
+outlier,strong,36,Insertion only,2,4,2.7176875
+outlier,strong,36,Deletion only,0,4,1.51039575
+outlier,strong,36,Deletion only,1,4,1.5035415
+outlier,strong,36,Deletion only,2,4,1.51791675
+outlier,strong,36,LCSS,0,4,0.00642725
+outlier,strong,36,LCSS,1,4,0.00496875
+outlier,strong,36,LCSS,2,4,0.0049375
+outlier,strong,36,Discrete Fréchet,0,4,0.01308325
+outlier,strong,36,Discrete Fréchet,1,4,0.01586475
+outlier,strong,36,Discrete Fréchet,2,4,0.01334375
+outlier,strong,36,Combined,0,4,2.92217725
+outlier,strong,36,Combined,1,4,2.91292725
+outlier,strong,36,Combined,2,4,2.903948
+outlier,strong,36,EDR,0,4,0.01895825
+outlier,strong,36,EDR,1,4,0.01772925
+outlier,strong,36,EDR,2,4,0.017677
+outlier,strong,37,LCSS,0,4,0.005302
+outlier,strong,37,LCSS,1,4,0.0049585
+outlier,strong,37,LCSS,2,4,0.004948
+outlier,strong,37,Discrete Fréchet,0,4,0.01496875
+outlier,strong,37,Discrete Fréchet,1,4,0.0136665
+outlier,strong,37,Discrete Fréchet,2,4,0.01413525
+outlier,strong,37,EDR,0,4,0.0184165
+outlier,strong,37,EDR,1,4,0.017677
+outlier,strong,37,EDR,2,4,0.017271
+outlier,strong,37,Deletion only,0,4,1.53048975
+outlier,strong,37,Deletion only,1,4,1.51682275
+outlier,strong,37,Deletion only,2,4,1.5003855
+outlier,strong,37,Insertion only,0,4,2.66710425
+outlier,strong,37,Insertion only,1,4,2.6425625
+outlier,strong,37,Insertion only,2,4,2.635
+outlier,strong,37,Combined,0,4,2.820104
+outlier,strong,37,Combined,1,4,2.8221145
+outlier,strong,37,Combined,2,4,2.812698
+outlier,strong,38,Discrete Fréchet,0,4,0.01405225
+outlier,strong,38,Discrete Fréchet,1,4,0.0135105
+outlier,strong,38,Discrete Fréchet,2,4,0.01328125
+outlier,strong,38,LCSS,0,4,0.006396
+outlier,strong,38,LCSS,1,4,0.00498975
+outlier,strong,38,LCSS,2,4,0.0050105
+outlier,strong,38,Deletion only,0,4,1.5164375
+outlier,strong,38,Deletion only,1,4,1.51022925
+outlier,strong,38,Deletion only,2,4,1.5018855
+outlier,strong,38,Insertion only,0,4,2.7208855
+outlier,strong,38,Insertion only,1,4,2.703021
+outlier,strong,38,Insertion only,2,4,2.6863855
+outlier,strong,38,Combined,0,4,2.9141145
+outlier,strong,38,Combined,1,4,2.913698
+outlier,strong,38,Combined,2,4,2.88929175
+outlier,strong,38,EDR,0,4,0.01835425
+outlier,strong,38,EDR,1,4,0.01772925
+outlier,strong,38,EDR,2,4,0.0183645
+outlier,strong,39,Discrete Fréchet,0,4,0.01538525
+outlier,strong,39,Discrete Fréchet,1,4,0.01416675
+outlier,strong,39,Discrete Fréchet,2,4,0.014146
+outlier,strong,39,Deletion only,0,4,1.57009375
+outlier,strong,39,Deletion only,1,4,1.546896
+outlier,strong,39,Deletion only,2,4,1.53996875
+outlier,strong,39,LCSS,0,4,0.005698
+outlier,strong,39,LCSS,1,4,0.005229
+outlier,strong,39,LCSS,2,4,0.00523975
+outlier,strong,39,EDR,0,4,0.01932275
+outlier,strong,39,EDR,1,4,0.019
+outlier,strong,39,EDR,2,4,0.0191355
+outlier,strong,39,Insertion only,0,4,2.83008325
+outlier,strong,39,Insertion only,1,4,2.751
+outlier,strong,39,Insertion only,2,4,2.87297925
+outlier,strong,39,Combined,0,4,3.0083645
+outlier,strong,39,Combined,1,4,2.97002075
+outlier,strong,39,Combined,2,4,2.975552
+missing,mild,0,Combined,0,4,2.45946875
+missing,mild,0,Combined,1,4,2.4420625
+missing,mild,0,Combined,2,4,2.3856875
+missing,mild,0,Insertion only,0,4,2.877052
+missing,mild,0,Insertion only,1,4,2.86446875
+missing,mild,0,Insertion only,2,4,2.86419775
+missing,mild,0,Deletion only,0,4,1.156625
+missing,mild,0,Deletion only,1,4,1.16196875
+missing,mild,0,Deletion only,2,4,1.14395825
+missing,mild,0,Discrete Fréchet,0,4,0.01033325
+missing,mild,0,Discrete Fréchet,1,4,0.01017725
+missing,mild,0,Discrete Fréchet,2,4,0.01001025
+missing,mild,0,EDR,0,4,0.01353125
+missing,mild,0,EDR,1,4,0.01328125
+missing,mild,0,EDR,2,4,0.01314575
+missing,mild,0,LCSS,0,4,0.00430225
+missing,mild,0,LCSS,1,4,0.0040625
+missing,mild,0,LCSS,2,4,0.004052
+missing,mild,1,Discrete Fréchet,0,4,0.011552
+missing,mild,1,Discrete Fréchet,1,4,0.010052
+missing,mild,1,Discrete Fréchet,2,4,0.00989575
+missing,mild,1,Insertion only,0,4,2.8125
+missing,mild,1,Insertion only,1,4,3.154521
+missing,mild,1,Insertion only,2,4,3.07059375
+missing,mild,1,Deletion only,0,4,1.20615625
+missing,mild,1,Deletion only,1,4,1.1781875
+missing,mild,1,Deletion only,2,4,1.18747925
+missing,mild,1,Combined,0,4,2.3821665
+missing,mild,1,Combined,1,4,2.36177075
+missing,mild,1,Combined,2,4,2.38709375
+missing,mild,1,EDR,0,4,0.01441675
+missing,mild,1,EDR,1,4,0.0137605
+missing,mild,1,EDR,2,4,0.01354175
+missing,mild,1,LCSS,0,4,0.004323
+missing,mild,1,LCSS,1,4,0.0041355
+missing,mild,1,LCSS,2,4,0.0040415
+missing,mild,2,EDR,0,4,0.014354
+missing,mild,2,EDR,1,4,0.0139895
+missing,mild,2,EDR,2,4,0.013948
+missing,mild,2,Insertion only,0,4,3.38566675
+missing,mild,2,Insertion only,1,4,3.88221875
+missing,mild,2,Insertion only,2,4,3.10188525
+missing,mild,2,Discrete Fréchet,0,4,0.00835425
+missing,mild,2,Discrete Fréchet,1,4,0.010354
+missing,mild,2,Discrete Fréchet,2,4,0.0101875
+missing,mild,2,LCSS,0,4,0.0043855
+missing,mild,2,LCSS,1,4,0.0041145
+missing,mild,2,LCSS,2,4,0.00396875
+missing,mild,2,Deletion only,0,4,1.11802075
+missing,mild,2,Deletion only,1,4,1.16210425
+missing,mild,2,Deletion only,2,4,1.12746875
+missing,mild,2,Combined,0,4,2.3790835
+missing,mild,2,Combined,1,4,2.33753125
+missing,mild,2,Combined,2,4,2.3670105
+missing,mild,3,Discrete Fréchet,0,4,0.010573
+missing,mild,3,Discrete Fréchet,1,4,0.010125
+missing,mild,3,Discrete Fréchet,2,4,0.0099375
+missing,mild,3,Deletion only,0,4,1.1421875
+missing,mild,3,Deletion only,1,4,1.144948
+missing,mild,3,Deletion only,2,4,1.140104
+missing,mild,3,LCSS,0,4,0.00409375
+missing,mild,3,LCSS,1,4,0.00390625
+missing,mild,3,LCSS,2,4,0.00386475
+missing,mild,3,Insertion only,0,4,2.83540625
+missing,mild,3,Insertion only,1,4,2.776
+missing,mild,3,Insertion only,2,4,2.796927
+missing,mild,3,EDR,0,4,0.014521
+missing,mild,3,EDR,1,4,0.0135835
+missing,mild,3,EDR,2,4,0.01405225
+missing,mild,3,Combined,0,4,2.37979175
+missing,mild,3,Combined,1,4,2.34695825
+missing,mild,3,Combined,2,4,2.3451145
+missing,mild,4,Insertion only,0,4,2.940573
+missing,mild,4,Insertion only,1,4,2.92510425
+missing,mild,4,Insertion only,2,4,2.9151145
+missing,mild,4,EDR,0,4,0.01496875
+missing,mild,4,EDR,1,4,0.013354
+missing,mild,4,EDR,2,4,0.0132605
+missing,mild,4,Deletion only,0,4,1.13797925
+missing,mild,4,Deletion only,1,4,1.137604
+missing,mild,4,Deletion only,2,4,1.13165625
+missing,mild,4,Combined,0,4,2.4068645
+missing,mild,4,Combined,1,4,2.38048975
+missing,mild,4,Combined,2,4,2.36096875
+missing,mild,4,Discrete Fréchet,0,4,0.01064575
+missing,mild,4,Discrete Fréchet,1,4,0.010073
+missing,mild,4,Discrete Fréchet,2,4,0.0098855
+missing,mild,4,LCSS,0,4,0.0053645
+missing,mild,4,LCSS,1,4,0.0038645
+missing,mild,4,LCSS,2,4,0.00383325
+missing,mild,5,Combined,0,4,2.437271
+missing,mild,5,Combined,1,4,2.41090625
+missing,mild,5,Combined,2,4,2.4064895
+missing,mild,5,Insertion only,0,4,2.95679175
+missing,mild,5,Insertion only,1,4,2.92553125
+missing,mild,5,Insertion only,2,4,2.883448
+missing,mild,5,LCSS,0,4,0.00436475
+missing,mild,5,LCSS,1,4,0.00390625
+missing,mild,5,LCSS,2,4,0.0038855
+missing,mild,5,Deletion only,0,4,1.14560425
+missing,mild,5,Deletion only,1,4,1.1696355
+missing,mild,5,Deletion only,2,4,1.1356875
+missing,mild,5,EDR,0,4,0.01405225
+missing,mild,5,EDR,1,4,0.01314575
+missing,mild,5,EDR,2,4,0.01315625
+missing,mild,5,Discrete Fréchet,0,4,0.0121665
+missing,mild,5,Discrete Fréchet,1,4,0.0099375
+missing,mild,5,Discrete Fréchet,2,4,0.00991675
+missing,mild,6,Insertion only,0,4,2.76611475
+missing,mild,6,Insertion only,1,4,2.75439575
+missing,mild,6,Insertion only,2,4,2.74804175
+missing,mild,6,Deletion only,0,4,1.13641675
+missing,mild,6,Deletion only,1,4,1.1431355
+missing,mild,6,Deletion only,2,4,1.14509375
+missing,mild,6,EDR,0,4,0.0111355
+missing,mild,6,EDR,1,4,0.0132085
+missing,mild,6,EDR,2,4,0.01313525
+missing,mild,6,Combined,0,4,2.3373125
+missing,mild,6,Combined,1,4,2.31667725
+missing,mild,6,Combined,2,4,2.30630225
+missing,mild,6,LCSS,0,4,0.00440625
+missing,mild,6,LCSS,1,4,0.003948
+missing,mild,6,LCSS,2,4,0.003854
+missing,mild,6,Discrete Fréchet,0,4,0.0067395
+missing,mild,6,Discrete Fréchet,1,4,0.00773975
+missing,mild,6,Discrete Fréchet,2,4,0.01
+missing,mild,7,Combined,0,4,2.44503125
+missing,mild,7,Combined,1,4,2.430073
+missing,mild,7,Combined,2,4,2.43079175
+missing,mild,7,LCSS,0,4,0.00440625
+missing,mild,7,LCSS,1,4,0.0040105
+missing,mild,7,LCSS,2,4,0.00402075
+missing,mild,7,Insertion only,0,4,3.09633325
+missing,mild,7,Insertion only,1,4,3.069
+missing,mild,7,Insertion only,2,4,3.06546875
+missing,mild,7,Deletion only,0,4,1.16751025
+missing,mild,7,Deletion only,1,4,1.16379175
+missing,mild,7,Deletion only,2,4,1.16103125
+missing,mild,7,Discrete Fréchet,0,4,0.01053125
+missing,mild,7,Discrete Fréchet,1,4,0.010125
+missing,mild,7,Discrete Fréchet,2,4,0.01009375
+missing,mild,7,EDR,0,4,0.0138645
+missing,mild,7,EDR,1,4,0.01342725
+missing,mild,7,EDR,2,4,0.01339575
+missing,mild,8,Insertion only,0,4,2.975875
+missing,mild,8,Insertion only,1,4,2.9524375
+missing,mild,8,Insertion only,2,4,2.96775
+missing,mild,8,Discrete Fréchet,0,4,0.00809375
+missing,mild,8,Discrete Fréchet,1,4,0.00897925
+missing,mild,8,Discrete Fréchet,2,4,0.01011475
+missing,mild,8,EDR,0,4,0.013698
+missing,mild,8,EDR,1,4,0.01346875
+missing,mild,8,EDR,2,4,0.01341675
+missing,mild,8,Deletion only,0,4,1.16807275
+missing,mild,8,Deletion only,1,4,1.1550625
+missing,mild,8,Deletion only,2,4,1.157625
+missing,mild,8,Combined,0,4,2.47053125
+missing,mild,8,Combined,1,4,2.4636355
+missing,mild,8,Combined,2,4,2.473479
+missing,mild,8,LCSS,0,4,0.00425
+missing,mild,8,LCSS,1,4,0.003896
+missing,mild,8,LCSS,2,4,0.0039585
+missing,mild,9,Deletion only,0,4,1.179052
+missing,mild,9,Deletion only,1,4,1.157073
+missing,mild,9,Deletion only,2,4,1.15857275
+missing,mild,9,LCSS,0,4,0.00416675
+missing,mild,9,LCSS,1,4,0.003927
+missing,mild,9,LCSS,2,4,0.003854
+missing,mild,9,Discrete Fréchet,0,4,0.010625
+missing,mild,9,Discrete Fréchet,1,4,0.01008325
+missing,mild,9,Discrete Fréchet,2,4,0.01014575
+missing,mild,9,EDR,0,4,0.013677
+missing,mild,9,EDR,1,4,0.01338525
+missing,mild,9,EDR,2,4,0.01338525
+missing,mild,9,Combined,0,4,2.447448
+missing,mild,9,Combined,1,4,2.44509375
+missing,mild,9,Combined,2,4,2.43103125
+missing,mild,9,Insertion only,0,4,2.941625
+missing,mild,9,Insertion only,1,4,2.92708325
+missing,mild,9,Insertion only,2,4,2.92373975
+missing,mild,10,Combined,0,4,2.37154175
+missing,mild,10,Combined,1,4,2.36020825
+missing,mild,10,Combined,2,4,2.35877075
+missing,mild,10,Discrete Fréchet,0,4,0.0105
+missing,mild,10,Discrete Fréchet,1,4,0.01016675
+missing,mild,10,Discrete Fréchet,2,4,0.009927
+missing,mild,10,LCSS,0,4,0.0041355
+missing,mild,10,LCSS,1,4,0.00396875
+missing,mild,10,LCSS,2,4,0.00394775
+missing,mild,10,EDR,0,4,0.01345825
+missing,mild,10,EDR,1,4,0.01365625
+missing,mild,10,EDR,2,4,0.01353125
+missing,mild,10,Insertion only,0,4,2.9321875
+missing,mild,10,Insertion only,1,4,2.90472925
+missing,mild,10,Insertion only,2,4,2.89008325
+missing,mild,10,Deletion only,0,4,1.141698
+missing,mild,10,Deletion only,1,4,1.14959375
+missing,mild,10,Deletion only,2,4,1.14271875
+missing,mild,11,Insertion only,0,4,2.8145105
+missing,mild,11,Insertion only,1,4,2.8116355
+missing,mild,11,Insertion only,2,4,2.775396
+missing,mild,11,Combined,0,4,2.344677
+missing,mild,11,Combined,1,4,2.34459375
+missing,mild,11,Combined,2,4,2.3460835
+missing,mild,11,Discrete Fréchet,0,4,0.01058325
+missing,mild,11,Discrete Fréchet,1,4,0.01005225
+missing,mild,11,Discrete Fréchet,2,4,0.00990625
+missing,mild,11,Deletion only,0,4,1.1230105
+missing,mild,11,Deletion only,1,4,1.13347925
+missing,mild,11,Deletion only,2,4,1.1448855
+missing,mild,11,EDR,0,4,0.01383325
+missing,mild,11,EDR,1,4,0.013448
+missing,mild,11,EDR,2,4,0.013375
+missing,mild,11,LCSS,0,4,0.00502075
+missing,mild,11,LCSS,1,4,0.00390625
+missing,mild,11,LCSS,2,4,0.003896
+missing,mild,12,Deletion only,0,4,1.161802
+missing,mild,12,Deletion only,1,4,1.1393125
+missing,mild,12,Deletion only,2,4,1.14115625
+missing,mild,12,Discrete Fréchet,0,4,0.00905225
+missing,mild,12,Discrete Fréchet,1,4,0.01021875
+missing,mild,12,Discrete Fréchet,2,4,0.01008325
+missing,mild,12,EDR,0,4,0.00920825
+missing,mild,12,EDR,1,4,0.01345825
+missing,mild,12,EDR,2,4,0.01334375
+missing,mild,12,LCSS,0,4,0.00476025
+missing,mild,12,LCSS,1,4,0.00385425
+missing,mild,12,LCSS,2,4,0.00385425
+missing,mild,12,Combined,0,4,2.3541875
+missing,mild,12,Combined,1,4,2.34084375
+missing,mild,12,Combined,2,4,2.35966675
+missing,mild,12,Insertion only,0,4,2.83854175
+missing,mild,12,Insertion only,1,4,2.82685425
+missing,mild,12,Insertion only,2,4,2.85596875
+missing,mild,13,Insertion only,0,4,2.93498975
+missing,mild,13,Insertion only,1,4,2.91291675
+missing,mild,13,Insertion only,2,4,2.9075415
+missing,mild,13,EDR,0,4,0.013552
+missing,mild,13,EDR,1,4,0.0131665
+missing,mild,13,EDR,2,4,0.013177
+missing,mild,13,LCSS,0,4,0.0049585
+missing,mild,13,LCSS,1,4,0.00398975
+missing,mild,13,LCSS,2,4,0.00394775
+missing,mild,13,Combined,0,4,2.46982275
+missing,mild,13,Combined,1,4,2.4650415
+missing,mild,13,Combined,2,4,2.449521
+missing,mild,13,Discrete Fréchet,0,4,0.01128125
+missing,mild,13,Discrete Fréchet,1,4,0.01019775
+missing,mild,13,Discrete Fréchet,2,4,0.01011475
+missing,mild,13,Deletion only,0,4,1.14328125
+missing,mild,13,Deletion only,1,4,1.14125
+missing,mild,13,Deletion only,2,4,1.14159375
+missing,mild,14,Combined,0,4,2.3703855
+missing,mild,14,Combined,1,4,2.363552
+missing,mild,14,Combined,2,4,2.36658325
+missing,mild,14,LCSS,0,4,0.005302
+missing,mild,14,LCSS,1,4,0.00386475
+missing,mild,14,LCSS,2,4,0.00389575
+missing,mild,14,Deletion only,0,4,1.1542605
+missing,mild,14,Deletion only,1,4,1.15739575
+missing,mild,14,Deletion only,2,4,1.14801025
+missing,mild,14,Discrete Fréchet,0,4,0.011625
+missing,mild,14,Discrete Fréchet,1,4,0.01020825
+missing,mild,14,Discrete Fréchet,2,4,0.0100835
+missing,mild,14,Insertion only,0,4,2.9198335
+missing,mild,14,Insertion only,1,4,2.89788525
+missing,mild,14,Insertion only,2,4,2.89333325
+missing,mild,14,EDR,0,4,0.01538525
+missing,mild,14,EDR,1,4,0.01314575
+missing,mild,14,EDR,2,4,0.013125
+missing,mild,15,Insertion only,0,4,2.894802
+missing,mild,15,Insertion only,1,4,2.86177075
+missing,mild,15,Insertion only,2,4,2.86847925
+missing,mild,15,Combined,0,4,2.354427
+missing,mild,15,Combined,1,4,2.35883325
+missing,mild,15,Combined,2,4,2.35926025
+missing,mild,15,LCSS,0,4,0.00551025
+missing,mild,15,LCSS,1,4,0.0039375
+missing,mild,15,LCSS,2,4,0.00395825
+missing,mild,15,Deletion only,0,4,1.1641355
+missing,mild,15,Deletion only,1,4,1.1626355
+missing,mild,15,Deletion only,2,4,1.1575105
+missing,mild,15,Discrete Fréchet,0,4,0.01054175
+missing,mild,15,Discrete Fréchet,1,4,0.01025
+missing,mild,15,Discrete Fréchet,2,4,0.0101355
+missing,mild,15,EDR,0,4,0.0138125
+missing,mild,15,EDR,1,4,0.013479
+missing,mild,15,EDR,2,4,0.0135625
+missing,mild,16,LCSS,0,4,0.00426025
+missing,mild,16,LCSS,1,4,0.0039375
+missing,mild,16,LCSS,2,4,0.00389575
+missing,mild,16,Insertion only,0,4,2.8467915
+missing,mild,16,Insertion only,1,4,2.81533325
+missing,mild,16,Insertion only,2,4,2.81675
+missing,mild,16,Combined,0,4,2.31552075
+missing,mild,16,Combined,1,4,2.3183855
+missing,mild,16,Combined,2,4,2.33591675
+missing,mild,16,EDR,0,4,0.01540625
+missing,mild,16,EDR,1,4,0.013552
+missing,mild,16,EDR,2,4,0.0135625
+missing,mild,16,Discrete Fréchet,0,4,0.008802
+missing,mild,16,Discrete Fréchet,1,4,0.006771
+missing,mild,16,Discrete Fréchet,2,4,0.01020825
+missing,mild,16,Deletion only,0,4,1.143927
+missing,mild,16,Deletion only,1,4,1.126573
+missing,mild,16,Deletion only,2,4,1.17535425
+missing,mild,17,LCSS,0,4,0.0043125
+missing,mild,17,LCSS,1,4,0.00384375
+missing,mild,17,LCSS,2,4,0.00384375
+missing,mild,17,Deletion only,0,4,1.119875
+missing,mild,17,Deletion only,1,4,1.133427
+missing,mild,17,Deletion only,2,4,1.12817725
+missing,mild,17,Insertion only,0,4,2.74686475
+missing,mild,17,Insertion only,1,4,2.72284375
+missing,mild,17,Insertion only,2,4,2.75771875
+missing,mild,17,EDR,0,4,0.01388525
+missing,mild,17,EDR,1,4,0.01314575
+missing,mild,17,EDR,2,4,0.0131145
+missing,mild,17,Combined,0,4,2.321573
+missing,mild,17,Combined,1,4,2.32128125
+missing,mild,17,Combined,2,4,2.30928125
+missing,mild,17,Discrete Fréchet,0,4,0.0104895
+missing,mild,17,Discrete Fréchet,1,4,0.0102395
+missing,mild,17,Discrete Fréchet,2,4,0.0099165
+missing,mild,18,Deletion only,0,4,1.15121875
+missing,mild,18,Deletion only,1,4,1.1485625
+missing,mild,18,Deletion only,2,4,1.14223975
+missing,mild,18,Discrete Fréchet,0,4,0.00785425
+missing,mild,18,Discrete Fréchet,1,4,0.0053125
+missing,mild,18,Discrete Fréchet,2,4,0.005177
+missing,mild,18,Insertion only,0,4,2.827448
+missing,mild,18,Insertion only,1,4,2.80103125
+missing,mild,18,Insertion only,2,4,2.79529175
+missing,mild,18,Combined,0,4,2.35803125
+missing,mild,18,Combined,1,4,2.34915625
+missing,mild,18,Combined,2,4,2.3365835
+missing,mild,18,LCSS,0,4,0.005354
+missing,mild,18,LCSS,1,4,0.00385425
+missing,mild,18,LCSS,2,4,0.0041145
+missing,mild,18,EDR,0,4,0.014375
+missing,mild,18,EDR,1,4,0.01315625
+missing,mild,18,EDR,2,4,0.013323
+missing,mild,19,LCSS,0,4,0.00522925
+missing,mild,19,LCSS,1,4,0.0038855
+missing,mild,19,LCSS,2,4,0.0039375
+missing,mild,19,Insertion only,0,4,2.85773975
+missing,mild,19,Insertion only,1,4,2.81898975
+missing,mild,19,Insertion only,2,4,2.8227605
+missing,mild,19,EDR,0,4,0.01135425
+missing,mild,19,EDR,1,4,0.0055105
+missing,mild,19,EDR,2,4,0.004375
+missing,mild,19,Deletion only,0,4,1.15380225
+missing,mild,19,Deletion only,1,4,1.14540625
+missing,mild,19,Deletion only,2,4,1.13691675
+missing,mild,19,Combined,0,4,2.43473975
+missing,mild,19,Combined,1,4,2.41009375
+missing,mild,19,Combined,2,4,2.4147395
+missing,mild,19,Discrete Fréchet,0,4,0.0093125
+missing,mild,19,Discrete Fréchet,1,4,0.010073
+missing,mild,19,Discrete Fréchet,2,4,0.00990625
+missing,mild,20,EDR,0,4,0.01383325
+missing,mild,20,EDR,1,4,0.01314575
+missing,mild,20,EDR,2,4,0.0131355
+missing,mild,20,Deletion only,0,4,1.1432395
+missing,mild,20,Deletion only,1,4,1.151323
+missing,mild,20,Deletion only,2,4,1.15684375
+missing,mild,20,Discrete Fréchet,0,4,0.010448
+missing,mild,20,Discrete Fréchet,1,4,0.00996875
+missing,mild,20,Discrete Fréchet,2,4,0.00990625
+missing,mild,20,LCSS,0,4,0.0042395
+missing,mild,20,LCSS,1,4,0.00389575
+missing,mild,20,LCSS,2,4,0.00394775
+missing,mild,20,Combined,0,4,2.47683325
+missing,mild,20,Combined,1,4,2.4618125
+missing,mild,20,Combined,2,4,2.45141675
+missing,mild,20,Insertion only,0,4,2.9585
+missing,mild,20,Insertion only,1,4,2.94296875
+missing,mild,20,Insertion only,2,4,2.94421875
+missing,mild,21,Deletion only,0,4,1.1321875
+missing,mild,21,Deletion only,1,4,1.1341875
+missing,mild,21,Deletion only,2,4,1.1216145
+missing,mild,21,Combined,0,4,2.37778125
+missing,mild,21,Combined,1,4,2.36040625
+missing,mild,21,Combined,2,4,2.36054175
+missing,mild,21,Insertion only,0,4,3.022875
+missing,mild,21,Insertion only,1,4,2.9582915
+missing,mild,21,Insertion only,2,4,2.94802075
+missing,mild,21,EDR,0,4,0.014875
+missing,mild,21,EDR,1,4,0.0135105
+missing,mild,21,EDR,2,4,0.0131355
+missing,mild,21,LCSS,0,4,0.00428125
+missing,mild,21,LCSS,1,4,0.0040105
+missing,mild,21,LCSS,2,4,0.003979
+missing,mild,21,Discrete Fréchet,0,4,0.0105
+missing,mild,21,Discrete Fréchet,1,4,0.010073
+missing,mild,21,Discrete Fréchet,2,4,0.0099165
+missing,mild,22,EDR,0,4,0.0136875
+missing,mild,22,EDR,1,4,0.0131875
+missing,mild,22,EDR,2,4,0.01314575
+missing,mild,22,Combined,0,4,2.427448
+missing,mild,22,Combined,1,4,2.37347925
+missing,mild,22,Combined,2,4,2.410573
+missing,mild,22,Discrete Fréchet,0,4,0.010427
+missing,mild,22,Discrete Fréchet,1,4,0.010021
+missing,mild,22,Discrete Fréchet,2,4,0.009927
+missing,mild,22,Insertion only,0,4,2.8594375
+missing,mild,22,Insertion only,1,4,2.83114575
+missing,mild,22,Insertion only,2,4,2.82204175
+missing,mild,22,LCSS,0,4,0.0041355
+missing,mild,22,LCSS,1,4,0.00390625
+missing,mild,22,LCSS,2,4,0.00385425
+missing,mild,22,Deletion only,0,4,1.14259375
+missing,mild,22,Deletion only,1,4,1.139729
+missing,mild,22,Deletion only,2,4,1.14129175
+missing,mild,23,Insertion only,0,4,2.8152915
+missing,mild,23,Insertion only,1,4,2.79229175
+missing,mild,23,Insertion only,2,4,2.79834375
+missing,mild,23,Deletion only,0,4,1.15764575
+missing,mild,23,Deletion only,1,4,1.148479
+missing,mild,23,Deletion only,2,4,1.15713525
+missing,mild,23,LCSS,0,4,0.0042605
+missing,mild,23,LCSS,1,4,0.0039165
+missing,mild,23,LCSS,2,4,0.003823
+missing,mild,23,Discrete Fréchet,0,4,0.00803125
+missing,mild,23,Discrete Fréchet,1,4,0.01020825
+missing,mild,23,Discrete Fréchet,2,4,0.01008325
+missing,mild,23,EDR,0,4,0.01382275
+missing,mild,23,EDR,1,4,0.01339575
+missing,mild,23,EDR,2,4,0.01339575
+missing,mild,23,Combined,0,4,2.42389575
+missing,mild,23,Combined,1,4,2.40734375
+missing,mild,23,Combined,2,4,2.41285425
+missing,mild,24,EDR,0,4,0.0134375
+missing,mild,24,EDR,1,4,0.01351025
+missing,mild,24,EDR,2,4,0.0133645
+missing,mild,24,Insertion only,0,4,2.846146
+missing,mild,24,Insertion only,1,4,2.8295105
+missing,mild,24,Insertion only,2,4,2.833052
+missing,mild,24,LCSS,0,4,0.00517725
+missing,mild,24,LCSS,1,4,0.00391675
+missing,mild,24,LCSS,2,4,0.003948
+missing,mild,24,Combined,0,4,2.43878125
+missing,mild,24,Combined,1,4,2.42323975
+missing,mild,24,Combined,2,4,2.44059375
+missing,mild,24,Discrete Fréchet,0,4,0.0103125
+missing,mild,24,Discrete Fréchet,1,4,0.0102395
+missing,mild,24,Discrete Fréchet,2,4,0.01010425
+missing,mild,24,Deletion only,0,4,1.1383125
+missing,mild,24,Deletion only,1,4,1.1398125
+missing,mild,24,Deletion only,2,4,1.1349375
+missing,mild,25,Combined,0,4,2.46433325
+missing,mild,25,Combined,1,4,2.447875
+missing,mild,25,Combined,2,4,2.45889575
+missing,mild,25,EDR,0,4,0.01322925
+missing,mild,25,EDR,1,4,0.01342725
+missing,mild,25,EDR,2,4,0.01342725
+missing,mild,25,Deletion only,0,4,1.1489895
+missing,mild,25,Deletion only,1,4,1.1516665
+missing,mild,25,Deletion only,2,4,1.14659375
+missing,mild,25,Insertion only,0,4,2.9387605
+missing,mild,25,Insertion only,1,4,2.92414575
+missing,mild,25,Insertion only,2,4,2.928979
+missing,mild,25,Discrete Fréchet,0,4,0.0104895
+missing,mild,25,Discrete Fréchet,1,4,0.01025
+missing,mild,25,Discrete Fréchet,2,4,0.010125
+missing,mild,25,LCSS,0,4,0.00410425
+missing,mild,25,LCSS,1,4,0.0039165
+missing,mild,25,LCSS,2,4,0.003823
+missing,mild,26,Discrete Fréchet,0,4,0.0105
+missing,mild,26,Discrete Fréchet,1,4,0.010302
+missing,mild,26,Discrete Fréchet,2,4,0.010229
+missing,mild,26,Deletion only,0,4,1.158552
+missing,mild,26,Deletion only,1,4,1.148552
+missing,mild,26,Deletion only,2,4,1.15192725
+missing,mild,26,EDR,0,4,0.01352075
+missing,mild,26,EDR,1,4,0.0136875
+missing,mild,26,EDR,2,4,0.01340625
+missing,mild,26,Combined,0,4,2.40471875
+missing,mild,26,Combined,1,4,2.40602075
+missing,mild,26,Combined,2,4,2.40241675
+missing,mild,26,LCSS,0,4,0.00416675
+missing,mild,26,LCSS,1,4,0.00396875
+missing,mild,26,LCSS,2,4,0.00398975
+missing,mild,26,Insertion only,0,4,2.84264575
+missing,mild,26,Insertion only,1,4,2.82985425
+missing,mild,26,Insertion only,2,4,2.837479
+missing,mild,27,Deletion only,0,4,1.16572925
+missing,mild,27,Deletion only,1,4,1.169927
+missing,mild,27,Deletion only,2,4,1.162573
+missing,mild,27,LCSS,0,4,0.005625
+missing,mild,27,LCSS,1,4,0.00394775
+missing,mild,27,LCSS,2,4,0.0038125
+missing,mild,27,Insertion only,0,4,3.07121875
+missing,mild,27,Insertion only,1,4,3.03245825
+missing,mild,27,Insertion only,2,4,3.04375
+missing,mild,27,EDR,0,4,0.01347925
+missing,mild,27,EDR,1,4,0.01338525
+missing,mild,27,EDR,2,4,0.013375
+missing,mild,27,Discrete Fréchet,0,4,0.01040625
+missing,mild,27,Discrete Fréchet,1,4,0.0102395
+missing,mild,27,Discrete Fréchet,2,4,0.010125
+missing,mild,27,Combined,0,4,2.4838645
+missing,mild,27,Combined,1,4,2.4640625
+missing,mild,27,Combined,2,4,2.479625
+missing,mild,28,LCSS,0,4,0.004177
+missing,mild,28,LCSS,1,4,0.003927
+missing,mild,28,LCSS,2,4,0.003896
+missing,mild,28,Discrete Fréchet,0,4,0.0112085
+missing,mild,28,Discrete Fréchet,1,4,0.010198
+missing,mild,28,Discrete Fréchet,2,4,0.01009375
+missing,mild,28,Deletion only,0,4,1.184854
+missing,mild,28,Deletion only,1,4,1.12241675
+missing,mild,28,Deletion only,2,4,1.16897925
+missing,mild,28,EDR,0,4,0.00691675
+missing,mild,28,EDR,1,4,0.00446875
+missing,mild,28,EDR,2,4,0.01245825
+missing,mild,28,Insertion only,0,4,2.926052
+missing,mild,28,Insertion only,1,4,2.88847925
+missing,mild,28,Insertion only,2,4,3.000979
+missing,mild,28,Combined,0,4,2.392125
+missing,mild,28,Combined,1,4,2.40591675
+missing,mild,28,Combined,2,4,2.52098975
+missing,mild,29,Insertion only,0,4,3.10241675
+missing,mild,29,Insertion only,1,4,3.052125
+missing,mild,29,Insertion only,2,4,2.99696875
+missing,mild,29,Discrete Fréchet,0,4,0.01134375
+missing,mild,29,Discrete Fréchet,1,4,0.010125
+missing,mild,29,Discrete Fréchet,2,4,0.00994775
+missing,mild,29,Deletion only,0,4,1.14453125
+missing,mild,29,Deletion only,1,4,1.15054175
+missing,mild,29,Deletion only,2,4,1.14045825
+missing,mild,29,EDR,0,4,0.01371875
+missing,mild,29,EDR,1,4,0.01330225
+missing,mild,29,EDR,2,4,0.013177
+missing,mild,29,Combined,0,4,2.433177
+missing,mild,29,Combined,1,4,2.4283335
+missing,mild,29,Combined,2,4,2.4263855
+missing,mild,29,LCSS,0,4,0.00539575
+missing,mild,29,LCSS,1,4,0.003927
+missing,mild,29,LCSS,2,4,0.003927
+missing,mild,30,LCSS,0,4,0.004302
+missing,mild,30,LCSS,1,4,0.00391675
+missing,mild,30,LCSS,2,4,0.0039375
+missing,mild,30,Insertion only,0,4,3.05351025
+missing,mild,30,Insertion only,1,4,3.083646
+missing,mild,30,Insertion only,2,4,3.08146875
+missing,mild,30,Deletion only,0,4,1.1373855
+missing,mild,30,Deletion only,1,4,1.124479
+missing,mild,30,Deletion only,2,4,1.12057275
+missing,mild,30,EDR,0,4,0.01373975
+missing,mild,30,EDR,1,4,0.0131875
+missing,mild,30,EDR,2,4,0.01314575
+missing,mild,30,Combined,0,4,2.5099895
+missing,mild,30,Combined,1,4,2.49084375
+missing,mild,30,Combined,2,4,2.4817085
+missing,mild,30,Discrete Fréchet,0,4,0.01044775
+missing,mild,30,Discrete Fréchet,1,4,0.01016675
+missing,mild,30,Discrete Fréchet,2,4,0.00990625
+missing,mild,31,Combined,0,4,2.38805225
+missing,mild,31,Combined,1,4,2.36810425
+missing,mild,31,Combined,2,4,2.346104
+missing,mild,31,LCSS,0,4,0.00413525
+missing,mild,31,LCSS,1,4,0.0039375
+missing,mild,31,LCSS,2,4,0.003875
+missing,mild,31,Discrete Fréchet,0,4,0.00803125
+missing,mild,31,Discrete Fréchet,1,4,0.010177
+missing,mild,31,Discrete Fréchet,2,4,0.009927
+missing,mild,31,Deletion only,0,4,1.13441675
+missing,mild,31,Deletion only,1,4,1.13689575
+missing,mild,31,Deletion only,2,4,1.126875
+missing,mild,31,EDR,0,4,0.0146665
+missing,mild,31,EDR,1,4,0.01313525
+missing,mild,31,EDR,2,4,0.01314575
+missing,mild,31,Insertion only,0,4,2.91082275
+missing,mild,31,Insertion only,1,4,2.86684375
+missing,mild,31,Insertion only,2,4,2.88259375
+missing,mild,32,Discrete Fréchet,0,4,0.01014575
+missing,mild,32,Discrete Fréchet,1,4,0.010052
+missing,mild,32,Discrete Fréchet,2,4,0.00990625
+missing,mild,32,LCSS,0,4,0.00415625
+missing,mild,32,LCSS,1,4,0.003875
+missing,mild,32,LCSS,2,4,0.00388525
+missing,mild,32,Deletion only,0,4,1.159948
+missing,mild,32,Deletion only,1,4,1.1613855
+missing,mild,32,Deletion only,2,4,1.1599895
+missing,mild,32,Combined,0,4,2.389875
+missing,mild,32,Combined,1,4,2.3710835
+missing,mild,32,Combined,2,4,2.35859375
+missing,mild,32,EDR,0,4,0.013875
+missing,mild,32,EDR,1,4,0.0131355
+missing,mild,32,EDR,2,4,0.01314575
+missing,mild,32,Insertion only,0,4,2.8534375
+missing,mild,32,Insertion only,1,4,2.85410425
+missing,mild,32,Insertion only,2,4,2.88553125
+missing,mild,33,Discrete Fréchet,0,4,0.00714575
+missing,mild,33,Discrete Fréchet,1,4,0.005448
+missing,mild,33,Discrete Fréchet,2,4,0.0052605
+missing,mild,33,Insertion only,0,4,2.98796875
+missing,mild,33,Insertion only,1,4,2.969125
+missing,mild,33,Insertion only,2,4,2.9711875
+missing,mild,33,Combined,0,4,2.5277395
+missing,mild,33,Combined,1,4,2.5640415
+missing,mild,33,Combined,2,4,2.43290625
+missing,mild,33,EDR,0,4,0.01403125
+missing,mild,33,EDR,1,4,0.0131665
+missing,mild,33,EDR,2,4,0.00784375
+missing,mild,33,LCSS,0,4,0.005302
+missing,mild,33,LCSS,1,4,0.0039895
+missing,mild,33,LCSS,2,4,0.00378125
+missing,mild,33,Deletion only,0,4,1.13361475
+missing,mild,33,Deletion only,1,4,1.12738525
+missing,mild,33,Deletion only,2,4,1.14575
+missing,mild,34,Combined,0,4,2.4058125
+missing,mild,34,Combined,1,4,2.39536475
+missing,mild,34,Combined,2,4,2.38295825
+missing,mild,34,Discrete Fréchet,0,4,0.0105105
+missing,mild,34,Discrete Fréchet,1,4,0.01025
+missing,mild,34,Discrete Fréchet,2,4,0.01010425
+missing,mild,34,LCSS,0,4,0.00428125
+missing,mild,34,LCSS,1,4,0.0038645
+missing,mild,34,LCSS,2,4,0.0038645
+missing,mild,34,Deletion only,0,4,1.1463335
+missing,mild,34,Deletion only,1,4,1.1475105
+missing,mild,34,Deletion only,2,4,1.14986475
+missing,mild,34,EDR,0,4,0.00716675
+missing,mild,34,EDR,1,4,0.01208325
+missing,mild,34,EDR,2,4,0.013396
+missing,mild,34,Insertion only,0,4,2.99472925
+missing,mild,34,Insertion only,1,4,2.9838645
+missing,mild,34,Insertion only,2,4,2.97330225
+missing,mild,35,Discrete Fréchet,0,4,0.011625
+missing,mild,35,Discrete Fréchet,1,4,0.0101875
+missing,mild,35,Discrete Fréchet,2,4,0.010104
+missing,mild,35,LCSS,0,4,0.00491675
+missing,mild,35,LCSS,1,4,0.0039895
+missing,mild,35,LCSS,2,4,0.003948
+missing,mild,35,Insertion only,0,4,2.90621875
+missing,mild,35,Insertion only,1,4,2.902979
+missing,mild,35,Insertion only,2,4,2.892677
+missing,mild,35,Combined,0,4,2.39553125
+missing,mild,35,Combined,1,4,2.41028125
+missing,mild,35,Combined,2,4,2.38282275
+missing,mild,35,Deletion only,0,4,1.1523335
+missing,mild,35,Deletion only,1,4,1.1532915
+missing,mild,35,Deletion only,2,4,1.15120825
+missing,mild,35,EDR,0,4,0.012479
+missing,mild,35,EDR,1,4,0.0134375
+missing,mild,35,EDR,2,4,0.01340625
+missing,mild,36,Insertion only,0,4,2.9746665
+missing,mild,36,Insertion only,1,4,2.948125
+missing,mild,36,Insertion only,2,4,2.9341145
+missing,mild,36,Deletion only,0,4,1.1375625
+missing,mild,36,Deletion only,1,4,1.13332275
+missing,mild,36,Deletion only,2,4,1.14908325
+missing,mild,36,LCSS,0,4,0.0041875
+missing,mild,36,LCSS,1,4,0.003927
+missing,mild,36,LCSS,2,4,0.003823
+missing,mild,36,Discrete Fréchet,0,4,0.01115625
+missing,mild,36,Discrete Fréchet,1,4,0.01010425
+missing,mild,36,Discrete Fréchet,2,4,0.01008325
+missing,mild,36,Combined,0,4,2.43735425
+missing,mild,36,Combined,1,4,2.423375
+missing,mild,36,Combined,2,4,2.428073
+missing,mild,36,EDR,0,4,0.01554175
+missing,mild,36,EDR,1,4,0.0133855
+missing,mild,36,EDR,2,4,0.01339575
+missing,mild,37,LCSS,0,4,0.0053125
+missing,mild,37,LCSS,1,4,0.0038855
+missing,mild,37,LCSS,2,4,0.0039165
+missing,mild,37,Discrete Fréchet,0,4,0.012177
+missing,mild,37,Discrete Fréchet,1,4,0.0105835
+missing,mild,37,Discrete Fréchet,2,4,0.01054175
+missing,mild,37,EDR,0,4,0.01353125
+missing,mild,37,EDR,1,4,0.013552
+missing,mild,37,EDR,2,4,0.01354175
+missing,mild,37,Deletion only,0,4,1.15392725
+missing,mild,37,Deletion only,1,4,1.153698
+missing,mild,37,Deletion only,2,4,1.14725
+missing,mild,37,Insertion only,0,4,2.7865625
+missing,mild,37,Insertion only,1,4,2.78128125
+missing,mild,37,Insertion only,2,4,2.77954175
+missing,mild,37,Combined,0,4,2.344979
+missing,mild,37,Combined,1,4,2.33629175
+missing,mild,37,Combined,2,4,2.345552
+missing,mild,38,Discrete Fréchet,0,4,0.00996875
+missing,mild,38,Discrete Fréchet,1,4,0.010198
+missing,mild,38,Discrete Fréchet,2,4,0.01008325
+missing,mild,38,LCSS,0,4,0.005
+missing,mild,38,LCSS,1,4,0.003948
+missing,mild,38,LCSS,2,4,0.0039375
+missing,mild,38,Deletion only,0,4,1.16221875
+missing,mild,38,Deletion only,1,4,1.15958325
+missing,mild,38,Deletion only,2,4,1.1561355
+missing,mild,38,Insertion only,0,4,2.85225
+missing,mild,38,Insertion only,1,4,2.85252075
+missing,mild,38,Insertion only,2,4,2.84896875
+missing,mild,38,Combined,0,4,2.423302
+missing,mild,38,Combined,1,4,2.39138525
+missing,mild,38,Combined,2,4,2.40090625
+missing,mild,38,EDR,0,4,0.01315625
+missing,mild,38,EDR,1,4,0.0134895
+missing,mild,38,EDR,2,4,0.01340625
+missing,mild,39,Discrete Fréchet,0,4,0.01054175
+missing,mild,39,Discrete Fréchet,1,4,0.01027075
+missing,mild,39,Discrete Fréchet,2,4,0.01010425
+missing,mild,39,Deletion only,0,4,1.15959375
+missing,mild,39,Deletion only,1,4,1.1588125
+missing,mild,39,Deletion only,2,4,1.15615625
+missing,mild,39,LCSS,0,4,0.0052915
+missing,mild,39,LCSS,1,4,0.00396875
+missing,mild,39,LCSS,2,4,0.00385425
+missing,mild,39,EDR,0,4,0.0152915
+missing,mild,39,EDR,1,4,0.01340625
+missing,mild,39,EDR,2,4,0.01340625
+missing,mild,39,Insertion only,0,4,2.8159375
+missing,mild,39,Insertion only,1,4,2.84929175
+missing,mild,39,Insertion only,2,4,2.99590625
+missing,mild,39,Combined,0,4,2.46528125
+missing,mild,39,Combined,1,4,2.4443855
+missing,mild,39,Combined,2,4,2.453052
+missing,strong,0,Combined,0,4,2.305146
+missing,strong,0,Combined,1,4,2.2697395
+missing,strong,0,Combined,2,4,2.269604
+missing,strong,0,Insertion only,0,4,2.78990625
+missing,strong,0,Insertion only,1,4,2.7387395
+missing,strong,0,Insertion only,2,4,2.6345625
+missing,strong,0,Deletion only,0,4,0.959052
+missing,strong,0,Deletion only,1,4,0.9139375
+missing,strong,0,Deletion only,2,4,0.8985105
+missing,strong,0,Discrete Fréchet,0,4,0.008198
+missing,strong,0,Discrete Fréchet,1,4,0.00771875
+missing,strong,0,Discrete Fréchet,2,4,0.007677
+missing,strong,0,EDR,0,4,0.01084375
+missing,strong,0,EDR,1,4,0.01027075
+missing,strong,0,EDR,2,4,0.01011475
+missing,strong,0,LCSS,0,4,0.003604
+missing,strong,0,LCSS,1,4,0.003198
+missing,strong,0,LCSS,2,4,0.00321875
+missing,strong,1,Discrete Fréchet,0,4,0.005448
+missing,strong,1,Discrete Fréchet,1,4,0.00503125
+missing,strong,1,Discrete Fréchet,2,4,0.0097085
+missing,strong,1,Insertion only,0,4,2.47734375
+missing,strong,1,Insertion only,1,4,2.57925
+missing,strong,1,Insertion only,2,4,2.544354
+missing,strong,1,Deletion only,0,4,1.347198
+missing,strong,1,Deletion only,1,4,0.8796875
+missing,strong,1,Deletion only,2,4,0.87277075
+missing,strong,1,Combined,0,4,2.0572915
+missing,strong,1,Combined,1,4,2.01572925
+missing,strong,1,Combined,2,4,2.07678125
+missing,strong,1,EDR,0,4,0.00809375
+missing,strong,1,EDR,1,4,0.01019775
+missing,strong,1,EDR,2,4,0.0101355
+missing,strong,1,LCSS,0,4,0.00344775
+missing,strong,1,LCSS,1,4,0.0031355
+missing,strong,1,LCSS,2,4,0.00309375
+missing,strong,2,EDR,0,4,0.01052075
+missing,strong,2,EDR,1,4,0.01020825
+missing,strong,2,EDR,2,4,0.01014575
+missing,strong,2,Insertion only,0,4,2.60872925
+missing,strong,2,Insertion only,1,4,2.62689575
+missing,strong,2,Insertion only,2,4,7.78035425
+missing,strong,2,Discrete Fréchet,0,4,0.007573
+missing,strong,2,Discrete Fréchet,1,4,0.0083645
+missing,strong,2,Discrete Fréchet,2,4,0.008448
+missing,strong,2,LCSS,0,4,0.00396875
+missing,strong,2,LCSS,1,4,0.00342725
+missing,strong,2,LCSS,2,4,0.0035415
+missing,strong,2,Deletion only,0,4,0.97146875
+missing,strong,2,Deletion only,1,4,0.949177
+missing,strong,2,Deletion only,2,4,0.95221875
+missing,strong,2,Combined,0,4,2.5335835
+missing,strong,2,Combined,1,4,2.5652915
+missing,strong,2,Combined,2,4,2.28107275
+missing,strong,3,Discrete Fréchet,0,4,0.00815625
+missing,strong,3,Discrete Fréchet,1,4,0.00775
+missing,strong,3,Discrete Fréchet,2,4,0.00766675
+missing,strong,3,Deletion only,0,4,0.90177075
+missing,strong,3,Deletion only,1,4,0.888354
+missing,strong,3,Deletion only,2,4,0.952354
+missing,strong,3,LCSS,0,4,0.00502075
+missing,strong,3,LCSS,1,4,0.00307275
+missing,strong,3,LCSS,2,4,0.00304175
+missing,strong,3,Insertion only,0,4,2.97910425
+missing,strong,3,Insertion only,1,4,2.54492725
+missing,strong,3,Insertion only,2,4,2.5449375
+missing,strong,3,EDR,0,4,0.0058125
+missing,strong,3,EDR,1,4,0.01046875
+missing,strong,3,EDR,2,4,0.01039575
+missing,strong,3,Combined,0,4,2.04313525
+missing,strong,3,Combined,1,4,2.10957275
+missing,strong,3,Combined,2,4,2.65408325
+missing,strong,4,Insertion only,0,4,2.714021
+missing,strong,4,Insertion only,1,4,2.70265625
+missing,strong,4,Insertion only,2,4,2.63877075
+missing,strong,4,EDR,0,4,0.010927
+missing,strong,4,EDR,1,4,0.01028125
+missing,strong,4,EDR,2,4,0.0105
+missing,strong,4,Deletion only,0,4,1.8715625
+missing,strong,4,Deletion only,1,4,1.1267395
+missing,strong,4,Deletion only,2,4,0.9257395
+missing,strong,4,Combined,0,4,2.1238125
+missing,strong,4,Combined,1,4,2.0999375
+missing,strong,4,Combined,2,4,2.51352075
+missing,strong,4,Discrete Fréchet,0,4,0.0056875
+missing,strong,4,Discrete Fréchet,1,4,0.00425
+missing,strong,4,Discrete Fréchet,2,4,0.0041665
+missing,strong,4,LCSS,0,4,0.003625
+missing,strong,4,LCSS,1,4,0.00314575
+missing,strong,4,LCSS,2,4,0.0031355
+missing,strong,5,Combined,0,4,2.132396
+missing,strong,5,Combined,1,4,2.20770825
+missing,strong,5,Combined,2,4,2.28490625
+missing,strong,5,Insertion only,0,4,2.83283325
+missing,strong,5,Insertion only,1,4,3.1783855
+missing,strong,5,Insertion only,2,4,2.9906355
+missing,strong,5,LCSS,0,4,0.00446875
+missing,strong,5,LCSS,1,4,0.0034375
+missing,strong,5,LCSS,2,4,0.0033125
+missing,strong,5,Deletion only,0,4,0.90734375
+missing,strong,5,Deletion only,1,4,1.2878125
+missing,strong,5,Deletion only,2,4,1.0064895
+missing,strong,5,EDR,0,4,0.011146
+missing,strong,5,EDR,1,4,0.0106665
+missing,strong,5,EDR,2,4,0.0128125
+missing,strong,5,Discrete Fréchet,0,4,0.00847925
+missing,strong,5,Discrete Fréchet,1,4,0.00816675
+missing,strong,5,Discrete Fréchet,2,4,0.007948
+missing,strong,6,Insertion only,0,4,2.64697925
+missing,strong,6,Insertion only,1,4,4.25434375
+missing,strong,6,Insertion only,2,4,3.193646
+missing,strong,6,Deletion only,0,4,1.4573645
+missing,strong,6,Deletion only,1,4,1.3835415
+missing,strong,6,Deletion only,2,4,0.95872925
+missing,strong,6,EDR,0,4,0.01085425
+missing,strong,6,EDR,1,4,0.010802
+missing,strong,6,EDR,2,4,0.01072925
+missing,strong,6,Combined,0,4,3.3885105
+missing,strong,6,Combined,1,4,3.242323
+missing,strong,6,Combined,2,4,2.5409375
+missing,strong,6,LCSS,0,4,0.0035415
+missing,strong,6,LCSS,1,4,0.003052
+missing,strong,6,LCSS,2,4,0.00305225
+missing,strong,6,Discrete Fréchet,0,4,0.00809375
+missing,strong,6,Discrete Fréchet,1,4,0.004125
+missing,strong,6,Discrete Fréchet,2,4,0.00405225
+missing,strong,7,Combined,0,4,2.3216875
+missing,strong,7,Combined,1,4,2.12935425
+missing,strong,7,Combined,2,4,2.15572925
+missing,strong,7,LCSS,0,4,0.0040105
+missing,strong,7,LCSS,1,4,0.00329175
+missing,strong,7,LCSS,2,4,0.0032605
+missing,strong,7,Insertion only,0,4,2.942427
+missing,strong,7,Insertion only,1,4,2.78717725
+missing,strong,7,Insertion only,2,4,2.92207275
+missing,strong,7,Deletion only,0,4,0.93445825
+missing,strong,7,Deletion only,1,4,0.91678125
+missing,strong,7,Deletion only,2,4,1.02514575
+missing,strong,7,Discrete Fréchet,0,4,0.00890625
+missing,strong,7,Discrete Fréchet,1,4,0.0079375
+missing,strong,7,Discrete Fréchet,2,4,0.00791675
+missing,strong,7,EDR,0,4,0.011104
+missing,strong,7,EDR,1,4,0.010729
+missing,strong,7,EDR,2,4,0.01042725
+missing,strong,8,Insertion only,0,4,2.7778855
+missing,strong,8,Insertion only,1,4,2.7455105
+missing,strong,8,Insertion only,2,4,2.658771
+missing,strong,8,Discrete Fréchet,0,4,0.00829175
+missing,strong,8,Discrete Fréchet,1,4,0.0079375
+missing,strong,8,Discrete Fréchet,2,4,0.00767725
+missing,strong,8,EDR,0,4,0.0107395
+missing,strong,8,EDR,1,4,0.01035425
+missing,strong,8,EDR,2,4,0.010146
+missing,strong,8,Deletion only,0,4,1.15271875
+missing,strong,8,Deletion only,1,4,0.91167725
+missing,strong,8,Deletion only,2,4,0.91108325
+missing,strong,8,Combined,0,4,2.167
+missing,strong,8,Combined,1,4,2.28241675
+missing,strong,8,Combined,2,4,2.3316875
+missing,strong,8,LCSS,0,4,0.003698
+missing,strong,8,LCSS,1,4,0.0032395
+missing,strong,8,LCSS,2,4,0.00315625
+missing,strong,9,Deletion only,0,4,0.9515
+missing,strong,9,Deletion only,1,4,0.91402075
+missing,strong,9,Deletion only,2,4,0.9151875
+missing,strong,9,LCSS,0,4,0.00353125
+missing,strong,9,LCSS,1,4,0.003052
+missing,strong,9,LCSS,2,4,0.0030415
+missing,strong,9,Discrete Fréchet,0,4,0.008
+missing,strong,9,Discrete Fréchet,1,4,0.0076875
+missing,strong,9,Discrete Fréchet,2,4,0.00766675
+missing,strong,9,EDR,0,4,0.0106145
+missing,strong,9,EDR,1,4,0.01039575
+missing,strong,9,EDR,2,4,0.01014575
+missing,strong,9,Combined,0,4,2.169802
+missing,strong,9,Combined,1,4,2.190125
+missing,strong,9,Combined,2,4,2.16596875
+missing,strong,9,Insertion only,0,4,2.7150415
+missing,strong,9,Insertion only,1,4,2.72025
+missing,strong,9,Insertion only,2,4,2.72135425
+missing,strong,10,Combined,0,4,2.14490625
+missing,strong,10,Combined,1,4,2.09509375
+missing,strong,10,Combined,2,4,2.0469165
+missing,strong,10,Discrete Fréchet,0,4,0.008375
+missing,strong,10,Discrete Fréchet,1,4,0.0079585
+missing,strong,10,Discrete Fréchet,2,4,0.00795825
+missing,strong,10,LCSS,0,4,0.0035105
+missing,strong,10,LCSS,1,4,0.00311475
+missing,strong,10,LCSS,2,4,0.003125
+missing,strong,10,EDR,0,4,0.00696875
+missing,strong,10,EDR,1,4,0.0107395
+missing,strong,10,EDR,2,4,0.0119375
+missing,strong,10,Insertion only,0,4,2.668427
+missing,strong,10,Insertion only,1,4,2.62675
+missing,strong,10,Insertion only,2,4,2.6646145
+missing,strong,10,Deletion only,0,4,0.955448
+missing,strong,10,Deletion only,1,4,0.91240625
+missing,strong,10,Deletion only,2,4,0.93646875
+missing,strong,11,Insertion only,0,4,2.5731665
+missing,strong,11,Insertion only,1,4,2.59996875
+missing,strong,11,Insertion only,2,4,2.6261875
+missing,strong,11,Combined,0,4,2.122927
+missing,strong,11,Combined,1,4,2.0448855
+missing,strong,11,Combined,2,4,2.0501875
+missing,strong,11,Discrete Fréchet,0,4,0.0081145
+missing,strong,11,Discrete Fréchet,1,4,0.00771875
+missing,strong,11,Discrete Fréchet,2,4,0.007729
+missing,strong,11,Deletion only,0,4,0.907948
+missing,strong,11,Deletion only,1,4,0.91147925
+missing,strong,11,Deletion only,2,4,0.94391675
+missing,strong,11,EDR,0,4,0.01053125
+missing,strong,11,EDR,1,4,0.0101665
+missing,strong,11,EDR,2,4,0.01015625
+missing,strong,11,LCSS,0,4,0.0034375
+missing,strong,11,LCSS,1,4,0.00319775
+missing,strong,11,LCSS,2,4,0.0031665
+missing,strong,12,Deletion only,0,4,0.88728125
+missing,strong,12,Deletion only,1,4,0.93732275
+missing,strong,12,Deletion only,2,4,0.896573
+missing,strong,12,Discrete Fréchet,0,4,0.00838525
+missing,strong,12,Discrete Fréchet,1,4,0.006979
+missing,strong,12,Discrete Fréchet,2,4,0.00594775
+missing,strong,12,EDR,0,4,0.005427
+missing,strong,12,EDR,1,4,0.00452075
+missing,strong,12,EDR,2,4,0.010323
+missing,strong,12,LCSS,0,4,0.003427
+missing,strong,12,LCSS,1,4,0.003323
+missing,strong,12,LCSS,2,4,0.00321875
+missing,strong,12,Combined,0,4,2.08183325
+missing,strong,12,Combined,1,4,1.99278125
+missing,strong,12,Combined,2,4,1.98920825
+missing,strong,12,Insertion only,0,4,2.5377605
+missing,strong,12,Insertion only,1,4,2.57585425
+missing,strong,12,Insertion only,2,4,2.50678125
+missing,strong,13,Insertion only,0,4,2.71729175
+missing,strong,13,Insertion only,1,4,2.7012395
+missing,strong,13,Insertion only,2,4,2.6581145
+missing,strong,13,EDR,0,4,0.01055225
+missing,strong,13,EDR,1,4,0.0103125
+missing,strong,13,EDR,2,4,0.01009375
+missing,strong,13,LCSS,0,4,0.00334375
+missing,strong,13,LCSS,1,4,0.0031355
+missing,strong,13,LCSS,2,4,0.00309375
+missing,strong,13,Combined,0,4,2.12410425
+missing,strong,13,Combined,1,4,2.13734375
+missing,strong,13,Combined,2,4,2.0797605
+missing,strong,13,Discrete Fréchet,0,4,0.00830225
+missing,strong,13,Discrete Fréchet,1,4,0.00797925
+missing,strong,13,Discrete Fréchet,2,4,0.00764575
+missing,strong,13,Deletion only,0,4,0.92691675
+missing,strong,13,Deletion only,1,4,0.90104175
+missing,strong,13,Deletion only,2,4,0.901854
+missing,strong,14,Combined,0,4,2.49858325
+missing,strong,14,Combined,1,4,2.0774375
+missing,strong,14,Combined,2,4,2.0494375
+missing,strong,14,LCSS,0,4,0.00354175
+missing,strong,14,LCSS,1,4,0.00304175
+missing,strong,14,LCSS,2,4,0.00303125
+missing,strong,14,Deletion only,0,4,0.9074375
+missing,strong,14,Deletion only,1,4,0.90736475
+missing,strong,14,Deletion only,2,4,0.90198975
+missing,strong,14,Discrete Fréchet,0,4,0.00832275
+missing,strong,14,Discrete Fréchet,1,4,0.007927
+missing,strong,14,Discrete Fréchet,2,4,0.007698
+missing,strong,14,Insertion only,0,4,2.663198
+missing,strong,14,Insertion only,1,4,2.96960425
+missing,strong,14,Insertion only,2,4,2.65172925
+missing,strong,14,EDR,0,4,0.0064585
+missing,strong,14,EDR,1,4,0.0036355
+missing,strong,14,EDR,2,4,0.01434375
+missing,strong,15,Insertion only,0,4,2.60008325
+missing,strong,15,Insertion only,1,4,2.6151355
+missing,strong,15,Insertion only,2,4,2.593552
+missing,strong,15,Combined,0,4,2.0321145
+missing,strong,15,Combined,1,4,2.01046875
+missing,strong,15,Combined,2,4,2.00903125
+missing,strong,15,LCSS,0,4,0.00360425
+missing,strong,15,LCSS,1,4,0.00333325
+missing,strong,15,LCSS,2,4,0.00314575
+missing,strong,15,Deletion only,0,4,0.9128125
+missing,strong,15,Deletion only,1,4,0.90533325
+missing,strong,15,Deletion only,2,4,0.90820825
+missing,strong,15,Discrete Fréchet,0,4,0.00822925
+missing,strong,15,Discrete Fréchet,1,4,0.0079375
+missing,strong,15,Discrete Fréchet,2,4,0.007927
+missing,strong,15,EDR,0,4,0.01066675
+missing,strong,15,EDR,1,4,0.01039575
+missing,strong,15,EDR,2,4,0.010271
+missing,strong,16,LCSS,0,4,0.00352075
+missing,strong,16,LCSS,1,4,0.0032395
+missing,strong,16,LCSS,2,4,0.00317725
+missing,strong,16,Insertion only,0,4,2.5458125
+missing,strong,16,Insertion only,1,4,2.57196875
+missing,strong,16,Insertion only,2,4,2.59325
+missing,strong,16,Combined,0,4,2.00947925
+missing,strong,16,Combined,1,4,1.99048975
+missing,strong,16,Combined,2,4,1.9756875
+missing,strong,16,EDR,0,4,0.0104895
+missing,strong,16,EDR,1,4,0.0101875
+missing,strong,16,EDR,2,4,0.01010425
+missing,strong,16,Discrete Fréchet,0,4,0.008021
+missing,strong,16,Discrete Fréchet,1,4,0.0078855
+missing,strong,16,Discrete Fréchet,2,4,0.0076355
+missing,strong,16,Deletion only,0,4,0.899802
+missing,strong,16,Deletion only,1,4,0.87616675
+missing,strong,16,Deletion only,2,4,0.90729175
+missing,strong,17,LCSS,0,4,0.00367725
+missing,strong,17,LCSS,1,4,0.0031875
+missing,strong,17,LCSS,2,4,0.00321875
+missing,strong,17,Deletion only,0,4,0.90497925
+missing,strong,17,Deletion only,1,4,0.896604
+missing,strong,17,Deletion only,2,4,0.9004375
+missing,strong,17,Insertion only,0,4,2.68676025
+missing,strong,17,Insertion only,1,4,2.54954175
+missing,strong,17,Insertion only,2,4,2.53484375
+missing,strong,17,EDR,0,4,0.00951025
+missing,strong,17,EDR,1,4,0.0087395
+missing,strong,17,EDR,2,4,0.0107605
+missing,strong,17,Combined,0,4,2.01805225
+missing,strong,17,Combined,1,4,2.00260425
+missing,strong,17,Combined,2,4,2.014448
+missing,strong,17,Discrete Fréchet,0,4,0.00729175
+missing,strong,17,Discrete Fréchet,1,4,0.0041355
+missing,strong,17,Discrete Fréchet,2,4,0.004125
+missing,strong,18,Deletion only,0,4,0.93222925
+missing,strong,18,Deletion only,1,4,0.9333125
+missing,strong,18,Deletion only,2,4,0.89164575
+missing,strong,18,Discrete Fréchet,0,4,0.00896875
+missing,strong,18,Discrete Fréchet,1,4,0.007875
+missing,strong,18,Discrete Fréchet,2,4,0.007646
+missing,strong,18,Insertion only,0,4,2.88480225
+missing,strong,18,Insertion only,1,4,2.652448
+missing,strong,18,Insertion only,2,4,2.78946875
+missing,strong,18,Combined,0,4,2.00848975
+missing,strong,18,Combined,1,4,2.045698
+missing,strong,18,Combined,2,4,2.04033325
+missing,strong,18,LCSS,0,4,0.00353125
+missing,strong,18,LCSS,1,4,0.0031355
+missing,strong,18,LCSS,2,4,0.00310425
+missing,strong,18,EDR,0,4,0.00586475
+missing,strong,18,EDR,1,4,0.00384375
+missing,strong,18,EDR,2,4,0.00373975
+missing,strong,19,LCSS,0,4,0.0035835
+missing,strong,19,LCSS,1,4,0.0031145
+missing,strong,19,LCSS,2,4,0.00310425
+missing,strong,19,Insertion only,0,4,2.70541675
+missing,strong,19,Insertion only,1,4,2.567948
+missing,strong,19,Insertion only,2,4,2.5246875
+missing,strong,19,EDR,0,4,0.01058325
+missing,strong,19,EDR,1,4,0.01035425
+missing,strong,19,EDR,2,4,0.010125
+missing,strong,19,Deletion only,0,4,0.9333125
+missing,strong,19,Deletion only,1,4,0.89260425
+missing,strong,19,Deletion only,2,4,0.89638525
+missing,strong,19,Combined,0,4,2.099625
+missing,strong,19,Combined,1,4,2.15630225
+missing,strong,19,Combined,2,4,2.1047605
+missing,strong,19,Discrete Fréchet,0,4,0.0081355
+missing,strong,19,Discrete Fréchet,1,4,0.00775
+missing,strong,19,Discrete Fréchet,2,4,0.00770825
+missing,strong,20,EDR,0,4,0.01079175
+missing,strong,20,EDR,1,4,0.01010425
+missing,strong,20,EDR,2,4,0.010125
+missing,strong,20,Deletion only,0,4,0.91146875
+missing,strong,20,Deletion only,1,4,0.90905225
+missing,strong,20,Deletion only,2,4,1.36242725
+missing,strong,20,Discrete Fréchet,0,4,0.006125
+missing,strong,20,Discrete Fréchet,1,4,0.00833325
+missing,strong,20,Discrete Fréchet,2,4,0.00814575
+missing,strong,20,LCSS,0,4,0.00360425
+missing,strong,20,LCSS,1,4,0.00316675
+missing,strong,20,LCSS,2,4,0.00311475
+missing,strong,20,Combined,0,4,2.1826875
+missing,strong,20,Combined,1,4,2.112573
+missing,strong,20,Combined,2,4,2.127125
+missing,strong,20,Insertion only,0,4,2.75415625
+missing,strong,20,Insertion only,1,4,2.682677
+missing,strong,20,Insertion only,2,4,2.65491675
+missing,strong,21,Deletion only,0,4,0.8865
+missing,strong,21,Deletion only,1,4,0.918573
+missing,strong,21,Deletion only,2,4,0.8998645
+missing,strong,21,Combined,0,4,2.1264375
+missing,strong,21,Combined,1,4,2.05096875
+missing,strong,21,Combined,2,4,2.04807275
+missing,strong,21,Insertion only,0,4,2.6833335
+missing,strong,21,Insertion only,1,4,2.629323
+missing,strong,21,Insertion only,2,4,2.810625
+missing,strong,21,EDR,0,4,0.01140625
+missing,strong,21,EDR,1,4,0.01079175
+missing,strong,21,EDR,2,4,0.01077075
+missing,strong,21,LCSS,0,4,0.0037395
+missing,strong,21,LCSS,1,4,0.003302
+missing,strong,21,LCSS,2,4,0.00327075
+missing,strong,21,Discrete Fréchet,0,4,0.0079895
+missing,strong,21,Discrete Fréchet,1,4,0.00763525
+missing,strong,21,Discrete Fréchet,2,4,0.00764575
+missing,strong,22,EDR,0,4,0.0104895
+missing,strong,22,EDR,1,4,0.0101355
+missing,strong,22,EDR,2,4,0.0101355
+missing,strong,22,Combined,0,4,2.05665625
+missing,strong,22,Combined,1,4,2.02727075
+missing,strong,22,Combined,2,4,2.0078855
+missing,strong,22,Discrete Fréchet,0,4,0.0083125
+missing,strong,22,Discrete Fréchet,1,4,0.00788525
+missing,strong,22,Discrete Fréchet,2,4,0.0076355
+missing,strong,22,Insertion only,0,4,2.56617725
+missing,strong,22,Insertion only,1,4,2.52585425
+missing,strong,22,Insertion only,2,4,2.5834375
+missing,strong,22,LCSS,0,4,0.003375
+missing,strong,22,LCSS,1,4,0.00301025
+missing,strong,22,LCSS,2,4,0.0030415
+missing,strong,22,Deletion only,0,4,0.897698
+missing,strong,22,Deletion only,1,4,0.947771
+missing,strong,22,Deletion only,2,4,0.95142725
+missing,strong,23,Insertion only,0,4,2.54457275
+missing,strong,23,Insertion only,1,4,2.49327075
+missing,strong,23,Insertion only,2,4,2.48383325
+missing,strong,23,Deletion only,0,4,0.900177
+missing,strong,23,Deletion only,1,4,0.92960425
+missing,strong,23,Deletion only,2,4,0.926229
+missing,strong,23,LCSS,0,4,0.00366675
+missing,strong,23,LCSS,1,4,0.00310425
+missing,strong,23,LCSS,2,4,0.00315625
+missing,strong,23,Discrete Fréchet,0,4,0.0093335
+missing,strong,23,Discrete Fréchet,1,4,0.007823
+missing,strong,23,Discrete Fréchet,2,4,0.00778125
+missing,strong,23,EDR,0,4,0.00557275
+missing,strong,23,EDR,1,4,0.009198
+missing,strong,23,EDR,2,4,0.010302
+missing,strong,23,Combined,0,4,2.1200625
+missing,strong,23,Combined,1,4,2.1028645
+missing,strong,23,Combined,2,4,2.1292395
+missing,strong,24,EDR,0,4,0.01052075
+missing,strong,24,EDR,1,4,0.01014575
+missing,strong,24,EDR,2,4,0.010125
+missing,strong,24,Insertion only,0,4,2.51776025
+missing,strong,24,Insertion only,1,4,2.5050625
+missing,strong,24,Insertion only,2,4,2.550323
+missing,strong,24,LCSS,0,4,0.00353125
+missing,strong,24,LCSS,1,4,0.00314575
+missing,strong,24,LCSS,2,4,0.00308325
+missing,strong,24,Combined,0,4,7.7336875
+missing,strong,24,Combined,1,4,3.036427
+missing,strong,24,Combined,2,4,2.817896
+missing,strong,24,Discrete Fréchet,0,4,0.0081355
+missing,strong,24,Discrete Fréchet,1,4,0.00896875
+missing,strong,24,Discrete Fréchet,2,4,0.004073
+missing,strong,24,Deletion only,0,4,0.90427075
+missing,strong,24,Deletion only,1,4,1.0063125
+missing,strong,24,Deletion only,2,4,0.9314895
+missing,strong,25,Combined,0,4,2.1246355
+missing,strong,25,Combined,1,4,2.22515625
+missing,strong,25,Combined,2,4,2.26673975
+missing,strong,25,EDR,0,4,0.005625
+missing,strong,25,EDR,1,4,0.0109375
+missing,strong,25,EDR,2,4,0.01013525
+missing,strong,25,Deletion only,0,4,0.96053125
+missing,strong,25,Deletion only,1,4,0.90039575
+missing,strong,25,Deletion only,2,4,0.9665105
+missing,strong,25,Insertion only,0,4,2.68997925
+missing,strong,25,Insertion only,1,4,2.7819375
+missing,strong,25,Insertion only,2,4,2.61978125
+missing,strong,25,Discrete Fréchet,0,4,0.00871875
+missing,strong,25,Discrete Fréchet,1,4,0.00820825
+missing,strong,25,Discrete Fréchet,2,4,0.01711475
+missing,strong,25,LCSS,0,4,0.0035
+missing,strong,25,LCSS,1,4,0.003073
+missing,strong,25,LCSS,2,4,0.003021
+missing,strong,26,Discrete Fréchet,0,4,0.00535425
+missing,strong,26,Discrete Fréchet,1,4,0.00403125
+missing,strong,26,Discrete Fréchet,2,4,0.003979
+missing,strong,26,Deletion only,0,4,0.916604
+missing,strong,26,Deletion only,1,4,0.92958325
+missing,strong,26,Deletion only,2,4,0.93196875
+missing,strong,26,EDR,0,4,0.010823
+missing,strong,26,EDR,1,4,0.0105105
+missing,strong,26,EDR,2,4,0.01039575
+missing,strong,26,Combined,0,4,2.094771
+missing,strong,26,Combined,1,4,2.119604
+missing,strong,26,Combined,2,4,2.1529895
+missing,strong,26,LCSS,0,4,0.0037085
+missing,strong,26,LCSS,1,4,0.00320825
+missing,strong,26,LCSS,2,4,0.0036875
+missing,strong,26,Insertion only,0,4,2.62083325
+missing,strong,26,Insertion only,1,4,2.6065835
+missing,strong,26,Insertion only,2,4,2.5292915
+missing,strong,27,Deletion only,0,4,0.89710425
+missing,strong,27,Deletion only,1,4,0.95690625
+missing,strong,27,Deletion only,2,4,0.93825
+missing,strong,27,LCSS,0,4,0.0049895
+missing,strong,27,LCSS,1,4,0.00305225
+missing,strong,27,LCSS,2,4,0.00303125
+missing,strong,27,Insertion only,0,4,2.72197925
+missing,strong,27,Insertion only,1,4,2.7388855
+missing,strong,27,Insertion only,2,4,2.754802
+missing,strong,27,EDR,0,4,0.01084375
+missing,strong,27,EDR,1,4,0.010323
+missing,strong,27,EDR,2,4,0.01010425
+missing,strong,27,Discrete Fréchet,0,4,0.00557275
+missing,strong,27,Discrete Fréchet,1,4,0.00715625
+missing,strong,27,Discrete Fréchet,2,4,0.008125
+missing,strong,27,Combined,0,4,2.18415625
+missing,strong,27,Combined,1,4,2.62884375
+missing,strong,27,Combined,2,4,2.319552
+missing,strong,28,LCSS,0,4,0.00359375
+missing,strong,28,LCSS,1,4,0.0030835
+missing,strong,28,LCSS,2,4,0.00302075
+missing,strong,28,Discrete Fréchet,0,4,0.00825
+missing,strong,28,Discrete Fréchet,1,4,0.00789575
+missing,strong,28,Discrete Fréchet,2,4,0.00790625
+missing,strong,28,Deletion only,0,4,0.953771
+missing,strong,28,Deletion only,1,4,0.91501025
+missing,strong,28,Deletion only,2,4,0.887573
+missing,strong,28,EDR,0,4,0.0055835
+missing,strong,28,EDR,1,4,0.00353125
+missing,strong,28,EDR,2,4,0.01009375
+missing,strong,28,Insertion only,0,4,2.48525
+missing,strong,28,Insertion only,1,4,2.45659375
+missing,strong,28,Insertion only,2,4,2.48715625
+missing,strong,28,Combined,0,4,2.1274895
+missing,strong,28,Combined,1,4,2.1056875
+missing,strong,28,Combined,2,4,2.11734375
+missing,strong,29,Insertion only,0,4,2.764
+missing,strong,29,Insertion only,1,4,2.784927
+missing,strong,29,Insertion only,2,4,2.84109375
+missing,strong,29,Discrete Fréchet,0,4,0.004375
+missing,strong,29,Discrete Fréchet,1,4,0.00673975
+missing,strong,29,Discrete Fréchet,2,4,0.00765625
+missing,strong,29,Deletion only,0,4,0.89684375
+missing,strong,29,Deletion only,1,4,0.98316675
+missing,strong,29,Deletion only,2,4,0.9044895
+missing,strong,29,EDR,0,4,0.010677
+missing,strong,29,EDR,1,4,0.01046875
+missing,strong,29,EDR,2,4,0.010479
+missing,strong,29,Combined,0,4,2.17740625
+missing,strong,29,Combined,1,4,2.23394775
+missing,strong,29,Combined,2,4,2.15295825
+missing,strong,29,LCSS,0,4,0.0034895
+missing,strong,29,LCSS,1,4,0.00305225
+missing,strong,29,LCSS,2,4,0.0030625
+missing,strong,30,LCSS,0,4,0.00336475
+missing,strong,30,LCSS,1,4,0.00305225
+missing,strong,30,LCSS,2,4,0.003
+missing,strong,30,Insertion only,0,4,2.741646
+missing,strong,30,Insertion only,1,4,2.79177075
+missing,strong,30,Insertion only,2,4,2.75684375
+missing,strong,30,Deletion only,0,4,0.89686475
+missing,strong,30,Deletion only,1,4,0.90086475
+missing,strong,30,Deletion only,2,4,0.90160425
+missing,strong,30,EDR,0,4,0.01228125
+missing,strong,30,EDR,1,4,0.010125
+missing,strong,30,EDR,2,4,0.01010425
+missing,strong,30,Combined,0,4,2.1639895
+missing,strong,30,Combined,1,4,2.2487915
+missing,strong,30,Combined,2,4,2.33976025
+missing,strong,30,Discrete Fréchet,0,4,0.0081875
+missing,strong,30,Discrete Fréchet,1,4,0.0076875
+missing,strong,30,Discrete Fréchet,2,4,0.0076665
+missing,strong,31,Combined,0,4,2.02785425
+missing,strong,31,Combined,1,4,2.08530225
+missing,strong,31,Combined,2,4,2.01389575
+missing,strong,31,LCSS,0,4,0.00365625
+missing,strong,31,LCSS,1,4,0.00315625
+missing,strong,31,LCSS,2,4,0.003125
+missing,strong,31,Discrete Fréchet,0,4,0.008177
+missing,strong,31,Discrete Fréchet,1,4,0.007979
+missing,strong,31,Discrete Fréchet,2,4,0.00765625
+missing,strong,31,Deletion only,0,4,0.918625
+missing,strong,31,Deletion only,1,4,0.953427
+missing,strong,31,Deletion only,2,4,0.9596355
+missing,strong,31,EDR,0,4,0.0109375
+missing,strong,31,EDR,1,4,0.01004175
+missing,strong,31,EDR,2,4,0.01010425
+missing,strong,31,Insertion only,0,4,2.61523975
+missing,strong,31,Insertion only,1,4,2.62083325
+missing,strong,31,Insertion only,2,4,2.6269895
+missing,strong,32,Discrete Fréchet,0,4,0.00813525
+missing,strong,32,Discrete Fréchet,1,4,0.00769775
+missing,strong,32,Discrete Fréchet,2,4,0.007677
+missing,strong,32,LCSS,0,4,0.0046355
+missing,strong,32,LCSS,1,4,0.003052
+missing,strong,32,LCSS,2,4,0.00304175
+missing,strong,32,Deletion only,0,4,0.9136355
+missing,strong,32,Deletion only,1,4,0.902
+missing,strong,32,Deletion only,2,4,0.97308325
+missing,strong,32,Combined,0,4,2.0818125
+missing,strong,32,Combined,1,4,2.06872925
+missing,strong,32,Combined,2,4,2.042552
+missing,strong,32,EDR,0,4,0.010802
+missing,strong,32,EDR,1,4,0.010323
+missing,strong,32,EDR,2,4,0.01033325
+missing,strong,32,Insertion only,0,4,2.559604
+missing,strong,32,Insertion only,1,4,2.61075
+missing,strong,32,Insertion only,2,4,2.65411475
+missing,strong,33,Discrete Fréchet,0,4,0.00809375
+missing,strong,33,Discrete Fréchet,1,4,0.00771875
+missing,strong,33,Discrete Fréchet,2,4,0.007677
+missing,strong,33,Insertion only,0,4,2.87160425
+missing,strong,33,Insertion only,1,4,2.70988525
+missing,strong,33,Insertion only,2,4,2.71903125
+missing,strong,33,Combined,0,4,2.12915625
+missing,strong,33,Combined,1,4,2.100552
+missing,strong,33,Combined,2,4,2.07769775
+missing,strong,33,EDR,0,4,0.0108125
+missing,strong,33,EDR,1,4,0.01025
+missing,strong,33,EDR,2,4,0.01008325
+missing,strong,33,LCSS,0,4,0.0045
+missing,strong,33,LCSS,1,4,0.0031145
+missing,strong,33,LCSS,2,4,0.0031145
+missing,strong,33,Deletion only,0,4,0.95264575
+missing,strong,33,Deletion only,1,4,0.93308325
+missing,strong,33,Deletion only,2,4,0.9787605
+missing,strong,34,Combined,0,4,2.3565415
+missing,strong,34,Combined,1,4,2.1219375
+missing,strong,34,Combined,2,4,2.08548975
+missing,strong,34,Discrete Fréchet,0,4,0.00533325
+missing,strong,34,Discrete Fréchet,1,4,0.0040625
+missing,strong,34,Discrete Fréchet,2,4,0.00584375
+missing,strong,34,LCSS,0,4,0.003354
+missing,strong,34,LCSS,1,4,0.00303125
+missing,strong,34,LCSS,2,4,0.00301025
+missing,strong,34,Deletion only,0,4,0.9474375
+missing,strong,34,Deletion only,1,4,0.9328125
+missing,strong,34,Deletion only,2,4,0.912552
+missing,strong,34,EDR,0,4,0.01052075
+missing,strong,34,EDR,1,4,0.01014575
+missing,strong,34,EDR,2,4,0.01010425
+missing,strong,34,Insertion only,0,4,2.75709375
+missing,strong,34,Insertion only,1,4,2.6595835
+missing,strong,34,Insertion only,2,4,2.66644775
+missing,strong,35,Discrete Fréchet,0,4,0.008479
+missing,strong,35,Discrete Fréchet,1,4,0.00785425
+missing,strong,35,Discrete Fréchet,2,4,0.00784375
+missing,strong,35,LCSS,0,4,0.0035625
+missing,strong,35,LCSS,1,4,0.00321875
+missing,strong,35,LCSS,2,4,0.0032915
+missing,strong,35,Insertion only,0,4,2.5896355
+missing,strong,35,Insertion only,1,4,2.57873975
+missing,strong,35,Insertion only,2,4,2.5435415
+missing,strong,35,Combined,0,4,2.05477075
+missing,strong,35,Combined,1,4,2.112698
+missing,strong,35,Combined,2,4,2.044177
+missing,strong,35,Deletion only,0,4,0.89322925
+missing,strong,35,Deletion only,1,4,0.93404175
+missing,strong,35,Deletion only,2,4,0.94871875
+missing,strong,35,EDR,0,4,0.01052075
+missing,strong,35,EDR,1,4,0.01010425
+missing,strong,35,EDR,2,4,0.01014575
+missing,strong,36,Insertion only,0,4,2.6332395
+missing,strong,36,Insertion only,1,4,2.73434375
+missing,strong,36,Insertion only,2,4,2.67639575
+missing,strong,36,Deletion only,0,4,0.92453125
+missing,strong,36,Deletion only,1,4,0.9088335
+missing,strong,36,Deletion only,2,4,0.9142085
+missing,strong,36,LCSS,0,4,0.00466675
+missing,strong,36,LCSS,1,4,0.0032605
+missing,strong,36,LCSS,2,4,0.02055225
+missing,strong,36,Discrete Fréchet,0,4,0.00889575
+missing,strong,36,Discrete Fréchet,1,4,0.00751025
+missing,strong,36,Discrete Fréchet,2,4,0.00766675
+missing,strong,36,Combined,0,4,2.09213525
+missing,strong,36,Combined,1,4,2.155771
+missing,strong,36,Combined,2,4,2.06535425
+missing,strong,36,EDR,0,4,0.0107605
+missing,strong,36,EDR,1,4,0.01038525
+missing,strong,36,EDR,2,4,0.01015625
+missing,strong,37,LCSS,0,4,0.00490625
+missing,strong,37,LCSS,1,4,0.00313525
+missing,strong,37,LCSS,2,4,0.00310425
+missing,strong,37,Discrete Fréchet,0,4,0.009198
+missing,strong,37,Discrete Fréchet,1,4,0.00790625
+missing,strong,37,Discrete Fréchet,2,4,0.007677
+missing,strong,37,EDR,0,4,0.01095825
+missing,strong,37,EDR,1,4,0.01275
+missing,strong,37,EDR,2,4,0.010802
+missing,strong,37,Deletion only,0,4,0.90197925
+missing,strong,37,Deletion only,1,4,0.92128125
+missing,strong,37,Deletion only,2,4,0.90040625
+missing,strong,37,Insertion only,0,4,2.523698
+missing,strong,37,Insertion only,1,4,2.5941665
+missing,strong,37,Insertion only,2,4,2.5586875
+missing,strong,37,Combined,0,4,1.9974895
+missing,strong,37,Combined,1,4,2.0248125
+missing,strong,37,Combined,2,4,1.9875415
+missing,strong,38,Discrete Fréchet,0,4,0.0067605
+missing,strong,38,Discrete Fréchet,1,4,0.00419775
+missing,strong,38,Discrete Fréchet,2,4,0.0041355
+missing,strong,38,LCSS,0,4,0.00466675
+missing,strong,38,LCSS,1,4,0.0031875
+missing,strong,38,LCSS,2,4,0.003177
+missing,strong,38,Deletion only,0,4,0.91398975
+missing,strong,38,Deletion only,1,4,0.8822605
+missing,strong,38,Deletion only,2,4,0.899948
+missing,strong,38,Insertion only,0,4,2.54195825
+missing,strong,38,Insertion only,1,4,2.5544585
+missing,strong,38,Insertion only,2,4,2.63059375
+missing,strong,38,Combined,0,4,2.05726025
+missing,strong,38,Combined,1,4,2.060354
+missing,strong,38,Combined,2,4,2.0812395
+missing,strong,38,EDR,0,4,0.01053125
+missing,strong,38,EDR,1,4,0.00997925
+missing,strong,38,EDR,2,4,0.01010425
+missing,strong,39,Discrete Fréchet,0,4,0.0079895
+missing,strong,39,Discrete Fréchet,1,4,0.00775
+missing,strong,39,Discrete Fréchet,2,4,0.00765625
+missing,strong,39,Deletion only,0,4,0.92215625
+missing,strong,39,Deletion only,1,4,0.8998125
+missing,strong,39,Deletion only,2,4,0.8983645
+missing,strong,39,LCSS,0,4,0.00476025
+missing,strong,39,LCSS,1,4,0.0032085
+missing,strong,39,LCSS,2,4,0.003125
+missing,strong,39,EDR,0,4,0.00817725
+missing,strong,39,EDR,1,4,0.0036875
+missing,strong,39,EDR,2,4,0.003625
+missing,strong,39,Insertion only,0,4,2.526875
+missing,strong,39,Insertion only,1,4,2.5267395
+missing,strong,39,Insertion only,2,4,2.5459375
+missing,strong,39,Combined,0,4,2.1274895
+missing,strong,39,Combined,1,4,2.10875
+missing,strong,39,Combined,2,4,2.08297925
+mixed,mild,0,Combined,0,4,2.70589575
+mixed,mild,0,Combined,1,4,2.68934375
+mixed,mild,0,Combined,2,4,2.8280625
+mixed,mild,0,Insertion only,0,4,5.71571875
+mixed,mild,0,Insertion only,1,4,5.608823
+mixed,mild,0,Insertion only,2,4,5.67723975
+mixed,mild,0,Deletion only,0,4,1.27661475
+mixed,mild,0,Deletion only,1,4,1.25671875
+mixed,mild,0,Deletion only,2,4,1.40703125
+mixed,mild,0,Discrete Fréchet,0,4,0.01303125
+mixed,mild,0,Discrete Fréchet,1,4,0.010677
+mixed,mild,0,Discrete Fréchet,2,4,0.0107085
+mixed,mild,0,EDR,0,4,0.0150415
+mixed,mild,0,EDR,1,4,0.01429175
+mixed,mild,0,EDR,2,4,0.01459375
+mixed,mild,0,LCSS,0,4,0.005125
+mixed,mild,0,LCSS,1,4,0.004396
+mixed,mild,0,LCSS,2,4,0.00438525
+mixed,mild,1,Discrete Fréchet,0,4,0.011375
+mixed,mild,1,Discrete Fréchet,1,4,0.010875
+mixed,mild,1,Discrete Fréchet,2,4,0.0108855
+mixed,mild,1,Insertion only,0,4,6.738
+mixed,mild,1,Insertion only,1,4,6.60766675
+mixed,mild,1,Insertion only,2,4,9.69234375
+mixed,mild,1,Deletion only,0,4,1.3025
+mixed,mild,1,Deletion only,1,4,1.4763125
+mixed,mild,1,Deletion only,2,4,1.2735
+mixed,mild,1,Combined,0,4,2.55134375
+mixed,mild,1,Combined,1,4,2.67476025
+mixed,mild,1,Combined,2,4,2.59495825
+mixed,mild,1,EDR,0,4,0.015073
+mixed,mild,1,EDR,1,4,0.015125
+mixed,mild,1,EDR,2,4,0.01458325
+mixed,mild,1,LCSS,0,4,0.004552
+mixed,mild,1,LCSS,1,4,0.0043645
+mixed,mild,1,LCSS,2,4,0.004375
+mixed,mild,2,EDR,0,4,0.01539575
+mixed,mild,2,EDR,1,4,0.01509375
+mixed,mild,2,EDR,2,4,0.01503125
+mixed,mild,2,Insertion only,0,4,5.66577075
+mixed,mild,2,Insertion only,1,4,5.5944375
+mixed,mild,2,Insertion only,2,4,5.77827075
+mixed,mild,2,Discrete Fréchet,0,4,0.01135425
+mixed,mild,2,Discrete Fréchet,1,4,0.005604
+mixed,mild,2,Discrete Fréchet,2,4,0.00558325
+mixed,mild,2,LCSS,0,4,0.00840625
+mixed,mild,2,LCSS,1,4,0.0040625
+mixed,mild,2,LCSS,2,4,0.009021
+mixed,mild,2,Deletion only,0,4,1.28557275
+mixed,mild,2,Deletion only,1,4,1.256573
+mixed,mild,2,Deletion only,2,4,1.27359375
+mixed,mild,2,Combined,0,4,2.59966675
+mixed,mild,2,Combined,1,4,2.481948
+mixed,mild,2,Combined,2,4,2.53575
+mixed,mild,3,Discrete Fréchet,0,4,0.01142725
+mixed,mild,3,Discrete Fréchet,1,4,0.01091675
+mixed,mild,3,Discrete Fréchet,2,4,0.01089575
+mixed,mild,3,Deletion only,0,4,1.243896
+mixed,mild,3,Deletion only,1,4,1.25833325
+mixed,mild,3,Deletion only,2,4,1.349604
+mixed,mild,3,LCSS,0,4,0.00478125
+mixed,mild,3,LCSS,1,4,0.00415625
+mixed,mild,3,LCSS,2,4,0.00410425
+mixed,mild,3,Insertion only,0,4,5.83603125
+mixed,mild,3,Insertion only,1,4,6.15803125
+mixed,mild,3,Insertion only,2,4,5.975823
+mixed,mild,3,EDR,0,4,0.01460425
+mixed,mild,3,EDR,1,4,0.010552
+mixed,mild,3,EDR,2,4,0.01465625
+mixed,mild,3,Combined,0,4,2.6755
+mixed,mild,3,Combined,1,4,2.59725
+mixed,mild,3,Combined,2,4,2.61726025
+mixed,mild,4,Insertion only,0,4,5.37533325
+mixed,mild,4,Insertion only,1,4,5.28830225
+mixed,mild,4,Insertion only,2,4,5.3872605
+mixed,mild,4,EDR,0,4,0.01473975
+mixed,mild,4,EDR,1,4,0.01416675
+mixed,mild,4,EDR,2,4,0.0141875
+mixed,mild,4,Deletion only,0,4,1.25777075
+mixed,mild,4,Deletion only,1,4,1.3126875
+mixed,mild,4,Deletion only,2,4,1.23366675
+mixed,mild,4,Combined,0,4,2.56373975
+mixed,mild,4,Combined,1,4,2.54603125
+mixed,mild,4,Combined,2,4,2.58472925
+mixed,mild,4,Discrete Fréchet,0,4,0.01146875
+mixed,mild,4,Discrete Fréchet,1,4,0.010823
+mixed,mild,4,Discrete Fréchet,2,4,0.01064575
+mixed,mild,4,LCSS,0,4,0.0052085
+mixed,mild,4,LCSS,1,4,0.0041145
+mixed,mild,4,LCSS,2,4,0.00415625
+mixed,mild,5,Combined,0,4,2.5837915
+mixed,mild,5,Combined,1,4,2.59259375
+mixed,mild,5,Combined,2,4,2.67197925
+mixed,mild,5,Insertion only,0,4,5.58778125
+mixed,mild,5,Insertion only,1,4,5.5782395
+mixed,mild,5,Insertion only,2,4,5.63272925
+mixed,mild,5,LCSS,0,4,0.00461475
+mixed,mild,5,LCSS,1,4,0.00409375
+mixed,mild,5,LCSS,2,4,0.0040625
+mixed,mild,5,Deletion only,0,4,1.64070825
+mixed,mild,5,Deletion only,1,4,1.3124895
+mixed,mild,5,Deletion only,2,4,1.34828125
+mixed,mild,5,EDR,0,4,0.0129585
+mixed,mild,5,EDR,1,4,0.014573
+mixed,mild,5,EDR,2,4,0.01440625
+mixed,mild,5,Discrete Fréchet,0,4,0.0089585
+mixed,mild,5,Discrete Fréchet,1,4,0.00566675
+mixed,mild,5,Discrete Fréchet,2,4,0.0081875
+mixed,mild,6,Insertion only,0,4,7.005625
+mixed,mild,6,Insertion only,1,4,8.28975
+mixed,mild,6,Insertion only,2,4,6.363396
+mixed,mild,6,Deletion only,0,4,1.22997925
+mixed,mild,6,Deletion only,1,4,1.3385105
+mixed,mild,6,Deletion only,2,4,1.24678125
+mixed,mild,6,EDR,0,4,0.0163125
+mixed,mild,6,EDR,1,4,0.0141355
+mixed,mild,6,EDR,2,4,0.0141875
+mixed,mild,6,Combined,0,4,2.604875
+mixed,mild,6,Combined,1,4,2.60802075
+mixed,mild,6,Combined,2,4,2.54595825
+mixed,mild,6,LCSS,0,4,0.00467725
+mixed,mild,6,LCSS,1,4,0.004146
+mixed,mild,6,LCSS,2,4,0.00411475
+mixed,mild,6,Discrete Fréchet,0,4,0.01129175
+mixed,mild,6,Discrete Fréchet,1,4,0.01090625
+mixed,mild,6,Discrete Fréchet,2,4,0.0093335
+mixed,mild,7,Combined,0,4,2.557323
+mixed,mild,7,Combined,1,4,2.6444375
+mixed,mild,7,Combined,2,4,2.802625
+mixed,mild,7,LCSS,0,4,0.00465625
+mixed,mild,7,LCSS,1,4,0.00415625
+mixed,mild,7,LCSS,2,4,0.00410425
+mixed,mild,7,Insertion only,0,4,5.41029175
+mixed,mild,7,Insertion only,1,4,5.49508325
+mixed,mild,7,Insertion only,2,4,5.50616675
+mixed,mild,7,Deletion only,0,4,1.26196875
+mixed,mild,7,Deletion only,1,4,1.23539575
+mixed,mild,7,Deletion only,2,4,1.27696875
+mixed,mild,7,Discrete Fréchet,0,4,0.0114165
+mixed,mild,7,Discrete Fréchet,1,4,0.0108855
+mixed,mild,7,Discrete Fréchet,2,4,0.0109895
+mixed,mild,7,EDR,0,4,0.01672925
+mixed,mild,7,EDR,1,4,0.004948
+mixed,mild,7,EDR,2,4,0.01305225
+mixed,mild,8,Insertion only,0,4,5.369698
+mixed,mild,8,Insertion only,1,4,6.26966675
+mixed,mild,8,Insertion only,2,4,5.50139575
+mixed,mild,8,Discrete Fréchet,0,4,0.01109375
+mixed,mild,8,Discrete Fréchet,1,4,0.018125
+mixed,mild,8,Discrete Fréchet,2,4,0.01079175
+mixed,mild,8,EDR,0,4,0.01346875
+mixed,mild,8,EDR,1,4,0.0142605
+mixed,mild,8,EDR,2,4,0.01416675
+mixed,mild,8,Deletion only,0,4,1.264427
+mixed,mild,8,Deletion only,1,4,1.24716675
+mixed,mild,8,Deletion only,2,4,1.2705415
+mixed,mild,8,Combined,0,4,2.61166675
+mixed,mild,8,Combined,1,4,2.61626025
+mixed,mild,8,Combined,2,4,2.6863645
+mixed,mild,8,LCSS,0,4,0.00447925
+mixed,mild,8,LCSS,1,4,0.004073
+mixed,mild,8,LCSS,2,4,0.004052
+mixed,mild,9,Deletion only,0,4,1.280948
+mixed,mild,9,Deletion only,1,4,1.29292725
+mixed,mild,9,Deletion only,2,4,1.350302
+mixed,mild,9,LCSS,0,4,0.00442725
+mixed,mild,9,LCSS,1,4,0.0040105
+mixed,mild,9,LCSS,2,4,0.00398975
+mixed,mild,9,Discrete Fréchet,0,4,0.01096875
+mixed,mild,9,Discrete Fréchet,1,4,0.01065625
+mixed,mild,9,Discrete Fréchet,2,4,0.010677
+mixed,mild,9,EDR,0,4,0.01421875
+mixed,mild,9,EDR,1,4,0.01414575
+mixed,mild,9,EDR,2,4,0.01416675
+mixed,mild,9,Combined,0,4,2.63479175
+mixed,mild,9,Combined,1,4,2.65214575
+mixed,mild,9,Combined,2,4,2.60497925
+mixed,mild,9,Insertion only,0,4,5.513
+mixed,mild,9,Insertion only,1,4,5.48442725
+mixed,mild,9,Insertion only,2,4,5.56184375
+mixed,mild,10,Combined,0,4,2.62803125
+mixed,mild,10,Combined,1,4,2.76221875
+mixed,mild,10,Combined,2,4,2.8541875
+mixed,mild,10,Discrete Fréchet,0,4,0.01183325
+mixed,mild,10,Discrete Fréchet,1,4,0.01116675
+mixed,mild,10,Discrete Fréchet,2,4,0.01102075
+mixed,mild,10,LCSS,0,4,0.004625
+mixed,mild,10,LCSS,1,4,0.00452075
+mixed,mild,10,LCSS,2,4,0.0077915
+mixed,mild,10,EDR,0,4,0.00678125
+mixed,mild,10,EDR,1,4,0.01357275
+mixed,mild,10,EDR,2,4,0.01617725
+mixed,mild,10,Insertion only,0,4,5.758896
+mixed,mild,10,Insertion only,1,4,5.73435425
+mixed,mild,10,Insertion only,2,4,5.6817605
+mixed,mild,10,Deletion only,0,4,1.28559375
+mixed,mild,10,Deletion only,1,4,1.214427
+mixed,mild,10,Deletion only,2,4,1.282979
+mixed,mild,11,Insertion only,0,4,6.30446875
+mixed,mild,11,Insertion only,1,4,6.29523975
+mixed,mild,11,Insertion only,2,4,6.37046875
+mixed,mild,11,Combined,0,4,2.5316665
+mixed,mild,11,Combined,1,4,2.609771
+mixed,mild,11,Combined,2,4,2.581948
+mixed,mild,11,Discrete Fréchet,0,4,0.012552
+mixed,mild,11,Discrete Fréchet,1,4,0.011198
+mixed,mild,11,Discrete Fréchet,2,4,0.01136475
+mixed,mild,11,Deletion only,0,4,1.2796875
+mixed,mild,11,Deletion only,1,4,1.27097925
+mixed,mild,11,Deletion only,2,4,1.36659375
+mixed,mild,11,EDR,0,4,0.01503125
+mixed,mild,11,EDR,1,4,0.013323
+mixed,mild,11,EDR,2,4,0.0148125
+mixed,mild,11,LCSS,0,4,0.004677
+mixed,mild,11,LCSS,1,4,0.00415625
+mixed,mild,11,LCSS,2,4,0.00428125
+mixed,mild,12,Deletion only,0,4,1.285729
+mixed,mild,12,Deletion only,1,4,1.23138525
+mixed,mild,12,Deletion only,2,4,1.289177
+mixed,mild,12,Discrete Fréchet,0,4,0.01163525
+mixed,mild,12,Discrete Fréchet,1,4,0.01084375
+mixed,mild,12,Discrete Fréchet,2,4,0.0109585
+mixed,mild,12,EDR,0,4,0.01496875
+mixed,mild,12,EDR,1,4,0.014177
+mixed,mild,12,EDR,2,4,0.01414575
+mixed,mild,12,LCSS,0,4,0.0044375
+mixed,mild,12,LCSS,1,4,0.00410425
+mixed,mild,12,LCSS,2,4,0.00409375
+mixed,mild,12,Combined,0,4,2.597073
+mixed,mild,12,Combined,1,4,2.586073
+mixed,mild,12,Combined,2,4,2.53527075
+mixed,mild,12,Insertion only,0,4,5.88972925
+mixed,mild,12,Insertion only,1,4,5.894177
+mixed,mild,12,Insertion only,2,4,5.86191675
+mixed,mild,13,Insertion only,0,4,5.71310425
+mixed,mild,13,Insertion only,1,4,5.75253125
+mixed,mild,13,Insertion only,2,4,5.913521
+mixed,mild,13,EDR,0,4,0.014448
+mixed,mild,13,EDR,1,4,0.01415625
+mixed,mild,13,EDR,2,4,0.01415625
+mixed,mild,13,LCSS,0,4,0.00439575
+mixed,mild,13,LCSS,1,4,0.00403125
+mixed,mild,13,LCSS,2,4,0.0039895
+mixed,mild,13,Combined,0,4,2.7611145
+mixed,mild,13,Combined,1,4,2.64104175
+mixed,mild,13,Combined,2,4,2.634177
+mixed,mild,13,Discrete Fréchet,0,4,0.01140625
+mixed,mild,13,Discrete Fréchet,1,4,0.010875
+mixed,mild,13,Discrete Fréchet,2,4,0.01089575
+mixed,mild,13,Deletion only,0,4,1.2775835
+mixed,mild,13,Deletion only,1,4,1.30920825
+mixed,mild,13,Deletion only,2,4,1.3024585
+mixed,mild,14,Combined,0,4,2.67589575
+mixed,mild,14,Combined,1,4,2.577479
+mixed,mild,14,Combined,2,4,2.605948
+mixed,mild,14,LCSS,0,4,0.0045
+mixed,mild,14,LCSS,1,4,0.004
+mixed,mild,14,LCSS,2,4,0.00397925
+mixed,mild,14,Deletion only,0,4,1.30796875
+mixed,mild,14,Deletion only,1,4,1.248177
+mixed,mild,14,Deletion only,2,4,1.247177
+mixed,mild,14,Discrete Fréchet,0,4,0.01101025
+mixed,mild,14,Discrete Fréchet,1,4,0.010698
+mixed,mild,14,Discrete Fréchet,2,4,0.01066675
+mixed,mild,14,Insertion only,0,4,5.38025
+mixed,mild,14,Insertion only,1,4,5.6612395
+mixed,mild,14,Insertion only,2,4,5.51940625
+mixed,mild,14,EDR,0,4,0.014698
+mixed,mild,14,EDR,1,4,0.01390625
+mixed,mild,14,EDR,2,4,0.01490625
+mixed,mild,15,Insertion only,0,4,5.151073
+mixed,mild,15,Insertion only,1,4,5.199948
+mixed,mild,15,Insertion only,2,4,5.19823975
+mixed,mild,15,Combined,0,4,2.57591675
+mixed,mild,15,Combined,1,4,2.59728125
+mixed,mild,15,Combined,2,4,2.520323
+mixed,mild,15,LCSS,0,4,0.00513525
+mixed,mild,15,LCSS,1,4,0.00434375
+mixed,mild,15,LCSS,2,4,0.0043125
+mixed,mild,15,Deletion only,0,4,1.3411355
+mixed,mild,15,Deletion only,1,4,1.25302075
+mixed,mild,15,Deletion only,2,4,1.33772925
+mixed,mild,15,Discrete Fréchet,0,4,0.00827075
+mixed,mild,15,Discrete Fréchet,1,4,0.011573
+mixed,mild,15,Discrete Fréchet,2,4,0.01133325
+mixed,mild,15,EDR,0,4,0.0108125
+mixed,mild,15,EDR,1,4,0.014427
+mixed,mild,15,EDR,2,4,0.0144585
+mixed,mild,16,LCSS,0,4,0.0045625
+mixed,mild,16,LCSS,1,4,0.0041355
+mixed,mild,16,LCSS,2,4,0.0041145
+mixed,mild,16,Insertion only,0,4,5.9831145
+mixed,mild,16,Insertion only,1,4,5.80920825
+mixed,mild,16,Insertion only,2,4,5.7074375
+mixed,mild,16,Combined,0,4,2.72657275
+mixed,mild,16,Combined,1,4,2.58434375
+mixed,mild,16,Combined,2,4,2.58034375
+mixed,mild,16,EDR,0,4,0.01489575
+mixed,mild,16,EDR,1,4,0.014198
+mixed,mild,16,EDR,2,4,0.01658325
+mixed,mild,16,Discrete Fréchet,0,4,0.011354
+mixed,mild,16,Discrete Fréchet,1,4,0.01078125
+mixed,mild,16,Discrete Fréchet,2,4,0.010677
+mixed,mild,16,Deletion only,0,4,1.28154175
+mixed,mild,16,Deletion only,1,4,1.33730225
+mixed,mild,16,Deletion only,2,4,1.37615625
+mixed,mild,17,LCSS,0,4,0.0048125
+mixed,mild,17,LCSS,1,4,0.00428125
+mixed,mild,17,LCSS,2,4,0.00459375
+mixed,mild,17,Deletion only,0,4,1.3047395
+mixed,mild,17,Deletion only,1,4,1.26679175
+mixed,mild,17,Deletion only,2,4,1.299271
+mixed,mild,17,Insertion only,0,4,7.46302075
+mixed,mild,17,Insertion only,1,4,7.4922605
+mixed,mild,17,Insertion only,2,4,7.54938525
+mixed,mild,17,EDR,0,4,0.01453125
+mixed,mild,17,EDR,1,4,0.014198
+mixed,mild,17,EDR,2,4,0.014177
+mixed,mild,17,Combined,0,4,2.74903125
+mixed,mild,17,Combined,1,4,2.5168645
+mixed,mild,17,Combined,2,4,2.5367915
+mixed,mild,17,Discrete Fréchet,0,4,0.01115625
+mixed,mild,17,Discrete Fréchet,1,4,0.01092725
+mixed,mild,17,Discrete Fréchet,2,4,0.01084375
+mixed,mild,18,Deletion only,0,4,1.2698855
+mixed,mild,18,Deletion only,1,4,1.26117725
+mixed,mild,18,Deletion only,2,4,1.26120825
+mixed,mild,18,Discrete Fréchet,0,4,0.02040625
+mixed,mild,18,Discrete Fréchet,1,4,0.01127075
+mixed,mild,18,Discrete Fréchet,2,4,0.011
+mixed,mild,18,Insertion only,0,4,6.541646
+mixed,mild,18,Insertion only,1,4,15.1323335
+mixed,mild,18,Insertion only,2,4,8.36559375
+mixed,mild,18,Combined,0,4,2.56191675
+mixed,mild,18,Combined,1,4,2.5620835
+mixed,mild,18,Combined,2,4,2.6049895
+mixed,mild,18,LCSS,0,4,0.0045
+mixed,mild,18,LCSS,1,4,0.00395825
+mixed,mild,18,LCSS,2,4,0.003948
+mixed,mild,18,EDR,0,4,0.01508325
+mixed,mild,18,EDR,1,4,0.014177
+mixed,mild,18,EDR,2,4,0.01414575
+mixed,mild,19,LCSS,0,4,0.004427
+mixed,mild,19,LCSS,1,4,0.004052
+mixed,mild,19,LCSS,2,4,0.0039895
+mixed,mild,19,Insertion only,0,4,5.75721875
+mixed,mild,19,Insertion only,1,4,6.97377075
+mixed,mild,19,Insertion only,2,4,6.305927
+mixed,mild,19,EDR,0,4,0.0138125
+mixed,mild,19,EDR,1,4,0.01503125
+mixed,mild,19,EDR,2,4,0.01505225
+mixed,mild,19,Deletion only,0,4,1.2466145
+mixed,mild,19,Deletion only,1,4,1.2700625
+mixed,mild,19,Deletion only,2,4,1.236177
+mixed,mild,19,Combined,0,4,2.558677
+mixed,mild,19,Combined,1,4,2.59321875
+mixed,mild,19,Combined,2,4,2.64914575
+mixed,mild,19,Discrete Fréchet,0,4,0.01241675
+mixed,mild,19,Discrete Fréchet,1,4,0.01133325
+mixed,mild,19,Discrete Fréchet,2,4,0.011
+mixed,mild,20,EDR,0,4,0.01433325
+mixed,mild,20,EDR,1,4,0.0142085
+mixed,mild,20,EDR,2,4,0.014177
+mixed,mild,20,Deletion only,0,4,1.28672925
+mixed,mild,20,Deletion only,1,4,1.28203125
+mixed,mild,20,Deletion only,2,4,1.29734375
+mixed,mild,20,Discrete Fréchet,0,4,0.01622925
+mixed,mild,20,Discrete Fréchet,1,4,0.0114895
+mixed,mild,20,Discrete Fréchet,2,4,0.01109375
+mixed,mild,20,LCSS,0,4,0.0046145
+mixed,mild,20,LCSS,1,4,0.00409375
+mixed,mild,20,LCSS,2,4,0.00419775
+mixed,mild,20,Combined,0,4,2.920177
+mixed,mild,20,Combined,1,4,2.8158335
+mixed,mild,20,Combined,2,4,2.737271
+mixed,mild,20,Insertion only,0,4,5.63957275
+mixed,mild,20,Insertion only,1,4,5.58160425
+mixed,mild,20,Insertion only,2,4,5.60396875
+mixed,mild,21,Deletion only,0,4,1.24789575
+mixed,mild,21,Deletion only,1,4,1.29905225
+mixed,mild,21,Deletion only,2,4,1.25532275
+mixed,mild,21,Combined,0,4,2.5623125
+mixed,mild,21,Combined,1,4,2.63815625
+mixed,mild,21,Combined,2,4,2.660198
+mixed,mild,21,Insertion only,0,4,5.292948
+mixed,mild,21,Insertion only,1,4,5.291177
+mixed,mild,21,Insertion only,2,4,5.33195825
+mixed,mild,21,EDR,0,4,0.0143125
+mixed,mild,21,EDR,1,4,0.0141875
+mixed,mild,21,EDR,2,4,0.01415625
+mixed,mild,21,LCSS,0,4,0.00448975
+mixed,mild,21,LCSS,1,4,0.0041145
+mixed,mild,21,LCSS,2,4,0.00411475
+mixed,mild,21,Discrete Fréchet,0,4,0.00585425
+mixed,mild,21,Discrete Fréchet,1,4,0.0054585
+mixed,mild,21,Discrete Fréchet,2,4,0.0068125
+mixed,mild,22,EDR,0,4,0.0150625
+mixed,mild,22,EDR,1,4,0.0150625
+mixed,mild,22,EDR,2,4,0.01503125
+mixed,mild,22,Combined,0,4,2.5428125
+mixed,mild,22,Combined,1,4,2.55915625
+mixed,mild,22,Combined,2,4,2.4875625
+mixed,mild,22,Discrete Fréchet,0,4,0.0115105
+mixed,mild,22,Discrete Fréchet,1,4,0.010823
+mixed,mild,22,Discrete Fréchet,2,4,0.0107085
+mixed,mild,22,Insertion only,0,4,5.76091675
+mixed,mild,22,Insertion only,1,4,5.9013855
+mixed,mild,22,Insertion only,2,4,5.9103855
+mixed,mild,22,LCSS,0,4,0.00453125
+mixed,mild,22,LCSS,1,4,0.00401025
+mixed,mild,22,LCSS,2,4,0.00395825
+mixed,mild,22,Deletion only,0,4,1.2442395
+mixed,mild,22,Deletion only,1,4,1.2796355
+mixed,mild,22,Deletion only,2,4,1.24203125
+mixed,mild,23,Insertion only,0,4,6.137677
+mixed,mild,23,Insertion only,1,4,6.20489575
+mixed,mild,23,Insertion only,2,4,6.03978125
+mixed,mild,23,Deletion only,0,4,1.29020825
+mixed,mild,23,Deletion only,1,4,1.252177
+mixed,mild,23,Deletion only,2,4,1.33782275
+mixed,mild,23,LCSS,0,4,0.00454175
+mixed,mild,23,LCSS,1,4,0.00403125
+mixed,mild,23,LCSS,2,4,0.004
+mixed,mild,23,Discrete Fréchet,0,4,0.0058855
+mixed,mild,23,Discrete Fréchet,1,4,0.008073
+mixed,mild,23,Discrete Fréchet,2,4,0.01066675
+mixed,mild,23,EDR,0,4,0.01445825
+mixed,mild,23,EDR,1,4,0.01416675
+mixed,mild,23,EDR,2,4,0.01321875
+mixed,mild,23,Combined,0,4,3.0176145
+mixed,mild,23,Combined,1,4,2.6590105
+mixed,mild,23,Combined,2,4,2.936271
+mixed,mild,24,EDR,0,4,0.01478125
+mixed,mild,24,EDR,1,4,0.01445825
+mixed,mild,24,EDR,2,4,0.014448
+mixed,mild,24,Insertion only,0,4,7.7710625
+mixed,mild,24,Insertion only,1,4,5.93213525
+mixed,mild,24,Insertion only,2,4,5.5813125
+mixed,mild,24,LCSS,0,4,0.004625
+mixed,mild,24,LCSS,1,4,0.00420825
+mixed,mild,24,LCSS,2,4,0.004052
+mixed,mild,24,Combined,0,4,2.7013645
+mixed,mild,24,Combined,1,4,3.197875
+mixed,mild,24,Combined,2,4,2.765479
+mixed,mild,24,Discrete Fréchet,0,4,0.00608325
+mixed,mild,24,Discrete Fréchet,1,4,0.00953125
+mixed,mild,24,Discrete Fréchet,2,4,0.01089575
+mixed,mild,24,Deletion only,0,4,1.26958325
+mixed,mild,24,Deletion only,1,4,1.336
+mixed,mild,24,Deletion only,2,4,1.24021875
+mixed,mild,25,Combined,0,4,2.69054175
+mixed,mild,25,Combined,1,4,2.70335425
+mixed,mild,25,Combined,2,4,2.59709375
+mixed,mild,25,EDR,0,4,0.01196875
+mixed,mild,25,EDR,1,4,0.01422925
+mixed,mild,25,EDR,2,4,0.014052
+mixed,mild,25,Deletion only,0,4,1.252073
+mixed,mild,25,Deletion only,1,4,1.28039575
+mixed,mild,25,Deletion only,2,4,1.27554175
+mixed,mild,25,Insertion only,0,4,5.46944775
+mixed,mild,25,Insertion only,1,4,5.3286875
+mixed,mild,25,Insertion only,2,4,5.3384585
+mixed,mild,25,Discrete Fréchet,0,4,0.0112605
+mixed,mild,25,Discrete Fréchet,1,4,0.01233325
+mixed,mild,25,Discrete Fréchet,2,4,0.01090625
+mixed,mild,25,LCSS,0,4,0.0044895
+mixed,mild,25,LCSS,1,4,0.0040625
+mixed,mild,25,LCSS,2,4,0.004052
+mixed,mild,26,Discrete Fréchet,0,4,0.0113855
+mixed,mild,26,Discrete Fréchet,1,4,0.01103125
+mixed,mild,26,Discrete Fréchet,2,4,0.01098975
+mixed,mild,26,Deletion only,0,4,1.3166875
+mixed,mild,26,Deletion only,1,4,1.21158325
+mixed,mild,26,Deletion only,2,4,1.24982275
+mixed,mild,26,EDR,0,4,0.016021
+mixed,mild,26,EDR,1,4,0.01445825
+mixed,mild,26,EDR,2,4,0.0144375
+mixed,mild,26,Combined,0,4,2.61557275
+mixed,mild,26,Combined,1,4,2.495552
+mixed,mild,26,Combined,2,4,2.48469775
+mixed,mild,26,LCSS,0,4,0.00470825
+mixed,mild,26,LCSS,1,4,0.00415625
+mixed,mild,26,LCSS,2,4,0.0041875
+mixed,mild,26,Insertion only,0,4,6.27376025
+mixed,mild,26,Insertion only,1,4,6.28609375
+mixed,mild,26,Insertion only,2,4,6.25505225
+mixed,mild,27,Deletion only,0,4,1.223146
+mixed,mild,27,Deletion only,1,4,1.24461475
+mixed,mild,27,Deletion only,2,4,1.25953125
+mixed,mild,27,LCSS,0,4,0.0052605
+mixed,mild,27,LCSS,1,4,0.0040835
+mixed,mild,27,LCSS,2,4,0.0040415
+mixed,mild,27,Insertion only,0,4,5.66786475
+mixed,mild,27,Insertion only,1,4,5.61277075
+mixed,mild,27,Insertion only,2,4,5.682125
+mixed,mild,27,EDR,0,4,0.01489575
+mixed,mild,27,EDR,1,4,0.01446875
+mixed,mild,27,EDR,2,4,0.01445825
+mixed,mild,27,Discrete Fréchet,0,4,0.007229
+mixed,mild,27,Discrete Fréchet,1,4,0.0095625
+mixed,mild,27,Discrete Fréchet,2,4,0.0108645
+mixed,mild,27,Combined,0,4,2.64223975
+mixed,mild,27,Combined,1,4,10.54808325
+mixed,mild,27,Combined,2,4,3.5606875
+mixed,mild,28,LCSS,0,4,0.00472925
+mixed,mild,28,LCSS,1,4,0.00415625
+mixed,mild,28,LCSS,2,4,0.00416675
+mixed,mild,28,Discrete Fréchet,0,4,0.01146875
+mixed,mild,28,Discrete Fréchet,1,4,0.01096875
+mixed,mild,28,Discrete Fréchet,2,4,0.01090625
+mixed,mild,28,Deletion only,0,4,1.56664575
+mixed,mild,28,Deletion only,1,4,2.391271
+mixed,mild,28,Deletion only,2,4,1.9757915
+mixed,mild,28,EDR,0,4,0.016375
+mixed,mild,28,EDR,1,4,0.0199375
+mixed,mild,28,EDR,2,4,0.01535425
+mixed,mild,28,Insertion only,0,4,5.6722395
+mixed,mild,28,Insertion only,1,4,5.65097925
+mixed,mild,28,Insertion only,2,4,5.62738525
+mixed,mild,28,Combined,0,4,2.53507275
+mixed,mild,28,Combined,1,4,2.5548125
+mixed,mild,28,Combined,2,4,2.5313125
+mixed,mild,29,Insertion only,0,4,5.6340625
+mixed,mild,29,Insertion only,1,4,5.42414575
+mixed,mild,29,Insertion only,2,4,5.38991675
+mixed,mild,29,Discrete Fréchet,0,4,0.00596875
+mixed,mild,29,Discrete Fréchet,1,4,0.00747925
+mixed,mild,29,Discrete Fréchet,2,4,0.01067725
+mixed,mild,29,Deletion only,0,4,1.24988525
+mixed,mild,29,Deletion only,1,4,1.2640105
+mixed,mild,29,Deletion only,2,4,1.2387605
+mixed,mild,29,EDR,0,4,0.01605225
+mixed,mild,29,EDR,1,4,0.0142085
+mixed,mild,29,EDR,2,4,0.0106875
+mixed,mild,29,Combined,0,4,2.66434375
+mixed,mild,29,Combined,1,4,2.6002605
+mixed,mild,29,Combined,2,4,2.53739575
+mixed,mild,29,LCSS,0,4,0.00476025
+mixed,mild,29,LCSS,1,4,0.0041875
+mixed,mild,29,LCSS,2,4,0.00420825
+mixed,mild,30,LCSS,0,4,0.00458325
+mixed,mild,30,LCSS,1,4,0.00414575
+mixed,mild,30,LCSS,2,4,0.004177
+mixed,mild,30,Insertion only,0,4,5.648927
+mixed,mild,30,Insertion only,1,4,5.6399375
+mixed,mild,30,Insertion only,2,4,5.6335835
+mixed,mild,30,Deletion only,0,4,1.26634375
+mixed,mild,30,Deletion only,1,4,1.25203125
+mixed,mild,30,Deletion only,2,4,1.24072925
+mixed,mild,30,EDR,0,4,0.01504175
+mixed,mild,30,EDR,1,4,0.01421875
+mixed,mild,30,EDR,2,4,0.01415625
+mixed,mild,30,Combined,0,4,2.757573
+mixed,mild,30,Combined,1,4,2.657354
+mixed,mild,30,Combined,2,4,2.644979
+mixed,mild,30,Discrete Fréchet,0,4,0.01151025
+mixed,mild,30,Discrete Fréchet,1,4,0.0108855
+mixed,mild,30,Discrete Fréchet,2,4,0.01088525
+mixed,mild,31,Combined,0,4,2.564146
+mixed,mild,31,Combined,1,4,2.5520415
+mixed,mild,31,Combined,2,4,2.6340625
+mixed,mild,31,LCSS,0,4,0.00459375
+mixed,mild,31,LCSS,1,4,0.0041875
+mixed,mild,31,LCSS,2,4,0.00409375
+mixed,mild,31,Discrete Fréchet,0,4,0.011396
+mixed,mild,31,Discrete Fréchet,1,4,0.01090625
+mixed,mild,31,Discrete Fréchet,2,4,0.01084375
+mixed,mild,31,Deletion only,0,4,1.228427
+mixed,mild,31,Deletion only,1,4,1.261854
+mixed,mild,31,Deletion only,2,4,1.2208645
+mixed,mild,31,EDR,0,4,0.01803125
+mixed,mild,31,EDR,1,4,0.014177
+mixed,mild,31,EDR,2,4,0.0141355
+mixed,mild,31,Insertion only,0,4,5.49053125
+mixed,mild,31,Insertion only,1,4,5.52546875
+mixed,mild,31,Insertion only,2,4,5.4671355
+mixed,mild,32,Discrete Fréchet,0,4,0.0119165
+mixed,mild,32,Discrete Fréchet,1,4,0.01084375
+mixed,mild,32,Discrete Fréchet,2,4,0.010677
+mixed,mild,32,LCSS,0,4,0.00445825
+mixed,mild,32,LCSS,1,4,0.00411475
+mixed,mild,32,LCSS,2,4,0.0041355
+mixed,mild,32,Deletion only,0,4,1.22235425
+mixed,mild,32,Deletion only,1,4,1.2422085
+mixed,mild,32,Deletion only,2,4,1.2697915
+mixed,mild,32,Combined,0,4,2.5516355
+mixed,mild,32,Combined,1,4,2.53215625
+mixed,mild,32,Combined,2,4,2.55490625
+mixed,mild,32,EDR,0,4,0.014375
+mixed,mild,32,EDR,1,4,0.01419775
+mixed,mild,32,EDR,2,4,0.01416675
+mixed,mild,32,Insertion only,0,4,6.10609375
+mixed,mild,32,Insertion only,1,4,5.86816675
+mixed,mild,32,Insertion only,2,4,5.822323
+mixed,mild,33,Discrete Fréchet,0,4,0.01129175
+mixed,mild,33,Discrete Fréchet,1,4,0.01091675
+mixed,mild,33,Discrete Fréchet,2,4,0.0108645
+mixed,mild,33,Insertion only,0,4,5.549698
+mixed,mild,33,Insertion only,1,4,5.4262915
+mixed,mild,33,Insertion only,2,4,5.466354
+mixed,mild,33,Combined,0,4,2.58145825
+mixed,mild,33,Combined,1,4,2.6201875
+mixed,mild,33,Combined,2,4,2.60439575
+mixed,mild,33,EDR,0,4,0.01490625
+mixed,mild,33,EDR,1,4,0.01420825
+mixed,mild,33,EDR,2,4,0.0141875
+mixed,mild,33,LCSS,0,4,0.00447925
+mixed,mild,33,LCSS,1,4,0.00491675
+mixed,mild,33,LCSS,2,4,0.00425
+mixed,mild,33,Deletion only,0,4,1.25533325
+mixed,mild,33,Deletion only,1,4,1.2665625
+mixed,mild,33,Deletion only,2,4,1.253396
+mixed,mild,34,Combined,0,4,2.58547925
+mixed,mild,34,Combined,1,4,2.50821875
+mixed,mild,34,Combined,2,4,2.4936355
+mixed,mild,34,Discrete Fréchet,0,4,0.01246875
+mixed,mild,34,Discrete Fréchet,1,4,0.010927
+mixed,mild,34,Discrete Fréchet,2,4,0.01089575
+mixed,mild,34,LCSS,0,4,0.005677
+mixed,mild,34,LCSS,1,4,0.00421875
+mixed,mild,34,LCSS,2,4,0.0040625
+mixed,mild,34,Deletion only,0,4,1.2553855
+mixed,mild,34,Deletion only,1,4,1.29959375
+mixed,mild,34,Deletion only,2,4,1.24275
+mixed,mild,34,EDR,0,4,0.0135625
+mixed,mild,34,EDR,1,4,0.014427
+mixed,mild,34,EDR,2,4,0.01442725
+mixed,mild,34,Insertion only,0,4,5.278698
+mixed,mild,34,Insertion only,1,4,5.25365625
+mixed,mild,34,Insertion only,2,4,5.269073
+mixed,mild,35,Discrete Fréchet,0,4,0.01102075
+mixed,mild,35,Discrete Fréchet,1,4,0.01058325
+mixed,mild,35,Discrete Fréchet,2,4,0.01066675
+mixed,mild,35,LCSS,0,4,0.00441675
+mixed,mild,35,LCSS,1,4,0.0040625
+mixed,mild,35,LCSS,2,4,0.0040105
+mixed,mild,35,Insertion only,0,4,5.83447925
+mixed,mild,35,Insertion only,1,4,5.770396
+mixed,mild,35,Insertion only,2,4,9.36290625
+mixed,mild,35,Combined,0,4,2.54504175
+mixed,mild,35,Combined,1,4,2.609604
+mixed,mild,35,Combined,2,4,2.631625
+mixed,mild,35,Deletion only,0,4,3.92360425
+mixed,mild,35,Deletion only,1,4,21.81955225
+mixed,mild,35,Deletion only,2,4,5.50577075
+mixed,mild,35,EDR,0,4,0.01883325
+mixed,mild,35,EDR,1,4,0.01519775
+mixed,mild,35,EDR,2,4,0.0151145
+mixed,mild,36,Insertion only,0,4,6.6094375
+mixed,mild,36,Insertion only,1,4,5.8903645
+mixed,mild,36,Insertion only,2,4,5.82960425
+mixed,mild,36,Deletion only,0,4,1.2952605
+mixed,mild,36,Deletion only,1,4,1.30694775
+mixed,mild,36,Deletion only,2,4,1.36454175
+mixed,mild,36,LCSS,0,4,0.00464575
+mixed,mild,36,LCSS,1,4,0.00409375
+mixed,mild,36,LCSS,2,4,0.00408325
+mixed,mild,36,Discrete Fréchet,0,4,0.01121875
+mixed,mild,36,Discrete Fréchet,1,4,0.01088525
+mixed,mild,36,Discrete Fréchet,2,4,0.0108855
+mixed,mild,36,Combined,0,4,2.643625
+mixed,mild,36,Combined,1,4,2.6329895
+mixed,mild,36,Combined,2,4,2.7006875
+mixed,mild,36,EDR,0,4,0.0143855
+mixed,mild,36,EDR,1,4,0.0141875
+mixed,mild,36,EDR,2,4,0.01415625
+mixed,mild,37,LCSS,0,4,0.0046665
+mixed,mild,37,LCSS,1,4,0.00410425
+mixed,mild,37,LCSS,2,4,0.00407275
+mixed,mild,37,Discrete Fréchet,0,4,0.0113125
+mixed,mild,37,Discrete Fréchet,1,4,0.0108855
+mixed,mild,37,Discrete Fréchet,2,4,0.01066675
+mixed,mild,37,EDR,0,4,0.0148125
+mixed,mild,37,EDR,1,4,0.0142915
+mixed,mild,37,EDR,2,4,0.014125
+mixed,mild,37,Deletion only,0,4,1.23028125
+mixed,mild,37,Deletion only,1,4,1.270125
+mixed,mild,37,Deletion only,2,4,1.2321145
+mixed,mild,37,Insertion only,0,4,6.12070825
+mixed,mild,37,Insertion only,1,4,6.2880625
+mixed,mild,37,Insertion only,2,4,6.178896
+mixed,mild,37,Combined,0,4,2.4976875
+mixed,mild,37,Combined,1,4,2.5617395
+mixed,mild,37,Combined,2,4,2.49139575
+mixed,mild,38,Discrete Fréchet,0,4,0.01152075
+mixed,mild,38,Discrete Fréchet,1,4,0.0108855
+mixed,mild,38,Discrete Fréchet,2,4,0.010854
+mixed,mild,38,LCSS,0,4,0.00520825
+mixed,mild,38,LCSS,1,4,0.00415625
+mixed,mild,38,LCSS,2,4,0.00417725
+mixed,mild,38,Deletion only,0,4,1.27297925
+mixed,mild,38,Deletion only,1,4,1.30052075
+mixed,mild,38,Deletion only,2,4,1.24634375
+mixed,mild,38,Insertion only,0,4,6.06884375
+mixed,mild,38,Insertion only,1,4,5.9919895
+mixed,mild,38,Insertion only,2,4,6.565771
+mixed,mild,38,Combined,0,4,2.56660425
+mixed,mild,38,Combined,1,4,2.53895825
+mixed,mild,38,Combined,2,4,2.5494585
+mixed,mild,38,EDR,0,4,0.0078335
+mixed,mild,38,EDR,1,4,0.01377075
+mixed,mild,38,EDR,2,4,0.01441675
+mixed,mild,39,Discrete Fréchet,0,4,0.011573
+mixed,mild,39,Discrete Fréchet,1,4,0.01107275
+mixed,mild,39,Discrete Fréchet,2,4,0.01096875
+mixed,mild,39,Deletion only,0,4,1.24875
+mixed,mild,39,Deletion only,1,4,1.263927
+mixed,mild,39,Deletion only,2,4,1.24645825
+mixed,mild,39,LCSS,0,4,0.004604
+mixed,mild,39,LCSS,1,4,0.0041875
+mixed,mild,39,LCSS,2,4,0.00407275
+mixed,mild,39,EDR,0,4,0.00734375
+mixed,mild,39,EDR,1,4,0.0145105
+mixed,mild,39,EDR,2,4,0.014396
+mixed,mild,39,Insertion only,0,4,5.4554375
+mixed,mild,39,Insertion only,1,4,5.5358855
+mixed,mild,39,Insertion only,2,4,5.425146
+mixed,mild,39,Combined,0,4,2.58514575
+mixed,mild,39,Combined,1,4,2.55228125
+mixed,mild,39,Combined,2,4,2.60944775
+mixed,strong,0,Combined,0,4,2.53777075
+mixed,strong,0,Combined,1,4,2.4753125
+mixed,strong,0,Combined,2,4,2.509927
+mixed,strong,0,Insertion only,0,4,2.28367725
+mixed,strong,0,Insertion only,1,4,2.2856145
+mixed,strong,0,Insertion only,2,4,2.2514585
+mixed,strong,0,Deletion only,0,4,1.142021
+mixed,strong,0,Deletion only,1,4,1.14492725
+mixed,strong,0,Deletion only,2,4,1.2190105
+mixed,strong,0,Discrete Fréchet,0,4,0.0107395
+mixed,strong,0,Discrete Fréchet,1,4,0.009927
+mixed,strong,0,Discrete Fréchet,2,4,0.00990625
+mixed,strong,0,EDR,0,4,0.01003125
+mixed,strong,0,EDR,1,4,0.0141145
+mixed,strong,0,EDR,2,4,0.01676025
+mixed,strong,0,LCSS,0,4,0.00590625
+mixed,strong,0,LCSS,1,4,0.00414575
+mixed,strong,0,LCSS,2,4,0.00396875
+mixed,strong,1,Discrete Fréchet,0,4,0.01090625
+mixed,strong,1,Discrete Fréchet,1,4,0.010625
+mixed,strong,1,Discrete Fréchet,2,4,0.0102085
+mixed,strong,1,Insertion only,0,4,2.24516675
+mixed,strong,1,Insertion only,1,4,2.20589575
+mixed,strong,1,Insertion only,2,4,2.27984375
+mixed,strong,1,Deletion only,0,4,1.15203125
+mixed,strong,1,Deletion only,1,4,1.164802
+mixed,strong,1,Deletion only,2,4,1.15140625
+mixed,strong,1,Combined,0,4,2.381927
+mixed,strong,1,Combined,1,4,2.3596665
+mixed,strong,1,Combined,2,4,2.487927
+mixed,strong,1,EDR,0,4,0.014875
+mixed,strong,1,EDR,1,4,0.0134165
+mixed,strong,1,EDR,2,4,0.0133645
+mixed,strong,1,LCSS,0,4,0.00529175
+mixed,strong,1,LCSS,1,4,0.003802
+mixed,strong,1,LCSS,2,4,0.00382275
+mixed,strong,2,EDR,0,4,0.01646875
+mixed,strong,2,EDR,1,4,0.013427
+mixed,strong,2,EDR,2,4,0.01119775
+mixed,strong,2,Insertion only,0,4,2.2823855
+mixed,strong,2,Insertion only,1,4,2.2384895
+mixed,strong,2,Insertion only,2,4,2.252323
+mixed,strong,2,Discrete Fréchet,0,4,0.01065625
+mixed,strong,2,Discrete Fréchet,1,4,0.0101145
+mixed,strong,2,Discrete Fréchet,2,4,0.010125
+mixed,strong,2,LCSS,0,4,0.00421875
+mixed,strong,2,LCSS,1,4,0.0038645
+mixed,strong,2,LCSS,2,4,0.003875
+mixed,strong,2,Deletion only,0,4,1.13098975
+mixed,strong,2,Deletion only,1,4,1.1358645
+mixed,strong,2,Deletion only,2,4,1.11938525
+mixed,strong,2,Combined,0,4,2.491021
+mixed,strong,2,Combined,1,4,2.49789575
+mixed,strong,2,Combined,2,4,2.52317725
+mixed,strong,3,Discrete Fréchet,0,4,0.00948975
+mixed,strong,3,Discrete Fréchet,1,4,0.010073
+mixed,strong,3,Discrete Fréchet,2,4,0.010104
+mixed,strong,3,Deletion only,0,4,1.1265105
+mixed,strong,3,Deletion only,1,4,1.1225415
+mixed,strong,3,Deletion only,2,4,1.11589575
+mixed,strong,3,LCSS,0,4,0.004146
+mixed,strong,3,LCSS,1,4,0.003823
+mixed,strong,3,LCSS,2,4,0.00378125
+mixed,strong,3,Insertion only,0,4,2.25289575
+mixed,strong,3,Insertion only,1,4,2.29003125
+mixed,strong,3,Insertion only,2,4,2.27373975
+mixed,strong,3,EDR,0,4,0.0135105
+mixed,strong,3,EDR,1,4,0.011177
+mixed,strong,3,EDR,2,4,0.0053645
+mixed,strong,3,Combined,0,4,2.4022395
+mixed,strong,3,Combined,1,4,2.39264575
+mixed,strong,3,Combined,2,4,2.42479175
+mixed,strong,4,Insertion only,0,4,2.6250625
+mixed,strong,4,Insertion only,1,4,2.44677075
+mixed,strong,4,Insertion only,2,4,2.2906875
+mixed,strong,4,EDR,0,4,0.0138645
+mixed,strong,4,EDR,1,4,0.013396
+mixed,strong,4,EDR,2,4,0.01338525
+mixed,strong,4,Deletion only,0,4,1.1545625
+mixed,strong,4,Deletion only,1,4,1.15804175
+mixed,strong,4,Deletion only,2,4,1.1716875
+mixed,strong,4,Combined,0,4,2.42042725
+mixed,strong,4,Combined,1,4,2.54746875
+mixed,strong,4,Combined,2,4,2.5086875
+mixed,strong,4,Discrete Fréchet,0,4,0.0106875
+mixed,strong,4,Discrete Fréchet,1,4,0.01022925
+mixed,strong,4,Discrete Fréchet,2,4,0.01007275
+mixed,strong,4,LCSS,0,4,0.004198
+mixed,strong,4,LCSS,1,4,0.0038335
+mixed,strong,4,LCSS,2,4,0.00379175
+mixed,strong,5,Combined,0,4,2.625
+mixed,strong,5,Combined,1,4,2.48821875
+mixed,strong,5,Combined,2,4,2.50672925
+mixed,strong,5,Insertion only,0,4,2.31195825
+mixed,strong,5,Insertion only,1,4,2.353875
+mixed,strong,5,Insertion only,2,4,2.40639575
+mixed,strong,5,LCSS,0,4,0.00441675
+mixed,strong,5,LCSS,1,4,0.00384375
+mixed,strong,5,LCSS,2,4,0.003802
+mixed,strong,5,Deletion only,0,4,1.22459375
+mixed,strong,5,Deletion only,1,4,1.25889575
+mixed,strong,5,Deletion only,2,4,1.158927
+mixed,strong,5,EDR,0,4,0.01360425
+mixed,strong,5,EDR,1,4,0.01454175
+mixed,strong,5,EDR,2,4,0.01339575
+mixed,strong,5,Discrete Fréchet,0,4,0.01072925
+mixed,strong,5,Discrete Fréchet,1,4,0.01020825
+mixed,strong,5,Discrete Fréchet,2,4,0.010375
+mixed,strong,6,Insertion only,0,4,2.246646
+mixed,strong,6,Insertion only,1,4,2.24542725
+mixed,strong,6,Insertion only,2,4,2.2889585
+mixed,strong,6,Deletion only,0,4,1.24309375
+mixed,strong,6,Deletion only,1,4,1.1536875
+mixed,strong,6,Deletion only,2,4,1.174573
+mixed,strong,6,EDR,0,4,0.0139585
+mixed,strong,6,EDR,1,4,0.01204175
+mixed,strong,6,EDR,2,4,0.013271
+mixed,strong,6,Combined,0,4,2.3832605
+mixed,strong,6,Combined,1,4,2.398052
+mixed,strong,6,Combined,2,4,2.4071355
+mixed,strong,6,LCSS,0,4,0.00426025
+mixed,strong,6,LCSS,1,4,0.0037915
+mixed,strong,6,LCSS,2,4,0.0038335
+mixed,strong,6,Discrete Fréchet,0,4,0.01066675
+mixed,strong,6,Discrete Fréchet,1,4,0.0101665
+mixed,strong,6,Discrete Fréchet,2,4,0.010125
+mixed,strong,7,Combined,0,4,2.50183325
+mixed,strong,7,Combined,1,4,2.519552
+mixed,strong,7,Combined,2,4,2.48573975
+mixed,strong,7,LCSS,0,4,0.004552
+mixed,strong,7,LCSS,1,4,0.003854
+mixed,strong,7,LCSS,2,4,0.004
+mixed,strong,7,Insertion only,0,4,2.3520625
+mixed,strong,7,Insertion only,1,4,2.25764575
+mixed,strong,7,Insertion only,2,4,2.3206355
+mixed,strong,7,Deletion only,0,4,1.14398975
+mixed,strong,7,Deletion only,1,4,1.16360425
+mixed,strong,7,Deletion only,2,4,1.13214575
+mixed,strong,7,Discrete Fréchet,0,4,0.006979
+mixed,strong,7,Discrete Fréchet,1,4,0.00771875
+mixed,strong,7,Discrete Fréchet,2,4,0.01004175
+mixed,strong,7,EDR,0,4,0.0137085
+mixed,strong,7,EDR,1,4,0.01330225
+mixed,strong,7,EDR,2,4,0.01315625
+mixed,strong,8,Insertion only,0,4,2.40967725
+mixed,strong,8,Insertion only,1,4,2.336
+mixed,strong,8,Insertion only,2,4,2.301948
+mixed,strong,8,Discrete Fréchet,0,4,0.01075
+mixed,strong,8,Discrete Fréchet,1,4,0.010104
+mixed,strong,8,Discrete Fréchet,2,4,0.0100835
+mixed,strong,8,EDR,0,4,0.0139375
+mixed,strong,8,EDR,1,4,0.01340625
+mixed,strong,8,EDR,2,4,0.01340625
+mixed,strong,8,Deletion only,0,4,1.13122925
+mixed,strong,8,Deletion only,1,4,1.16439575
+mixed,strong,8,Deletion only,2,4,1.1258125
+mixed,strong,8,Combined,0,4,2.51482275
+mixed,strong,8,Combined,1,4,2.51208325
+mixed,strong,8,Combined,2,4,2.50851025
+mixed,strong,8,LCSS,0,4,0.004271
+mixed,strong,8,LCSS,1,4,0.00383325
+mixed,strong,8,LCSS,2,4,0.0038125
+mixed,strong,9,Deletion only,0,4,1.41928125
+mixed,strong,9,Deletion only,1,4,1.1696145
+mixed,strong,9,Deletion only,2,4,1.21872925
+mixed,strong,9,LCSS,0,4,0.0042395
+mixed,strong,9,LCSS,1,4,0.00370825
+mixed,strong,9,LCSS,2,4,0.0036875
+mixed,strong,9,Discrete Fréchet,0,4,0.0101875
+mixed,strong,9,Discrete Fréchet,1,4,0.00992725
+mixed,strong,9,Discrete Fréchet,2,4,0.009948
+mixed,strong,9,EDR,0,4,0.00689575
+mixed,strong,9,EDR,1,4,0.01347925
+mixed,strong,9,EDR,2,4,0.01220825
+mixed,strong,9,Combined,0,4,2.4940625
+mixed,strong,9,Combined,1,4,2.51421875
+mixed,strong,9,Combined,2,4,2.51764575
+mixed,strong,9,Insertion only,0,4,2.37761475
+mixed,strong,9,Insertion only,1,4,2.3849165
+mixed,strong,9,Insertion only,2,4,2.35946875
+mixed,strong,10,Combined,0,4,2.448927
+mixed,strong,10,Combined,1,4,2.41989575
+mixed,strong,10,Combined,2,4,2.42022925
+mixed,strong,10,Discrete Fréchet,0,4,0.01027075
+mixed,strong,10,Discrete Fréchet,1,4,0.00994775
+mixed,strong,10,Discrete Fréchet,2,4,0.0099375
+mixed,strong,10,LCSS,0,4,0.00408325
+mixed,strong,10,LCSS,1,4,0.0037605
+mixed,strong,10,LCSS,2,4,0.003698
+mixed,strong,10,EDR,0,4,0.01628125
+mixed,strong,10,EDR,1,4,0.0131665
+mixed,strong,10,EDR,2,4,0.013875
+mixed,strong,10,Insertion only,0,4,2.337552
+mixed,strong,10,Insertion only,1,4,2.31304175
+mixed,strong,10,Insertion only,2,4,2.39575
+mixed,strong,10,Deletion only,0,4,1.182552
+mixed,strong,10,Deletion only,1,4,1.13958325
+mixed,strong,10,Deletion only,2,4,1.18220825
+mixed,strong,11,Insertion only,0,4,2.27003125
+mixed,strong,11,Insertion only,1,4,2.21488525
+mixed,strong,11,Insertion only,2,4,2.3672395
+mixed,strong,11,Combined,0,4,2.493375
+mixed,strong,11,Combined,1,4,2.42704175
+mixed,strong,11,Combined,2,4,2.41452075
+mixed,strong,11,Discrete Fréchet,0,4,0.01032275
+mixed,strong,11,Discrete Fréchet,1,4,0.00991675
+mixed,strong,11,Discrete Fréchet,2,4,0.00992725
+mixed,strong,11,Deletion only,0,4,1.2228125
+mixed,strong,11,Deletion only,1,4,1.187875
+mixed,strong,11,Deletion only,2,4,1.17126025
+mixed,strong,11,EDR,0,4,0.0143125
+mixed,strong,11,EDR,1,4,0.01353125
+mixed,strong,11,EDR,2,4,0.013375
+mixed,strong,11,LCSS,0,4,0.0042395
+mixed,strong,11,LCSS,1,4,0.00383325
+mixed,strong,11,LCSS,2,4,0.0038125
+mixed,strong,12,Deletion only,0,4,1.17770825
+mixed,strong,12,Deletion only,1,4,1.1934895
+mixed,strong,12,Deletion only,2,4,1.46570825
+mixed,strong,12,Discrete Fréchet,0,4,0.0220415
+mixed,strong,12,Discrete Fréchet,1,4,0.01020825
+mixed,strong,12,Discrete Fréchet,2,4,0.00997925
+mixed,strong,12,EDR,0,4,0.012573
+mixed,strong,12,EDR,1,4,0.01327075
+mixed,strong,12,EDR,2,4,0.01323975
+mixed,strong,12,LCSS,0,4,0.004104
+mixed,strong,12,LCSS,1,4,0.0038125
+mixed,strong,12,LCSS,2,4,0.00378125
+mixed,strong,12,Combined,0,4,2.38989575
+mixed,strong,12,Combined,1,4,2.5238335
+mixed,strong,12,Combined,2,4,2.49365625
+mixed,strong,12,Insertion only,0,4,2.23896875
+mixed,strong,12,Insertion only,1,4,2.4124895
+mixed,strong,12,Insertion only,2,4,2.26036475
+mixed,strong,13,Insertion only,0,4,2.356
+mixed,strong,13,Insertion only,1,4,2.3860625
+mixed,strong,13,Insertion only,2,4,2.39825
+mixed,strong,13,EDR,0,4,0.01376025
+mixed,strong,13,EDR,1,4,0.01364575
+mixed,strong,13,EDR,2,4,0.013521
+mixed,strong,13,LCSS,0,4,0.0056355
+mixed,strong,13,LCSS,1,4,0.003823
+mixed,strong,13,LCSS,2,4,0.00389575
+mixed,strong,13,Combined,0,4,2.5938125
+mixed,strong,13,Combined,1,4,2.552948
+mixed,strong,13,Combined,2,4,2.5529895
+mixed,strong,13,Discrete Fréchet,0,4,0.0090835
+mixed,strong,13,Discrete Fréchet,1,4,0.009948
+mixed,strong,13,Discrete Fréchet,2,4,0.0099165
+mixed,strong,13,Deletion only,0,4,1.12804175
+mixed,strong,13,Deletion only,1,4,1.141479
+mixed,strong,13,Deletion only,2,4,1.13865625
+mixed,strong,14,Combined,0,4,2.39539575
+mixed,strong,14,Combined,1,4,2.4206665
+mixed,strong,14,Combined,2,4,2.39490625
+mixed,strong,14,LCSS,0,4,0.00430225
+mixed,strong,14,LCSS,1,4,0.0038125
+mixed,strong,14,LCSS,2,4,0.00377075
+mixed,strong,14,Deletion only,0,4,1.20361475
+mixed,strong,14,Deletion only,1,4,1.19744775
+mixed,strong,14,Deletion only,2,4,1.14340625
+mixed,strong,14,Discrete Fréchet,0,4,0.010552
+mixed,strong,14,Discrete Fréchet,1,4,0.0101875
+mixed,strong,14,Discrete Fréchet,2,4,0.01010425
+mixed,strong,14,Insertion only,0,4,2.3949375
+mixed,strong,14,Insertion only,1,4,2.28625
+mixed,strong,14,Insertion only,2,4,2.3336665
+mixed,strong,14,EDR,0,4,0.01407275
+mixed,strong,14,EDR,1,4,0.013375
+mixed,strong,14,EDR,2,4,0.0140625
+mixed,strong,15,Insertion only,0,4,2.301375
+mixed,strong,15,Insertion only,1,4,2.2427395
+mixed,strong,15,Insertion only,2,4,2.32409375
+mixed,strong,15,Combined,0,4,2.52415625
+mixed,strong,15,Combined,1,4,2.57548975
+mixed,strong,15,Combined,2,4,2.488604
+mixed,strong,15,LCSS,0,4,0.004198
+mixed,strong,15,LCSS,1,4,0.00378125
+mixed,strong,15,LCSS,2,4,0.00370825
+mixed,strong,15,Deletion only,0,4,1.1890105
+mixed,strong,15,Deletion only,1,4,1.140375
+mixed,strong,15,Deletion only,2,4,1.1927605
+mixed,strong,15,Discrete Fréchet,0,4,0.008125
+mixed,strong,15,Discrete Fréchet,1,4,0.0089375
+mixed,strong,15,Discrete Fréchet,2,4,0.01009375
+mixed,strong,15,EDR,0,4,0.0187085
+mixed,strong,15,EDR,1,4,0.01339575
+mixed,strong,15,EDR,2,4,0.01339575
+mixed,strong,16,LCSS,0,4,0.0043855
+mixed,strong,16,LCSS,1,4,0.003875
+mixed,strong,16,LCSS,2,4,0.003854
+mixed,strong,16,Insertion only,0,4,2.272198
+mixed,strong,16,Insertion only,1,4,2.35421875
+mixed,strong,16,Insertion only,2,4,2.24502075
+mixed,strong,16,Combined,0,4,2.3863855
+mixed,strong,16,Combined,1,4,2.363625
+mixed,strong,16,Combined,2,4,2.44320825
+mixed,strong,16,EDR,0,4,0.0140415
+mixed,strong,16,EDR,1,4,0.01316675
+mixed,strong,16,EDR,2,4,0.01345825
+mixed,strong,16,Discrete Fréchet,0,4,0.00803125
+mixed,strong,16,Discrete Fréchet,1,4,0.00527075
+mixed,strong,16,Discrete Fréchet,2,4,0.0052395
+mixed,strong,16,Deletion only,0,4,1.1200415
+mixed,strong,16,Deletion only,1,4,1.13785425
+mixed,strong,16,Deletion only,2,4,1.13248975
+mixed,strong,17,LCSS,0,4,0.0043645
+mixed,strong,17,LCSS,1,4,0.00380225
+mixed,strong,17,LCSS,2,4,0.003802
+mixed,strong,17,Deletion only,0,4,1.123177
+mixed,strong,17,Deletion only,1,4,1.1686665
+mixed,strong,17,Deletion only,2,4,1.13846875
+mixed,strong,17,Insertion only,0,4,2.17878125
+mixed,strong,17,Insertion only,1,4,2.37540625
+mixed,strong,17,Insertion only,2,4,2.23914575
+mixed,strong,17,EDR,0,4,0.007073
+mixed,strong,17,EDR,1,4,0.01255225
+mixed,strong,17,EDR,2,4,0.013125
+mixed,strong,17,Combined,0,4,2.42733325
+mixed,strong,17,Combined,1,4,2.45902075
+mixed,strong,17,Combined,2,4,2.38678125
+mixed,strong,17,Discrete Fréchet,0,4,0.0107085
+mixed,strong,17,Discrete Fréchet,1,4,0.01017725
+mixed,strong,17,Discrete Fréchet,2,4,0.009927
+mixed,strong,18,Deletion only,0,4,1.12573975
+mixed,strong,18,Deletion only,1,4,1.138552
+mixed,strong,18,Deletion only,2,4,1.15291675
+mixed,strong,18,Discrete Fréchet,0,4,0.0058125
+mixed,strong,18,Discrete Fréchet,1,4,0.005427
+mixed,strong,18,Discrete Fréchet,2,4,0.00909375
+mixed,strong,18,Insertion only,0,4,2.3006875
+mixed,strong,18,Insertion only,1,4,2.295948
+mixed,strong,18,Insertion only,2,4,2.30267725
+mixed,strong,18,Combined,0,4,2.397927
+mixed,strong,18,Combined,1,4,2.42107275
+mixed,strong,18,Combined,2,4,2.4123855
+mixed,strong,18,LCSS,0,4,0.00435425
+mixed,strong,18,LCSS,1,4,0.003823
+mixed,strong,18,LCSS,2,4,0.00384375
+mixed,strong,18,EDR,0,4,0.0113855
+mixed,strong,18,EDR,1,4,0.0133855
+mixed,strong,18,EDR,2,4,0.01320825
+mixed,strong,19,LCSS,0,4,0.00421875
+mixed,strong,19,LCSS,1,4,0.0038125
+mixed,strong,19,LCSS,2,4,0.00379175
+mixed,strong,19,Insertion only,0,4,2.4234375
+mixed,strong,19,Insertion only,1,4,2.28778125
+mixed,strong,19,Insertion only,2,4,2.3173855
+mixed,strong,19,EDR,0,4,0.013823
+mixed,strong,19,EDR,1,4,0.013448
+mixed,strong,19,EDR,2,4,0.01353125
+mixed,strong,19,Deletion only,0,4,1.15426025
+mixed,strong,19,Deletion only,1,4,1.16363525
+mixed,strong,19,Deletion only,2,4,1.19683325
+mixed,strong,19,Combined,0,4,2.484823
+mixed,strong,19,Combined,1,4,2.628125
+mixed,strong,19,Combined,2,4,2.46760425
+mixed,strong,19,Discrete Fréchet,0,4,0.01098975
+mixed,strong,19,Discrete Fréchet,1,4,0.01059375
+mixed,strong,19,Discrete Fréchet,2,4,0.010552
+mixed,strong,20,EDR,0,4,0.01383325
+mixed,strong,20,EDR,1,4,0.0133125
+mixed,strong,20,EDR,2,4,0.0132605
+mixed,strong,20,Deletion only,0,4,1.430052
+mixed,strong,20,Deletion only,1,4,1.20492725
+mixed,strong,20,Deletion only,2,4,1.1654585
+mixed,strong,20,Discrete Fréchet,0,4,0.0105625
+mixed,strong,20,Discrete Fréchet,1,4,0.01009375
+mixed,strong,20,Discrete Fréchet,2,4,0.01011475
+mixed,strong,20,LCSS,0,4,0.00554175
+mixed,strong,20,LCSS,1,4,0.00376025
+mixed,strong,20,LCSS,2,4,0.00375
+mixed,strong,20,Combined,0,4,2.58896875
+mixed,strong,20,Combined,1,4,2.9616875
+mixed,strong,20,Combined,2,4,2.53716675
+mixed,strong,20,Insertion only,0,4,2.3935625
+mixed,strong,20,Insertion only,1,4,2.4441665
+mixed,strong,20,Insertion only,2,4,2.37828125
+mixed,strong,21,Deletion only,0,4,1.15797925
+mixed,strong,21,Deletion only,1,4,1.2118855
+mixed,strong,21,Deletion only,2,4,1.19134375
+mixed,strong,21,Combined,0,4,2.685104
+mixed,strong,21,Combined,1,4,2.420125
+mixed,strong,21,Combined,2,4,2.52811475
+mixed,strong,21,Insertion only,0,4,2.27644775
+mixed,strong,21,Insertion only,1,4,2.26486475
+mixed,strong,21,Insertion only,2,4,2.3065625
+mixed,strong,21,EDR,0,4,0.0136665
+mixed,strong,21,EDR,1,4,0.01341675
+mixed,strong,21,EDR,2,4,0.01340625
+mixed,strong,21,LCSS,0,4,0.00422925
+mixed,strong,21,LCSS,1,4,0.003854
+mixed,strong,21,LCSS,2,4,0.003802
+mixed,strong,21,Discrete Fréchet,0,4,0.01091675
+mixed,strong,21,Discrete Fréchet,1,4,0.0100415
+mixed,strong,21,Discrete Fréchet,2,4,0.00990625
+mixed,strong,22,EDR,0,4,0.01384375
+mixed,strong,22,EDR,1,4,0.01315625
+mixed,strong,22,EDR,2,4,0.013125
+mixed,strong,22,Combined,0,4,2.5113855
+mixed,strong,22,Combined,1,4,2.43664575
+mixed,strong,22,Combined,2,4,2.49278125
+mixed,strong,22,Discrete Fréchet,0,4,0.0076355
+mixed,strong,22,Discrete Fréchet,1,4,0.00534375
+mixed,strong,22,Discrete Fréchet,2,4,0.0089375
+mixed,strong,22,Insertion only,0,4,2.24851025
+mixed,strong,22,Insertion only,1,4,2.4214375
+mixed,strong,22,Insertion only,2,4,2.3161875
+mixed,strong,22,LCSS,0,4,0.00467725
+mixed,strong,22,LCSS,1,4,0.0038125
+mixed,strong,22,LCSS,2,4,0.00378125
+mixed,strong,22,Deletion only,0,4,1.13366675
+mixed,strong,22,Deletion only,1,4,1.2210105
+mixed,strong,22,Deletion only,2,4,1.150198
+mixed,strong,23,Insertion only,0,4,2.459198
+mixed,strong,23,Insertion only,1,4,2.416552
+mixed,strong,23,Insertion only,2,4,2.4414585
+mixed,strong,23,Deletion only,0,4,1.148375
+mixed,strong,23,Deletion only,1,4,1.17692725
+mixed,strong,23,Deletion only,2,4,1.149021
+mixed,strong,23,LCSS,0,4,0.00427075
+mixed,strong,23,LCSS,1,4,0.00384375
+mixed,strong,23,LCSS,2,4,0.00370825
+mixed,strong,23,Discrete Fréchet,0,4,0.01064575
+mixed,strong,23,Discrete Fréchet,1,4,0.01011475
+mixed,strong,23,Discrete Fréchet,2,4,0.0100835
+mixed,strong,23,EDR,0,4,0.0138855
+mixed,strong,23,EDR,1,4,0.01338525
+mixed,strong,23,EDR,2,4,0.01341675
+mixed,strong,23,Combined,0,4,2.46859375
+mixed,strong,23,Combined,1,4,2.48367725
+mixed,strong,23,Combined,2,4,2.52275
+mixed,strong,24,EDR,0,4,0.01360425
+mixed,strong,24,EDR,1,4,0.01316675
+mixed,strong,24,EDR,2,4,0.013125
+mixed,strong,24,Insertion only,0,4,2.4253125
+mixed,strong,24,Insertion only,1,4,2.4793125
+mixed,strong,24,Insertion only,2,4,2.33825
+mixed,strong,24,LCSS,0,4,0.004198
+mixed,strong,24,LCSS,1,4,0.0037605
+mixed,strong,24,LCSS,2,4,0.00366675
+mixed,strong,24,Combined,0,4,2.51425
+mixed,strong,24,Combined,1,4,2.52905225
+mixed,strong,24,Combined,2,4,2.4369375
+mixed,strong,24,Discrete Fréchet,0,4,0.01089575
+mixed,strong,24,Discrete Fréchet,1,4,0.01025
+mixed,strong,24,Discrete Fréchet,2,4,0.01015625
+mixed,strong,24,Deletion only,0,4,1.16486475
+mixed,strong,24,Deletion only,1,4,1.156875
+mixed,strong,24,Deletion only,2,4,7.72615625
+mixed,strong,25,Combined,0,4,2.53382275
+mixed,strong,25,Combined,1,4,2.5842395
+mixed,strong,25,Combined,2,4,2.643375
+mixed,strong,25,EDR,0,4,0.0102605
+mixed,strong,25,EDR,1,4,0.01354175
+mixed,strong,25,EDR,2,4,0.013396
+mixed,strong,25,Deletion only,0,4,1.174146
+mixed,strong,25,Deletion only,1,4,1.158
+mixed,strong,25,Deletion only,2,4,1.29725
+mixed,strong,25,Insertion only,0,4,2.4077085
+mixed,strong,25,Insertion only,1,4,2.2982605
+mixed,strong,25,Insertion only,2,4,2.449604
+mixed,strong,25,Discrete Fréchet,0,4,0.00815625
+mixed,strong,25,Discrete Fréchet,1,4,0.00514575
+mixed,strong,25,Discrete Fréchet,2,4,0.005073
+mixed,strong,25,LCSS,0,4,0.004125
+mixed,strong,25,LCSS,1,4,0.003698
+mixed,strong,25,LCSS,2,4,0.00364575
+mixed,strong,26,Discrete Fréchet,0,4,0.0067395
+mixed,strong,26,Discrete Fréchet,1,4,0.0099375
+mixed,strong,26,Discrete Fréchet,2,4,0.00990625
+mixed,strong,26,Deletion only,0,4,1.16890625
+mixed,strong,26,Deletion only,1,4,1.1655
+mixed,strong,26,Deletion only,2,4,1.14759375
+mixed,strong,26,EDR,0,4,0.01375
+mixed,strong,26,EDR,1,4,0.0138125
+mixed,strong,26,EDR,2,4,0.01315625
+mixed,strong,26,Combined,0,4,2.40583325
+mixed,strong,26,Combined,1,4,2.3934375
+mixed,strong,26,Combined,2,4,2.40373975
+mixed,strong,26,LCSS,0,4,0.00435425
+mixed,strong,26,LCSS,1,4,0.00389575
+mixed,strong,26,LCSS,2,4,0.00377075
+mixed,strong,26,Insertion only,0,4,2.39704175
+mixed,strong,26,Insertion only,1,4,2.2408125
+mixed,strong,26,Insertion only,2,4,2.28475
+mixed,strong,27,Deletion only,0,4,1.162771
+mixed,strong,27,Deletion only,1,4,1.15367725
+mixed,strong,27,Deletion only,2,4,1.170625
+mixed,strong,27,LCSS,0,4,0.0044895
+mixed,strong,27,LCSS,1,4,0.003927
+mixed,strong,27,LCSS,2,4,0.0040415
+mixed,strong,27,Insertion only,0,4,2.5109375
+mixed,strong,27,Insertion only,1,4,2.4278645
+mixed,strong,27,Insertion only,2,4,2.3648125
+mixed,strong,27,EDR,0,4,0.01358325
+mixed,strong,27,EDR,1,4,0.0131355
+mixed,strong,27,EDR,2,4,0.013125
+mixed,strong,27,Discrete Fréchet,0,4,0.0055625
+mixed,strong,27,Discrete Fréchet,1,4,0.00520825
+mixed,strong,27,Discrete Fréchet,2,4,0.00760425
+mixed,strong,27,Combined,0,4,2.5053855
+mixed,strong,27,Combined,1,4,2.5487605
+mixed,strong,27,Combined,2,4,2.49722925
+mixed,strong,28,LCSS,0,4,0.00423975
+mixed,strong,28,LCSS,1,4,0.00771875
+mixed,strong,28,LCSS,2,4,0.00371875
+mixed,strong,28,Discrete Fréchet,0,4,0.0131875
+mixed,strong,28,Discrete Fréchet,1,4,0.0075105
+mixed,strong,28,Discrete Fréchet,2,4,0.0086875
+mixed,strong,28,Deletion only,0,4,1.22959375
+mixed,strong,28,Deletion only,1,4,1.15865625
+mixed,strong,28,Deletion only,2,4,1.16752075
+mixed,strong,28,EDR,0,4,0.01378125
+mixed,strong,28,EDR,1,4,0.01347925
+mixed,strong,28,EDR,2,4,0.01325
+mixed,strong,28,Insertion only,0,4,2.35033325
+mixed,strong,28,Insertion only,1,4,2.290948
+mixed,strong,28,Insertion only,2,4,2.37878125
+mixed,strong,28,Combined,0,4,2.4459375
+mixed,strong,28,Combined,1,4,2.46029175
+mixed,strong,28,Combined,2,4,2.4460105
+mixed,strong,29,Insertion only,0,4,2.3125
+mixed,strong,29,Insertion only,1,4,2.3260625
+mixed,strong,29,Insertion only,2,4,2.31869775
+mixed,strong,29,Discrete Fréchet,0,4,0.007073
+mixed,strong,29,Discrete Fréchet,1,4,0.010177
+mixed,strong,29,Discrete Fréchet,2,4,0.00992725
+mixed,strong,29,Deletion only,0,4,1.21725
+mixed,strong,29,Deletion only,1,4,1.12695825
+mixed,strong,29,Deletion only,2,4,1.165
+mixed,strong,29,EDR,0,4,0.01397925
+mixed,strong,29,EDR,1,4,0.01327075
+mixed,strong,29,EDR,2,4,0.01311475
+mixed,strong,29,Combined,0,4,2.4655835
+mixed,strong,29,Combined,1,4,2.46039575
+mixed,strong,29,Combined,2,4,2.5361355
+mixed,strong,29,LCSS,0,4,0.009625
+mixed,strong,29,LCSS,1,4,0.00465625
+mixed,strong,29,LCSS,2,4,0.0039895
+mixed,strong,30,LCSS,0,4,0.0053125
+mixed,strong,30,LCSS,1,4,0.00383325
+mixed,strong,30,LCSS,2,4,0.0038125
+mixed,strong,30,Insertion only,0,4,2.664521
+mixed,strong,30,Insertion only,1,4,2.83659375
+mixed,strong,30,Insertion only,2,4,3.01609375
+mixed,strong,30,Deletion only,0,4,1.62159375
+mixed,strong,30,Deletion only,1,4,1.670177
+mixed,strong,30,Deletion only,2,4,1.38596875
+mixed,strong,30,EDR,0,4,0.01646875
+mixed,strong,30,EDR,1,4,0.014427
+mixed,strong,30,EDR,2,4,0.01419775
+mixed,strong,30,Combined,0,4,2.642948
+mixed,strong,30,Combined,1,4,2.77414575
+mixed,strong,30,Combined,2,4,2.85065625
+mixed,strong,30,Discrete Fréchet,0,4,0.01072925
+mixed,strong,30,Discrete Fréchet,1,4,0.01016675
+mixed,strong,30,Discrete Fréchet,2,4,0.01014575
+mixed,strong,31,Combined,0,4,2.84395825
+mixed,strong,31,Combined,1,4,2.8675
+mixed,strong,31,Combined,2,4,2.59640625
+mixed,strong,31,LCSS,0,4,0.00470825
+mixed,strong,31,LCSS,1,4,0.00379175
+mixed,strong,31,LCSS,2,4,0.00377075
+mixed,strong,31,Discrete Fréchet,0,4,0.01525
+mixed,strong,31,Discrete Fréchet,1,4,0.0139375
+mixed,strong,31,Discrete Fréchet,2,4,0.01120825
+mixed,strong,31,Deletion only,0,4,1.30333325
+mixed,strong,31,Deletion only,1,4,1.35565625
+mixed,strong,31,Deletion only,2,4,1.32997925
+mixed,strong,31,EDR,0,4,0.0116875
+mixed,strong,31,EDR,1,4,0.01371875
+mixed,strong,31,EDR,2,4,0.01421875
+mixed,strong,31,Insertion only,0,4,2.54490625
+mixed,strong,31,Insertion only,1,4,2.5836875
+mixed,strong,31,Insertion only,2,4,2.4284585
+mixed,strong,32,Discrete Fréchet,0,4,0.01047925
+mixed,strong,32,Discrete Fréchet,1,4,0.010125
+mixed,strong,32,Discrete Fréchet,2,4,0.01011475
+mixed,strong,32,LCSS,0,4,0.0041355
+mixed,strong,32,LCSS,1,4,0.00378125
+mixed,strong,32,LCSS,2,4,0.00377075
+mixed,strong,32,Deletion only,0,4,1.1963125
+mixed,strong,32,Deletion only,1,4,1.13365625
+mixed,strong,32,Deletion only,2,4,1.16458325
+mixed,strong,32,Combined,0,4,2.465302
+mixed,strong,32,Combined,1,4,2.51519775
+mixed,strong,32,Combined,2,4,2.46953125
+mixed,strong,32,EDR,0,4,0.01391675
+mixed,strong,32,EDR,1,4,0.0131665
+mixed,strong,32,EDR,2,4,0.0131355
+mixed,strong,32,Insertion only,0,4,2.33310425
+mixed,strong,32,Insertion only,1,4,2.27452075
+mixed,strong,32,Insertion only,2,4,2.269125
+mixed,strong,33,Discrete Fréchet,0,4,0.010323
+mixed,strong,33,Discrete Fréchet,1,4,0.0099375
+mixed,strong,33,Discrete Fréchet,2,4,0.009927
+mixed,strong,33,Insertion only,0,4,2.33092725
+mixed,strong,33,Insertion only,1,4,2.3222395
+mixed,strong,33,Insertion only,2,4,2.40178125
+mixed,strong,33,Combined,0,4,2.48010425
+mixed,strong,33,Combined,1,4,2.53183325
+mixed,strong,33,Combined,2,4,2.73644775
+mixed,strong,33,EDR,0,4,0.01475
+mixed,strong,33,EDR,1,4,0.0141665
+mixed,strong,33,EDR,2,4,0.01425
+mixed,strong,33,LCSS,0,4,0.004198
+mixed,strong,33,LCSS,1,4,0.00373975
+mixed,strong,33,LCSS,2,4,0.0037085
+mixed,strong,33,Deletion only,0,4,1.194323
+mixed,strong,33,Deletion only,1,4,1.15977075
+mixed,strong,33,Deletion only,2,4,1.172198
+mixed,strong,34,Combined,0,4,2.42578125
+mixed,strong,34,Combined,1,4,2.3965625
+mixed,strong,34,Combined,2,4,2.41364575
+mixed,strong,34,Discrete Fréchet,0,4,0.01080225
+mixed,strong,34,Discrete Fréchet,1,4,0.01014575
+mixed,strong,34,Discrete Fréchet,2,4,0.01009375
+mixed,strong,34,LCSS,0,4,0.005177
+mixed,strong,34,LCSS,1,4,0.0038125
+mixed,strong,34,LCSS,2,4,0.0037395
+mixed,strong,34,Deletion only,0,4,1.2190105
+mixed,strong,34,Deletion only,1,4,1.2180625
+mixed,strong,34,Deletion only,2,4,1.1535625
+mixed,strong,34,EDR,0,4,0.0073125
+mixed,strong,34,EDR,1,4,0.00673975
+mixed,strong,34,EDR,2,4,0.0133855
+mixed,strong,34,Insertion only,0,4,2.36852075
+mixed,strong,34,Insertion only,1,4,2.3303125
+mixed,strong,34,Insertion only,2,4,2.411823
+mixed,strong,35,Discrete Fréchet,0,4,0.01040625
+mixed,strong,35,Discrete Fréchet,1,4,0.00633325
+mixed,strong,35,Discrete Fréchet,2,4,0.0051145
+mixed,strong,35,LCSS,0,4,0.00409375
+mixed,strong,35,LCSS,1,4,0.003771
+mixed,strong,35,LCSS,2,4,0.0037395
+mixed,strong,35,Insertion only,0,4,2.2664895
+mixed,strong,35,Insertion only,1,4,2.2594895
+mixed,strong,35,Insertion only,2,4,2.53597925
+mixed,strong,35,Combined,0,4,2.82754175
+mixed,strong,35,Combined,1,4,2.6042605
+mixed,strong,35,Combined,2,4,2.47101025
+mixed,strong,35,Deletion only,0,4,1.15909375
+mixed,strong,35,Deletion only,1,4,1.143875
+mixed,strong,35,Deletion only,2,4,1.17683325
+mixed,strong,35,EDR,0,4,0.01373975
+mixed,strong,35,EDR,1,4,0.0135625
+mixed,strong,35,EDR,2,4,0.01340625
+mixed,strong,36,Insertion only,0,4,2.28266675
+mixed,strong,36,Insertion only,1,4,2.299927
+mixed,strong,36,Insertion only,2,4,2.30883325
+mixed,strong,36,Deletion only,0,4,1.27270825
+mixed,strong,36,Deletion only,1,4,1.15419775
+mixed,strong,36,Deletion only,2,4,1.15245825
+mixed,strong,36,LCSS,0,4,0.00430225
+mixed,strong,36,LCSS,1,4,0.00379175
+mixed,strong,36,LCSS,2,4,0.0038125
+mixed,strong,36,Discrete Fréchet,0,4,0.00790625
+mixed,strong,36,Discrete Fréchet,1,4,0.01011475
+mixed,strong,36,Discrete Fréchet,2,4,0.01008325
+mixed,strong,36,Combined,0,4,2.48067725
+mixed,strong,36,Combined,1,4,2.51502075
+mixed,strong,36,Combined,2,4,2.5653125
+mixed,strong,36,EDR,0,4,0.01396875
+mixed,strong,36,EDR,1,4,0.0133855
+mixed,strong,36,EDR,2,4,0.013552
+mixed,strong,37,LCSS,0,4,0.0042395
+mixed,strong,37,LCSS,1,4,0.003823
+mixed,strong,37,LCSS,2,4,0.0037605
+mixed,strong,37,Discrete Fréchet,0,4,0.008375
+mixed,strong,37,Discrete Fréchet,1,4,0.01057275
+mixed,strong,37,Discrete Fréchet,2,4,0.0106145
+mixed,strong,37,EDR,0,4,0.01340625
+mixed,strong,37,EDR,1,4,0.01339575
+mixed,strong,37,EDR,2,4,0.0133645
+mixed,strong,37,Deletion only,0,4,1.15223975
+mixed,strong,37,Deletion only,1,4,1.12134375
+mixed,strong,37,Deletion only,2,4,1.137875
+mixed,strong,37,Insertion only,0,4,2.2127395
+mixed,strong,37,Insertion only,1,4,2.2521145
+mixed,strong,37,Insertion only,2,4,2.218875
+mixed,strong,37,Combined,0,4,2.43746875
+mixed,strong,37,Combined,1,4,2.525552
+mixed,strong,37,Combined,2,4,2.46235425
+mixed,strong,38,Discrete Fréchet,0,4,0.01075
+mixed,strong,38,Discrete Fréchet,1,4,0.010125
+mixed,strong,38,Discrete Fréchet,2,4,0.01009375
+mixed,strong,38,LCSS,0,4,0.00420825
+mixed,strong,38,LCSS,1,4,0.00384375
+mixed,strong,38,LCSS,2,4,0.00385425
+mixed,strong,38,Deletion only,0,4,1.1405625
+mixed,strong,38,Deletion only,1,4,1.139448
+mixed,strong,38,Deletion only,2,4,1.1315
+mixed,strong,38,Insertion only,0,4,2.503625
+mixed,strong,38,Insertion only,1,4,2.32058325
+mixed,strong,38,Insertion only,2,4,2.28367725
+mixed,strong,38,Combined,0,4,2.5587605
+mixed,strong,38,Combined,1,4,2.4473855
+mixed,strong,38,Combined,2,4,2.4497395
+mixed,strong,38,EDR,0,4,0.01326025
+mixed,strong,38,EDR,1,4,0.01313525
+mixed,strong,38,EDR,2,4,0.013125
+mixed,strong,39,Discrete Fréchet,0,4,0.011771
+mixed,strong,39,Discrete Fréchet,1,4,0.01001025
+mixed,strong,39,Discrete Fréchet,2,4,0.009948
+mixed,strong,39,Deletion only,0,4,1.14297925
+mixed,strong,39,Deletion only,1,4,1.325125
+mixed,strong,39,Deletion only,2,4,1.1590415
+mixed,strong,39,LCSS,0,4,0.00428125
+mixed,strong,39,LCSS,1,4,0.0038125
+mixed,strong,39,LCSS,2,4,0.0038125
+mixed,strong,39,EDR,0,4,0.01359375
+mixed,strong,39,EDR,1,4,0.0133855
+mixed,strong,39,EDR,2,4,0.01341675
+mixed,strong,39,Insertion only,0,4,2.418698
+mixed,strong,39,Insertion only,1,4,2.328729
+mixed,strong,39,Insertion only,2,4,2.31404175
+mixed,strong,39,Combined,0,4,2.5559375
+mixed,strong,39,Combined,1,4,3.29672925
+mixed,strong,39,Combined,2,4,2.5705

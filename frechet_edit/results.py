@@ -51,6 +51,7 @@ def build_result(
     delta: float,
     table: NDArray[np.float64],
     choices: NDArray[np.object_],
+    keep_choices: NDArray[np.object_],
     insert_from: NDArray[np.int64] | None = None,
     mu: tuple[int, ...] | None = None,
     return_witness: bool = False,
@@ -67,8 +68,12 @@ def build_result(
     i, j = len(pi), len(sigma)
     reverse_provenance: list[tuple[str, object]] = []
     deleted: list[int] = []
+    matching_original = False
     while i > 0 or j > 0:
-        action = choices[i, j]
+        action = keep_choices[i, j] if matching_original else choices[i, j]
+        matching_original = False
+        if action == "keep":
+            action = keep_choices[i, j]
         if action == "delete":
             deleted.append(j - 1)
             j -= 1
@@ -81,6 +86,7 @@ def build_result(
             j -= 1
         elif action == "keep-vertical":
             i -= 1
+            matching_original = True
         elif action == "insert":
             if insert_from is None:
                 raise RuntimeError("missing insertion predecessor table")
