@@ -1,0 +1,1198 @@
+route,delta_m,mode,edits
+0,5,Deletion only,
+0,10,Deletion only,
+0,15,Deletion only,
+0,25,Deletion only,
+0,35,Deletion only,
+0,50,Deletion only,
+0,100,Deletion only,5
+0,5,Insertion only,
+0,10,Insertion only,
+0,15,Insertion only,
+0,25,Insertion only,
+0,35,Insertion only,
+0,50,Insertion only,
+0,100,Insertion only,
+0,5,Combined,15
+0,10,Combined,15
+0,15,Combined,12
+0,25,Combined,12
+0,35,Combined,6
+0,50,Combined,6
+0,100,Combined,5
+1,5,Deletion only,
+1,10,Deletion only,
+1,15,Deletion only,
+1,25,Deletion only,
+1,35,Deletion only,
+1,50,Deletion only,
+1,100,Deletion only,5
+1,5,Insertion only,
+1,10,Insertion only,
+1,15,Insertion only,
+1,25,Insertion only,
+1,35,Insertion only,
+1,50,Insertion only,
+1,100,Insertion only,
+1,5,Combined,15
+1,10,Combined,15
+1,15,Combined,13
+1,25,Combined,12
+1,35,Combined,6
+1,50,Combined,6
+1,100,Combined,5
+2,5,Deletion only,
+2,10,Deletion only,
+2,15,Deletion only,
+2,25,Deletion only,
+2,35,Deletion only,
+2,50,Deletion only,
+2,100,Deletion only,
+2,5,Insertion only,
+2,10,Insertion only,
+2,15,Insertion only,
+2,25,Insertion only,
+2,35,Insertion only,
+2,50,Insertion only,
+2,100,Insertion only,
+2,5,Combined,15
+2,10,Combined,15
+2,15,Combined,14
+2,25,Combined,12
+2,35,Combined,11
+2,50,Combined,6
+2,100,Combined,6
+3,5,Deletion only,
+3,10,Deletion only,
+3,15,Deletion only,
+3,25,Deletion only,
+3,35,Deletion only,
+3,50,Deletion only,
+3,100,Deletion only,5
+3,5,Insertion only,
+3,10,Insertion only,
+3,15,Insertion only,
+3,25,Insertion only,
+3,35,Insertion only,
+3,50,Insertion only,
+3,100,Insertion only,
+3,5,Combined,15
+3,10,Combined,12
+3,15,Combined,12
+3,25,Combined,7
+3,35,Combined,6
+3,50,Combined,6
+3,100,Combined,5
+4,5,Deletion only,
+4,10,Deletion only,
+4,15,Deletion only,
+4,25,Deletion only,
+4,35,Deletion only,
+4,50,Deletion only,
+4,100,Deletion only,
+4,5,Insertion only,
+4,10,Insertion only,
+4,15,Insertion only,
+4,25,Insertion only,
+4,35,Insertion only,
+4,50,Insertion only,
+4,100,Insertion only,
+4,5,Combined,15
+4,10,Combined,15
+4,15,Combined,15
+4,25,Combined,13
+4,35,Combined,10
+4,50,Combined,6
+4,100,Combined,6
+5,5,Deletion only,
+5,10,Deletion only,
+5,15,Deletion only,
+5,25,Deletion only,
+5,35,Deletion only,
+5,50,Deletion only,
+5,100,Deletion only,
+5,5,Insertion only,
+5,10,Insertion only,
+5,15,Insertion only,
+5,25,Insertion only,
+5,35,Insertion only,
+5,50,Insertion only,
+5,100,Insertion only,
+5,5,Combined,15
+5,10,Combined,15
+5,15,Combined,15
+5,25,Combined,14
+5,35,Combined,12
+5,50,Combined,10
+5,100,Combined,6
+6,5,Deletion only,
+6,10,Deletion only,
+6,15,Deletion only,
+6,25,Deletion only,
+6,35,Deletion only,
+6,50,Deletion only,
+6,100,Deletion only,
+6,5,Insertion only,
+6,10,Insertion only,
+6,15,Insertion only,
+6,25,Insertion only,
+6,35,Insertion only,
+6,50,Insertion only,
+6,100,Insertion only,
+6,5,Combined,15
+6,10,Combined,15
+6,15,Combined,15
+6,25,Combined,14
+6,35,Combined,12
+6,50,Combined,11
+6,100,Combined,6
+7,5,Deletion only,
+7,10,Deletion only,
+7,15,Deletion only,
+7,25,Deletion only,
+7,35,Deletion only,
+7,50,Deletion only,
+7,100,Deletion only,
+7,5,Insertion only,
+7,10,Insertion only,
+7,15,Insertion only,
+7,25,Insertion only,
+7,35,Insertion only,
+7,50,Insertion only,
+7,100,Insertion only,
+7,5,Combined,15
+7,10,Combined,15
+7,15,Combined,15
+7,25,Combined,15
+7,35,Combined,13
+7,50,Combined,13
+7,100,Combined,6
+8,5,Deletion only,
+8,10,Deletion only,
+8,15,Deletion only,
+8,25,Deletion only,
+8,35,Deletion only,
+8,50,Deletion only,
+8,100,Deletion only,5
+8,5,Insertion only,
+8,10,Insertion only,
+8,15,Insertion only,
+8,25,Insertion only,
+8,35,Insertion only,
+8,50,Insertion only,
+8,100,Insertion only,
+8,5,Combined,15
+8,10,Combined,14
+8,15,Combined,13
+8,25,Combined,7
+8,35,Combined,6
+8,50,Combined,6
+8,100,Combined,5
+9,5,Deletion only,
+9,10,Deletion only,
+9,15,Deletion only,
+9,25,Deletion only,
+9,35,Deletion only,
+9,50,Deletion only,
+9,100,Deletion only,5
+9,5,Insertion only,
+9,10,Insertion only,
+9,15,Insertion only,
+9,25,Insertion only,
+9,35,Insertion only,
+9,50,Insertion only,
+9,100,Insertion only,
+9,5,Combined,15
+9,10,Combined,15
+9,15,Combined,15
+9,25,Combined,13
+9,35,Combined,10
+9,50,Combined,8
+9,100,Combined,5
+10,5,Deletion only,
+10,10,Deletion only,
+10,15,Deletion only,
+10,25,Deletion only,
+10,35,Deletion only,
+10,50,Deletion only,
+10,100,Deletion only,5
+10,5,Insertion only,
+10,10,Insertion only,
+10,15,Insertion only,
+10,25,Insertion only,
+10,35,Insertion only,
+10,50,Insertion only,
+10,100,Insertion only,
+10,5,Combined,15
+10,10,Combined,13
+10,15,Combined,13
+10,25,Combined,9
+10,35,Combined,6
+10,50,Combined,6
+10,100,Combined,5
+11,5,Deletion only,
+11,10,Deletion only,
+11,15,Deletion only,
+11,25,Deletion only,
+11,35,Deletion only,
+11,50,Deletion only,
+11,100,Deletion only,5
+11,5,Insertion only,
+11,10,Insertion only,
+11,15,Insertion only,
+11,25,Insertion only,
+11,35,Insertion only,
+11,50,Insertion only,
+11,100,Insertion only,
+11,5,Combined,15
+11,10,Combined,13
+11,15,Combined,12
+11,25,Combined,6
+11,35,Combined,6
+11,50,Combined,6
+11,100,Combined,5
+12,5,Deletion only,
+12,10,Deletion only,
+12,15,Deletion only,
+12,25,Deletion only,
+12,35,Deletion only,
+12,50,Deletion only,
+12,100,Deletion only,
+12,5,Insertion only,
+12,10,Insertion only,
+12,15,Insertion only,
+12,25,Insertion only,
+12,35,Insertion only,
+12,50,Insertion only,
+12,100,Insertion only,
+12,5,Combined,15
+12,10,Combined,15
+12,15,Combined,14
+12,25,Combined,14
+12,35,Combined,12
+12,50,Combined,12
+12,100,Combined,6
+13,5,Deletion only,
+13,10,Deletion only,
+13,15,Deletion only,
+13,25,Deletion only,
+13,35,Deletion only,
+13,50,Deletion only,
+13,100,Deletion only,5
+13,5,Insertion only,
+13,10,Insertion only,
+13,15,Insertion only,
+13,25,Insertion only,
+13,35,Insertion only,
+13,50,Insertion only,
+13,100,Insertion only,
+13,5,Combined,15
+13,10,Combined,14
+13,15,Combined,13
+13,25,Combined,8
+13,35,Combined,8
+13,50,Combined,6
+13,100,Combined,5
+14,5,Deletion only,
+14,10,Deletion only,
+14,15,Deletion only,
+14,25,Deletion only,
+14,35,Deletion only,
+14,50,Deletion only,
+14,100,Deletion only,5
+14,5,Insertion only,
+14,10,Insertion only,
+14,15,Insertion only,
+14,25,Insertion only,
+14,35,Insertion only,
+14,50,Insertion only,
+14,100,Insertion only,
+14,5,Combined,15
+14,10,Combined,14
+14,15,Combined,13
+14,25,Combined,10
+14,35,Combined,7
+14,50,Combined,6
+14,100,Combined,5
+15,5,Deletion only,
+15,10,Deletion only,
+15,15,Deletion only,
+15,25,Deletion only,
+15,35,Deletion only,
+15,50,Deletion only,5
+15,100,Deletion only,5
+15,5,Insertion only,
+15,10,Insertion only,
+15,15,Insertion only,
+15,25,Insertion only,
+15,35,Insertion only,
+15,50,Insertion only,
+15,100,Insertion only,
+15,5,Combined,14
+15,10,Combined,11
+15,15,Combined,9
+15,25,Combined,6
+15,35,Combined,6
+15,50,Combined,5
+15,100,Combined,5
+16,5,Deletion only,
+16,10,Deletion only,
+16,15,Deletion only,
+16,25,Deletion only,
+16,35,Deletion only,
+16,50,Deletion only,
+16,100,Deletion only,
+16,5,Insertion only,
+16,10,Insertion only,
+16,15,Insertion only,
+16,25,Insertion only,
+16,35,Insertion only,
+16,50,Insertion only,
+16,100,Insertion only,
+16,5,Combined,15
+16,10,Combined,15
+16,15,Combined,15
+16,25,Combined,13
+16,35,Combined,13
+16,50,Combined,6
+16,100,Combined,6
+17,5,Deletion only,
+17,10,Deletion only,
+17,15,Deletion only,
+17,25,Deletion only,
+17,35,Deletion only,
+17,50,Deletion only,
+17,100,Deletion only,5
+17,5,Insertion only,
+17,10,Insertion only,
+17,15,Insertion only,
+17,25,Insertion only,
+17,35,Insertion only,
+17,50,Insertion only,
+17,100,Insertion only,
+17,5,Combined,15
+17,10,Combined,15
+17,15,Combined,13
+17,25,Combined,9
+17,35,Combined,7
+17,50,Combined,6
+17,100,Combined,5
+18,5,Deletion only,
+18,10,Deletion only,
+18,15,Deletion only,
+18,25,Deletion only,
+18,35,Deletion only,5
+18,50,Deletion only,5
+18,100,Deletion only,5
+18,5,Insertion only,
+18,10,Insertion only,
+18,15,Insertion only,
+18,25,Insertion only,
+18,35,Insertion only,
+18,50,Insertion only,
+18,100,Insertion only,
+18,5,Combined,15
+18,10,Combined,12
+18,15,Combined,11
+18,25,Combined,6
+18,35,Combined,5
+18,50,Combined,5
+18,100,Combined,5
+19,5,Deletion only,
+19,10,Deletion only,
+19,15,Deletion only,
+19,25,Deletion only,
+19,35,Deletion only,
+19,50,Deletion only,
+19,100,Deletion only,5
+19,5,Insertion only,
+19,10,Insertion only,
+19,15,Insertion only,
+19,25,Insertion only,
+19,35,Insertion only,
+19,50,Insertion only,
+19,100,Insertion only,
+19,5,Combined,15
+19,10,Combined,15
+19,15,Combined,14
+19,25,Combined,10
+19,35,Combined,6
+19,50,Combined,6
+19,100,Combined,5
+20,5,Deletion only,
+20,10,Deletion only,
+20,15,Deletion only,
+20,25,Deletion only,
+20,35,Deletion only,
+20,50,Deletion only,5
+20,100,Deletion only,5
+20,5,Insertion only,
+20,10,Insertion only,
+20,15,Insertion only,
+20,25,Insertion only,
+20,35,Insertion only,
+20,50,Insertion only,
+20,100,Insertion only,
+20,5,Combined,15
+20,10,Combined,15
+20,15,Combined,12
+20,25,Combined,6
+20,35,Combined,6
+20,50,Combined,5
+20,100,Combined,5
+21,5,Deletion only,
+21,10,Deletion only,
+21,15,Deletion only,
+21,25,Deletion only,
+21,35,Deletion only,
+21,50,Deletion only,
+21,100,Deletion only,
+21,5,Insertion only,
+21,10,Insertion only,
+21,15,Insertion only,
+21,25,Insertion only,
+21,35,Insertion only,
+21,50,Insertion only,
+21,100,Insertion only,
+21,5,Combined,15
+21,10,Combined,15
+21,15,Combined,15
+21,25,Combined,12
+21,35,Combined,12
+21,50,Combined,8
+21,100,Combined,7
+22,5,Deletion only,
+22,10,Deletion only,
+22,15,Deletion only,
+22,25,Deletion only,
+22,35,Deletion only,
+22,50,Deletion only,
+22,100,Deletion only,
+22,5,Insertion only,
+22,10,Insertion only,
+22,15,Insertion only,
+22,25,Insertion only,
+22,35,Insertion only,
+22,50,Insertion only,
+22,100,Insertion only,
+22,5,Combined,15
+22,10,Combined,15
+22,15,Combined,14
+22,25,Combined,11
+22,35,Combined,10
+22,50,Combined,8
+22,100,Combined,6
+23,5,Deletion only,
+23,10,Deletion only,
+23,15,Deletion only,
+23,25,Deletion only,
+23,35,Deletion only,
+23,50,Deletion only,
+23,100,Deletion only,
+23,5,Insertion only,
+23,10,Insertion only,
+23,15,Insertion only,
+23,25,Insertion only,
+23,35,Insertion only,
+23,50,Insertion only,
+23,100,Insertion only,
+23,5,Combined,15
+23,10,Combined,15
+23,15,Combined,15
+23,25,Combined,13
+23,35,Combined,11
+23,50,Combined,9
+23,100,Combined,6
+24,5,Deletion only,
+24,10,Deletion only,
+24,15,Deletion only,
+24,25,Deletion only,
+24,35,Deletion only,
+24,50,Deletion only,
+24,100,Deletion only,
+24,5,Insertion only,
+24,10,Insertion only,
+24,15,Insertion only,
+24,25,Insertion only,
+24,35,Insertion only,
+24,50,Insertion only,
+24,100,Insertion only,
+24,5,Combined,15
+24,10,Combined,15
+24,15,Combined,15
+24,25,Combined,13
+24,35,Combined,12
+24,50,Combined,11
+24,100,Combined,6
+25,5,Deletion only,
+25,10,Deletion only,
+25,15,Deletion only,
+25,25,Deletion only,
+25,35,Deletion only,
+25,50,Deletion only,5
+25,100,Deletion only,5
+25,5,Insertion only,
+25,10,Insertion only,
+25,15,Insertion only,
+25,25,Insertion only,
+25,35,Insertion only,
+25,50,Insertion only,
+25,100,Insertion only,
+25,5,Combined,14
+25,10,Combined,12
+25,15,Combined,7
+25,25,Combined,6
+25,35,Combined,6
+25,50,Combined,5
+25,100,Combined,5
+26,5,Deletion only,
+26,10,Deletion only,
+26,15,Deletion only,
+26,25,Deletion only,
+26,35,Deletion only,
+26,50,Deletion only,
+26,100,Deletion only,
+26,5,Insertion only,
+26,10,Insertion only,
+26,15,Insertion only,
+26,25,Insertion only,
+26,35,Insertion only,
+26,50,Insertion only,
+26,100,Insertion only,
+26,5,Combined,15
+26,10,Combined,15
+26,15,Combined,15
+26,25,Combined,13
+26,35,Combined,12
+26,50,Combined,9
+26,100,Combined,6
+27,5,Deletion only,
+27,10,Deletion only,
+27,15,Deletion only,
+27,25,Deletion only,
+27,35,Deletion only,
+27,50,Deletion only,5
+27,100,Deletion only,5
+27,5,Insertion only,
+27,10,Insertion only,
+27,15,Insertion only,
+27,25,Insertion only,
+27,35,Insertion only,
+27,50,Insertion only,
+27,100,Insertion only,
+27,5,Combined,15
+27,10,Combined,11
+27,15,Combined,8
+27,25,Combined,6
+27,35,Combined,6
+27,50,Combined,5
+27,100,Combined,5
+28,5,Deletion only,
+28,10,Deletion only,
+28,15,Deletion only,
+28,25,Deletion only,
+28,35,Deletion only,
+28,50,Deletion only,
+28,100,Deletion only,
+28,5,Insertion only,
+28,10,Insertion only,
+28,15,Insertion only,
+28,25,Insertion only,
+28,35,Insertion only,
+28,50,Insertion only,
+28,100,Insertion only,
+28,5,Combined,15
+28,10,Combined,15
+28,15,Combined,15
+28,25,Combined,14
+28,35,Combined,13
+28,50,Combined,8
+28,100,Combined,6
+29,5,Deletion only,
+29,10,Deletion only,
+29,15,Deletion only,
+29,25,Deletion only,
+29,35,Deletion only,
+29,50,Deletion only,
+29,100,Deletion only,
+29,5,Insertion only,
+29,10,Insertion only,
+29,15,Insertion only,
+29,25,Insertion only,
+29,35,Insertion only,
+29,50,Insertion only,
+29,100,Insertion only,
+29,5,Combined,15
+29,10,Combined,15
+29,15,Combined,15
+29,25,Combined,14
+29,35,Combined,13
+29,50,Combined,8
+29,100,Combined,6
+30,5,Deletion only,
+30,10,Deletion only,
+30,15,Deletion only,
+30,25,Deletion only,
+30,35,Deletion only,
+30,50,Deletion only,
+30,100,Deletion only,
+30,5,Insertion only,
+30,10,Insertion only,
+30,15,Insertion only,
+30,25,Insertion only,
+30,35,Insertion only,
+30,50,Insertion only,
+30,100,Insertion only,
+30,5,Combined,15
+30,10,Combined,15
+30,15,Combined,13
+30,25,Combined,11
+30,35,Combined,10
+30,50,Combined,6
+30,100,Combined,6
+31,5,Deletion only,
+31,10,Deletion only,
+31,15,Deletion only,
+31,25,Deletion only,
+31,35,Deletion only,
+31,50,Deletion only,
+31,100,Deletion only,5
+31,5,Insertion only,
+31,10,Insertion only,
+31,15,Insertion only,
+31,25,Insertion only,
+31,35,Insertion only,
+31,50,Insertion only,
+31,100,Insertion only,
+31,5,Combined,15
+31,10,Combined,15
+31,15,Combined,13
+31,25,Combined,10
+31,35,Combined,6
+31,50,Combined,6
+31,100,Combined,5
+32,5,Deletion only,
+32,10,Deletion only,
+32,15,Deletion only,
+32,25,Deletion only,
+32,35,Deletion only,
+32,50,Deletion only,
+32,100,Deletion only,
+32,5,Insertion only,
+32,10,Insertion only,
+32,15,Insertion only,
+32,25,Insertion only,
+32,35,Insertion only,
+32,50,Insertion only,
+32,100,Insertion only,
+32,5,Combined,15
+32,10,Combined,15
+32,15,Combined,15
+32,25,Combined,11
+32,35,Combined,10
+32,50,Combined,7
+32,100,Combined,6
+33,5,Deletion only,
+33,10,Deletion only,
+33,15,Deletion only,
+33,25,Deletion only,7
+33,35,Deletion only,5
+33,50,Deletion only,5
+33,100,Deletion only,5
+33,5,Insertion only,
+33,10,Insertion only,
+33,15,Insertion only,
+33,25,Insertion only,
+33,35,Insertion only,
+33,50,Insertion only,
+33,100,Insertion only,
+33,5,Combined,13
+33,10,Combined,8
+33,15,Combined,6
+33,25,Combined,6
+33,35,Combined,5
+33,50,Combined,5
+33,100,Combined,5
+34,5,Deletion only,
+34,10,Deletion only,
+34,15,Deletion only,
+34,25,Deletion only,
+34,35,Deletion only,5
+34,50,Deletion only,5
+34,100,Deletion only,5
+34,5,Insertion only,
+34,10,Insertion only,
+34,15,Insertion only,
+34,25,Insertion only,
+34,35,Insertion only,
+34,50,Insertion only,
+34,100,Insertion only,
+34,5,Combined,14
+34,10,Combined,12
+34,15,Combined,7
+34,25,Combined,6
+34,35,Combined,5
+34,50,Combined,5
+34,100,Combined,5
+35,5,Deletion only,
+35,10,Deletion only,
+35,15,Deletion only,
+35,25,Deletion only,
+35,35,Deletion only,
+35,50,Deletion only,
+35,100,Deletion only,
+35,5,Insertion only,
+35,10,Insertion only,
+35,15,Insertion only,
+35,25,Insertion only,
+35,35,Insertion only,
+35,50,Insertion only,
+35,100,Insertion only,
+35,5,Combined,15
+35,10,Combined,15
+35,15,Combined,15
+35,25,Combined,12
+35,35,Combined,11
+35,50,Combined,6
+35,100,Combined,6
+36,5,Deletion only,
+36,10,Deletion only,
+36,15,Deletion only,
+36,25,Deletion only,
+36,35,Deletion only,
+36,50,Deletion only,7
+36,100,Deletion only,5
+36,5,Insertion only,
+36,10,Insertion only,
+36,15,Insertion only,
+36,25,Insertion only,
+36,35,Insertion only,
+36,50,Insertion only,
+36,100,Insertion only,
+36,5,Combined,15
+36,10,Combined,14
+36,15,Combined,12
+36,25,Combined,11
+36,35,Combined,6
+36,50,Combined,6
+36,100,Combined,5
+37,5,Deletion only,
+37,10,Deletion only,
+37,15,Deletion only,
+37,25,Deletion only,
+37,35,Deletion only,
+37,50,Deletion only,
+37,100,Deletion only,5
+37,5,Insertion only,
+37,10,Insertion only,
+37,15,Insertion only,
+37,25,Insertion only,
+37,35,Insertion only,
+37,50,Insertion only,
+37,100,Insertion only,
+37,5,Combined,15
+37,10,Combined,14
+37,15,Combined,13
+37,25,Combined,9
+37,35,Combined,7
+37,50,Combined,6
+37,100,Combined,5
+38,5,Deletion only,
+38,10,Deletion only,
+38,15,Deletion only,
+38,25,Deletion only,
+38,35,Deletion only,
+38,50,Deletion only,9
+38,100,Deletion only,5
+38,5,Insertion only,
+38,10,Insertion only,
+38,15,Insertion only,
+38,25,Insertion only,
+38,35,Insertion only,
+38,50,Insertion only,
+38,100,Insertion only,
+38,5,Combined,15
+38,10,Combined,13
+38,15,Combined,11
+38,25,Combined,6
+38,35,Combined,6
+38,50,Combined,6
+38,100,Combined,5
+39,5,Deletion only,
+39,10,Deletion only,
+39,15,Deletion only,
+39,25,Deletion only,
+39,35,Deletion only,
+39,50,Deletion only,
+39,100,Deletion only,5
+39,5,Insertion only,
+39,10,Insertion only,
+39,15,Insertion only,
+39,25,Insertion only,
+39,35,Insertion only,
+39,50,Insertion only,
+39,100,Insertion only,
+39,5,Combined,15
+39,10,Combined,15
+39,15,Combined,12
+39,25,Combined,6
+39,35,Combined,6
+39,50,Combined,6
+39,100,Combined,5
+40,5,Deletion only,
+40,10,Deletion only,
+40,15,Deletion only,
+40,25,Deletion only,
+40,35,Deletion only,
+40,50,Deletion only,
+40,100,Deletion only,
+40,5,Insertion only,
+40,10,Insertion only,
+40,15,Insertion only,
+40,25,Insertion only,
+40,35,Insertion only,
+40,50,Insertion only,
+40,100,Insertion only,
+40,5,Combined,15
+40,10,Combined,15
+40,15,Combined,15
+40,25,Combined,15
+40,35,Combined,13
+40,50,Combined,13
+40,100,Combined,6
+41,5,Deletion only,
+41,10,Deletion only,
+41,15,Deletion only,
+41,25,Deletion only,
+41,35,Deletion only,
+41,50,Deletion only,5
+41,100,Deletion only,5
+41,5,Insertion only,
+41,10,Insertion only,
+41,15,Insertion only,
+41,25,Insertion only,
+41,35,Insertion only,
+41,50,Insertion only,
+41,100,Insertion only,
+41,5,Combined,13
+41,10,Combined,11
+41,15,Combined,10
+41,25,Combined,6
+41,35,Combined,6
+41,50,Combined,5
+41,100,Combined,5
+42,5,Deletion only,
+42,10,Deletion only,
+42,15,Deletion only,
+42,25,Deletion only,
+42,35,Deletion only,
+42,50,Deletion only,
+42,100,Deletion only,
+42,5,Insertion only,
+42,10,Insertion only,
+42,15,Insertion only,
+42,25,Insertion only,
+42,35,Insertion only,
+42,50,Insertion only,
+42,100,Insertion only,
+42,5,Combined,15
+42,10,Combined,15
+42,15,Combined,15
+42,25,Combined,12
+42,35,Combined,11
+42,50,Combined,7
+42,100,Combined,6
+43,5,Deletion only,
+43,10,Deletion only,
+43,15,Deletion only,
+43,25,Deletion only,
+43,35,Deletion only,
+43,50,Deletion only,
+43,100,Deletion only,
+43,5,Insertion only,
+43,10,Insertion only,
+43,15,Insertion only,
+43,25,Insertion only,
+43,35,Insertion only,
+43,50,Insertion only,
+43,100,Insertion only,
+43,5,Combined,15
+43,10,Combined,15
+43,15,Combined,15
+43,25,Combined,12
+43,35,Combined,11
+43,50,Combined,6
+43,100,Combined,6
+44,5,Deletion only,
+44,10,Deletion only,
+44,15,Deletion only,
+44,25,Deletion only,
+44,35,Deletion only,
+44,50,Deletion only,
+44,100,Deletion only,
+44,5,Insertion only,
+44,10,Insertion only,
+44,15,Insertion only,
+44,25,Insertion only,
+44,35,Insertion only,
+44,50,Insertion only,
+44,100,Insertion only,
+44,5,Combined,15
+44,10,Combined,15
+44,15,Combined,15
+44,25,Combined,13
+44,35,Combined,12
+44,50,Combined,6
+44,100,Combined,6
+45,5,Deletion only,
+45,10,Deletion only,
+45,15,Deletion only,
+45,25,Deletion only,
+45,35,Deletion only,
+45,50,Deletion only,
+45,100,Deletion only,
+45,5,Insertion only,
+45,10,Insertion only,
+45,15,Insertion only,
+45,25,Insertion only,
+45,35,Insertion only,
+45,50,Insertion only,
+45,100,Insertion only,
+45,5,Combined,15
+45,10,Combined,15
+45,15,Combined,15
+45,25,Combined,13
+45,35,Combined,12
+45,50,Combined,11
+45,100,Combined,6
+46,5,Deletion only,
+46,10,Deletion only,
+46,15,Deletion only,
+46,25,Deletion only,
+46,35,Deletion only,
+46,50,Deletion only,
+46,100,Deletion only,
+46,5,Insertion only,
+46,10,Insertion only,
+46,15,Insertion only,
+46,25,Insertion only,
+46,35,Insertion only,
+46,50,Insertion only,
+46,100,Insertion only,
+46,5,Combined,15
+46,10,Combined,15
+46,15,Combined,14
+46,25,Combined,14
+46,35,Combined,11
+46,50,Combined,10
+46,100,Combined,6
+47,5,Deletion only,
+47,10,Deletion only,
+47,15,Deletion only,
+47,25,Deletion only,
+47,35,Deletion only,
+47,50,Deletion only,
+47,100,Deletion only,
+47,5,Insertion only,
+47,10,Insertion only,
+47,15,Insertion only,
+47,25,Insertion only,
+47,35,Insertion only,
+47,50,Insertion only,
+47,100,Insertion only,
+47,5,Combined,15
+47,10,Combined,15
+47,15,Combined,15
+47,25,Combined,13
+47,35,Combined,13
+47,50,Combined,7
+47,100,Combined,6
+48,5,Deletion only,
+48,10,Deletion only,
+48,15,Deletion only,
+48,25,Deletion only,
+48,35,Deletion only,
+48,50,Deletion only,
+48,100,Deletion only,5
+48,5,Insertion only,
+48,10,Insertion only,
+48,15,Insertion only,
+48,25,Insertion only,
+48,35,Insertion only,
+48,50,Insertion only,
+48,100,Insertion only,
+48,5,Combined,15
+48,10,Combined,14
+48,15,Combined,13
+48,25,Combined,7
+48,35,Combined,6
+48,50,Combined,6
+48,100,Combined,5
+49,5,Deletion only,
+49,10,Deletion only,
+49,15,Deletion only,
+49,25,Deletion only,
+49,35,Deletion only,
+49,50,Deletion only,
+49,100,Deletion only,
+49,5,Insertion only,
+49,10,Insertion only,
+49,15,Insertion only,
+49,25,Insertion only,
+49,35,Insertion only,
+49,50,Insertion only,
+49,100,Insertion only,
+49,5,Combined,15
+49,10,Combined,15
+49,15,Combined,15
+49,25,Combined,12
+49,35,Combined,9
+49,50,Combined,6
+49,100,Combined,6
+50,5,Deletion only,
+50,10,Deletion only,
+50,15,Deletion only,
+50,25,Deletion only,
+50,35,Deletion only,
+50,50,Deletion only,
+50,100,Deletion only,5
+50,5,Insertion only,
+50,10,Insertion only,
+50,15,Insertion only,
+50,25,Insertion only,
+50,35,Insertion only,
+50,50,Insertion only,
+50,100,Insertion only,
+50,5,Combined,15
+50,10,Combined,15
+50,15,Combined,13
+50,25,Combined,10
+50,35,Combined,6
+50,50,Combined,6
+50,100,Combined,5
+51,5,Deletion only,
+51,10,Deletion only,
+51,15,Deletion only,
+51,25,Deletion only,
+51,35,Deletion only,
+51,50,Deletion only,
+51,100,Deletion only,5
+51,5,Insertion only,
+51,10,Insertion only,
+51,15,Insertion only,
+51,25,Insertion only,
+51,35,Insertion only,
+51,50,Insertion only,
+51,100,Insertion only,
+51,5,Combined,15
+51,10,Combined,15
+51,15,Combined,12
+51,25,Combined,11
+51,35,Combined,6
+51,50,Combined,6
+51,100,Combined,5
+52,5,Deletion only,
+52,10,Deletion only,
+52,15,Deletion only,
+52,25,Deletion only,
+52,35,Deletion only,
+52,50,Deletion only,
+52,100,Deletion only,5
+52,5,Insertion only,
+52,10,Insertion only,
+52,15,Insertion only,
+52,25,Insertion only,
+52,35,Insertion only,
+52,50,Insertion only,
+52,100,Insertion only,
+52,5,Combined,15
+52,10,Combined,15
+52,15,Combined,13
+52,25,Combined,13
+52,35,Combined,8
+52,50,Combined,6
+52,100,Combined,5
+53,5,Deletion only,
+53,10,Deletion only,
+53,15,Deletion only,
+53,25,Deletion only,
+53,35,Deletion only,
+53,50,Deletion only,
+53,100,Deletion only,5
+53,5,Insertion only,
+53,10,Insertion only,
+53,15,Insertion only,
+53,25,Insertion only,
+53,35,Insertion only,
+53,50,Insertion only,
+53,100,Insertion only,
+53,5,Combined,13
+53,10,Combined,13
+53,15,Combined,8
+53,25,Combined,7
+53,35,Combined,6
+53,50,Combined,6
+53,100,Combined,5
+54,5,Deletion only,
+54,10,Deletion only,
+54,15,Deletion only,
+54,25,Deletion only,
+54,35,Deletion only,
+54,50,Deletion only,
+54,100,Deletion only,
+54,5,Insertion only,
+54,10,Insertion only,
+54,15,Insertion only,
+54,25,Insertion only,
+54,35,Insertion only,
+54,50,Insertion only,
+54,100,Insertion only,
+54,5,Combined,15
+54,10,Combined,15
+54,15,Combined,15
+54,25,Combined,13
+54,35,Combined,11
+54,50,Combined,6
+54,100,Combined,6
+55,5,Deletion only,
+55,10,Deletion only,
+55,15,Deletion only,
+55,25,Deletion only,
+55,35,Deletion only,
+55,50,Deletion only,
+55,100,Deletion only,
+55,5,Insertion only,
+55,10,Insertion only,
+55,15,Insertion only,
+55,25,Insertion only,
+55,35,Insertion only,
+55,50,Insertion only,
+55,100,Insertion only,
+55,5,Combined,15
+55,10,Combined,15
+55,15,Combined,15
+55,25,Combined,14
+55,35,Combined,13
+55,50,Combined,12
+55,100,Combined,6
+56,5,Deletion only,
+56,10,Deletion only,
+56,15,Deletion only,
+56,25,Deletion only,
+56,35,Deletion only,
+56,50,Deletion only,
+56,100,Deletion only,5
+56,5,Insertion only,
+56,10,Insertion only,
+56,15,Insertion only,
+56,25,Insertion only,
+56,35,Insertion only,
+56,50,Insertion only,
+56,100,Insertion only,
+56,5,Combined,15
+56,10,Combined,15
+56,15,Combined,12
+56,25,Combined,8
+56,35,Combined,6
+56,50,Combined,6
+56,100,Combined,5

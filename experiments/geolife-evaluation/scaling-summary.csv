@@ -1,0 +1,25 @@
+size,delta_m,mode,routes,median_total_ms,median_window,median_queue_speedup
+25,35,Combined,8,2.461,1.08,1.005
+25,35,Deletion only,8,1.061,1.08,
+25,35,Insertion only,8,2.379,1.08,1.001
+25,150,Combined,8,4.214,3.2800000000000002,1.145
+25,150,Deletion only,8,1.093,3.2800000000000002,
+25,150,Insertion only,8,4.05,3.2800000000000002,1.223
+50,35,Combined,8,9.623,1.9,1.041
+50,35,Deletion only,8,4.814,1.9,
+50,35,Insertion only,8,9.177,1.9,1.06
+50,150,Combined,8,16.875,6.12,1.263
+50,150,Deletion only,8,4.914,6.12,
+50,150,Insertion only,8,16.085,6.12,1.279
+100,35,Combined,8,37.747,3.04,1.103
+100,35,Deletion only,8,20.4,3.04,
+100,35,Insertion only,8,34.929,3.04,1.115
+100,150,Combined,8,68.0,11.54,1.454
+100,150,Deletion only,8,20.916,11.54,
+100,150,Insertion only,8,66.188,11.54,1.491
+200,35,Combined,8,147.322,5.475,1.207
+200,35,Deletion only,8,84.326,5.475,
+200,35,Insertion only,8,137.378,5.475,1.229
+200,150,Combined,8,280.013,22.7725,1.954
+200,150,Deletion only,8,86.295,22.7725,
+200,150,Insertion only,8,271.001,22.7725,2.029

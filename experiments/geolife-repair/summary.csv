@@ -1,0 +1,10 @@
+corruption,mode,cases,exact_feasible,edr_passed,edr_optimal,median_extra_edits,median_exact_verified_ms,median_edr_verified_ms
+missing,Combined,114,114,114,23,3.0,34.745,18.491
+missing,Deletion only,114,3,3,3,0,12.25,15.118
+missing,Insertion only,114,114,114,23,3.0,33.453,16.84
+mixed,Combined,114,114,114,23,3.0,35.599,18.861
+mixed,Deletion only,114,3,3,3,0,13.103,15.333
+mixed,Insertion only,114,0,0,0,,21.252,17.931
+outliers,Combined,114,114,114,114,0.0,38.714,19.61
+outliers,Deletion only,114,114,114,114,0.0,28.241,17.493
+outliers,Insertion only,114,0,0,0,,23.379,18.402

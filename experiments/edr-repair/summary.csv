@@ -1,0 +1,10 @@
+corruption,method,cases,exact_feasible,proposals_passed,proposals_optimal,median_excess_edits_among_passes,median_proposal_ms,median_proposal_and_validation_ms
+missing,Combined,200,200,200,19,5.0,5.11,18.354
+missing,Deletion only,200,85,82,82,0.0,3.461,15.023
+missing,Insertion only,200,200,200,19,5.0,3.496,16.713
+mixed,Combined,260,260,260,19,7.5,5.5,18.715
+mixed,Deletion only,260,126,122,106,0.0,3.749,15.333
+mixed,Insertion only,260,6,6,0,7.5,3.781,17.75
+outliers,Combined,200,200,200,200,0.0,6.178,19.404
+outliers,Deletion only,200,200,200,200,0.0,4.192,17.431
+outliers,Insertion only,200,0,0,0,,4.185,18.184

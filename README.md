@@ -105,7 +105,7 @@ The browser demo illustrates the earlier recurrence. Use the final report figure
 
 ## Experimental evaluation
 
-Start with the [final report (PDF)](experiments/related-work/Frechet_Edit_Distance_Final_Report.pdf), [editable Word report](experiments/related-work/Frechet_Edit_Distance_Final_Report.docx), or [experiment context](EXPERIMENT_CONTEXT.md).
+Start with the [experiment context](EXPERIMENT_CONTEXT.md), the [full GeoLife repair benchmark](experiments/geolife-repair-full/README.md), and the [recorded-route scaling, threshold, and retrieval results](experiments/geolife-evaluation/README.md). The [academic report (PDF)](experiments/related-work/Frechet_Edit_Distance_Final_Report.pdf) and [editable Word report](experiments/related-work/Frechet_Edit_Distance_Final_Report.docx) cover the earlier synthetic evaluation.
 
 The [core evaluation](experiments/evaluation/REPORT.md) covers correctness, scalability through 800 vertices at three length ratios, the monotonic queue versus a matched direct scan, and repairs across five synthetic shape families. The [final related-work study](experiments/related-work/REPORT.md) compares six methods across three corruption types at two strengths, with 40 held-out route groups per condition. Both directories include measured CSVs and figures.
 
